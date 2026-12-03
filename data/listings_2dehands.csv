@@ -4,6 +4,7 @@ source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2472494076,Voilier Dufour Arpege,,9,,4000,EUR,"Roubaix, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2472494076-voilier-dufour-arpege
 2dehands,m2422410483,"Koopmans 36 cc, refit medio 2026 gereed…!",,,2026,69500,EUR,"Antwerpen, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2422410483-koopmans-36-cc-refit-medio-2026-gereed
 2dehands,m2471803134,Zeewaardige zeilboot Marieholm 33 Fortissimo,,10,,34500,EUR,"Knokke, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2471803134-zeewaardige-zeilboot-marieholm-33-fortissimo
+2dehands,m2472823327,100 jaar oude racezeilboot oldtimer alle inruil/ruil mogelij,,,,,EUR,"Tielt, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2472823327-100-jaar-oude-racezeilboot-oldtimer-alle-inruil-ruil-mogelij
 2dehands,m2471195748,"Jeanneau Sun Fast 35,  2 cabin, 2004",,10,2004,65000,EUR,"Knokke, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2471195748-jeanneau-sun-fast-35-2-cabin-2004
 2dehands,m2472310836,Van de Stadt Strooker 900 nu in de online veiling.,,9,,,EUR,"Naarden, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2472310836-van-de-stadt-strooker-900-nu-in-de-online-veiling
 2dehands,m2472310748,Michel Joubert Quarter Ton Class nu in de online veiling.,,,,,EUR,"Naarden, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2472310748-michel-joubert-quarter-ton-class-nu-in-de-online-veiling
@@ -27,10 +28,9 @@ source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2466121297,Onze Escandihado is te koop,,,,50000,EUR,"Antwerpen, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2466121297-onze-escandihado-is-te-koop
 2dehands,m2465869346,Rigiflex par jeanneau,,,,1500,EUR,"Kruibeke, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2465869346-rigiflex-par-jeanneau
 2dehands,m2465814019,LM 24 Motorsailer,,,,,EUR,"Brasschaat, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2465814019-lm-24-motorsailer
-2dehands,m2465556000,Colvic ufo 31,,,,3750,EUR,"Antwerpen, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2465556000-colvic-ufo-31
 2dehands,m2465220837,Feeling 346 nu in de online veiling.,,10,,,EUR,"Naarden, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2465220837-feeling-346-nu-in-de-online-veiling
 2dehands,m2464070532,Azur,Overige typen,6,,,EUR,"Riemst, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2464070532-azur
-2dehands,m2464974541,scheren kruiser  kajuit zeiler 1932 polyester    goede staat,,11,,2100,EUR,"Middelburg Nederland, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2464974541-scheren-kruiser-kajuit-zeiler-1932-polyester-goede-staat
+2dehands,m2464974541,scheren kruiser  kajuit zeiler 1932 polyester    goede staat,,11,1932,2100,EUR,"Middelburg Nederland, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2464974541-scheren-kruiser-kajuit-zeiler-1932-polyester-goede-staat
 2dehands,m2463495206,Voilier ETAP 30,,9,,24000,EUR,"Molenbeek-Saint-Jean, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2463495206-voilier-etap-30
 2dehands,m2463372326,Eygthene 24 met veel werk aan - ligplaats nieuwpoort,,,,1500,EUR,"Westende, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2463372326-eygthene-24-met-veel-werk-aan-ligplaats-nieuwpoort
 2dehands,m2464501332,Moody 40 Pimrose nu in de online veiling.,,,,,EUR,"Naarden, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2464501332-moody-40-pimrose-nu-in-de-online-veiling
@@ -137,7 +137,6 @@ source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2422370233,Complete friendship 28,,9,1977,4500,EUR,"Hamont, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2422370233-complete-friendship-28
 2dehands,m2421136375,Ocean 725e kajuitzeilboot,,,1998,11750,EUR,"maastricht, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2421136375-ocean-725e-kajuitzeilboot
 2dehands,m2390363683,"Zeilboot te koop : Edel 6,6 - ""JOY""",,,,2450,EUR,"Zoersel & Deel Brecht, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2390363683-zeilboot-te-koop-edel-6-6-joy
-2dehands,m2417838834,Zeiljacht Contest 33 MOET WEG,,,,,EUR,"Assenede, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2417838834-zeiljacht-contest-33-moet-weg
 2dehands,m2415441675,TE KOOP Kievit 820 -1974- mooi project,,,1974,,EUR,"Ronse, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2415441675-te-koop-kievit-820-1974-mooi-project
 2dehands,m2411452428,THOMAS COLVIN LIVING ZEILBOOT 18 METER,,,,60000,EUR,"Grivegnee, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2411452428-thomas-colvin-living-zeilboot-18-meter
 2dehands,m2409779859,Voilier Dehler Delanta a renover,Kleine kruiser,,,,EUR,"Rixensart, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2409779859-voilier-dehler-delanta-a-renover
@@ -225,7 +224,7 @@ bestaande uit :",,,,,EUR,"Merksplas + Deel Rijkevorsel, ",https://www.2dehands.b
 2dehands,m2452088377,Open zeilboot trailer,,,,,EUR,"Edegem, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2452088377-open-zeilboot-trailer
 2dehands,m2450375933,Zeilboot op trailer,,,,3000,EUR,"Tessenderlo, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2450375933-zeilboot-op-trailer
 2dehands,m2433069955,Zeilboot 470,,4,,800,EUR,"Grimbergen, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2433069955-zeilboot-470
-2dehands,m2451134643,optimist bootjes  zonder tuigage,,,,50,EUR,"Oostende Zandvoorde +Oostende, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2451134643-optimist-bootjes-zonder-tuigage
+2dehands,m2451134643,optimist bootjes  zonder tuigage nog 4 stuks,,,,50,EUR,"Oostende Zandvoorde +Oostende, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2451134643-optimist-bootjes-zonder-tuigage-nog-4-stuks
 2dehands,m2450930282,Midget 13 oostzeejol,,4,,1000,EUR,"Glain & Partie Ans, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2450930282-midget-13-oostzeejol
 2dehands,m2450632230,Laser,,,,950,EUR,"Brugge, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2450632230-laser
 2dehands,m2450065086,Zeilboot Spirou,,,,1500,EUR,"Arendonk & Deel Retie, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2450065086-zeilboot-spirou

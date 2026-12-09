@@ -1,9 +1,312 @@
 source,id,title,category,loa,year,price,currency,location,url
+apolloduck,784024,Laurent Giles,,16.40,2006,99000,GBP,River Hamble UK,https://yachts.apolloduck.com/boat/laurent-giles-for-sale/784024
+apolloduck,813655,Dufour 36 Classic,,10.97,2003,41995,GBP,Hayling Island UK,https://yachts.apolloduck.com/boat/dufour-36-classic-for-sale/813655
+apolloduck,813642,Jeanneau Sunshine 36,,10.97,1985,22500,GBP,UK,https://yachts.apolloduck.com/boat/jeanneau-sunshine-36-for-sale/813642
+apolloduck,739801,Formosa 47,,14.50,1982,80000,EUR,Ireland,https://yachts.apolloduck.com/boat/formosa-47-for-sale/739801
+apolloduck,813611,Tayana 37,,13.00,1978,49500,GBP,Gibraltar Gibraltar,https://yachts.apolloduck.com/boat/tayana-37-for-sale/813611
+apolloduck,813637,Jeanneau Sun Odyssey 40 Ds,,11.75,1998,78500,EUR,Turkey,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-40-ds-for-sale/813637
+apolloduck,796371,Saffier 26 Se,,7.92,2018,59950,GBP,"Lower Swanwick, Hampshire UK",https://yachts.apolloduck.com/boat/saffier-26-se-for-sale/796371
+apolloduck,820619,Moody 30,,9.14,1978,16995,GBP,Brixham UK,https://yachts.apolloduck.com/boat/moody-30-for-sale/820619
+apolloduck,841577,Cornish Crabbers Shrimper 19,,5.87,1988,11950,GBP,UK,https://yachts.apolloduck.com/boat/cornish-crabbers-shrimper-19-for-sale/841577
+apolloduck,820617,Sweden Yachts 42,,12.80,2005,225000,GBP,Plymouth UK,https://yachts.apolloduck.com/boat/sweden-yachts-42-for-sale/820617
+apolloduck,839696,Bavaria Yachts 51 Cruiser,,15.60,2015,258000,EUR,Imperia Italy,https://yachts.apolloduck.com/boat/bavaria-yachts-51-cruiser-for-sale/839696
+apolloduck,839697,Najad 380,,11.55,2006,195000,EUR,Contact De Valk Portugal Portugal,https://yachts.apolloduck.com/boat/najad-380-for-sale/839697
+apolloduck,470293,Sadler Frigate 27,,8.00,1980,3750,GBP,PLYMOUTH UK,https://yachts.apolloduck.com/boat/sadler-frigate-27-for-sale/470293
+apolloduck,835326,Jeanneau Sun Odyssey 32,,9.60,2003,33950,GBP,North Fambridge UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-32-for-sale/835326
+apolloduck,813623,Bavaria Yachts 36 Cruiser,,10.90,2012,85000,EUR,Portugal Portugal,https://yachts.apolloduck.com/boat/bavaria-yachts-36-cruiser-for-sale/813623
+apolloduck,792072,Noordsvaarder Super 900,,9.65,1982,9500,GBP,Conwy Marina UK,https://yachts.apolloduck.com/boat/noordsvaarder-super-900-for-sale/792072
+apolloduck,820605,Jeanneau Sun Odyssey 45 Ds,,13.75,2011,135000,GBP,"Hamble-le-Rice, Hampshire UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-45-ds-for-sale/820605
+apolloduck,838995,Archambault A31,,9.55,2009,67500,GBP,UK,https://yachts.apolloduck.com/boat/archambault-a31-for-sale/838995
+apolloduck,820594,Dufour 325 Grand Large,,9.75,2005,79000,EUR,Rebak Marina Langkawi Malaysia,https://yachts.apolloduck.com/boat/dufour-325-grand-large-for-sale/820594
+apolloduck,803824,Rydgeway Marine Pegasus 800,,7.90,1980,5750,GBP,Heybridge UK,https://yachts.apolloduck.com/boat/rydgeway-marine-pegasus-800-for-sale/803824
+apolloduck,820583,Jeanneau Sun 2000,,6.60,2001,7950,GBP,Walton on the Naze UK,https://yachts.apolloduck.com/boat/jeanneau-sun-2000-for-sale/820583
+apolloduck,820586,Jeanneau Sun Odyssey 415,,12.95,2026,419000,EUR,Dún Laoghaire Ireland,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-415-for-sale/820586
+apolloduck,831072,North Sea Craft Samphire 23,,7.00,1977,4350,GBP,Granton Marina UK,https://yachts.apolloduck.com/boat/north-sea-craft-samphire-23-for-sale/831072
+apolloduck,792065,Jeanneau Sun Odyssey 42 Ds,,12.93,2007,115000,GBP,"Pembroke Dock, Pembrokeshire UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-42-ds-for-sale/792065
+apolloduck,843530,Fountaine Pajot Corneel 28,,8.53,1994,14000,GBP,Newton Ferrers UK,https://yachts.apolloduck.com/boat/fountaine-pajot-corneel-28-for-sale/843530
+apolloduck,801259,Beneteau First 211,,6.30,2003,6500,GBP,Medway UK,https://yachts.apolloduck.com/boat/beneteau-first-211-for-sale/801259
+apolloduck,719674,Mirage Mirage 28,,8.64,1980,6500,GBP,Gosport UK,https://yachts.apolloduck.com/boat/mirage-mirage-28-for-sale/719674
+apolloduck,842153,Jeanneau Sun Odyssey 42 Ds,,12.80,2007,119000,GBP,UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-42-ds-for-sale/842153
+apolloduck,824189,Sydney 36,,10.97,1998,64995,GBP,Peel UK,https://yachts.apolloduck.com/boat/sydney-36-for-sale/824189
+apolloduck,845118,Limbo 9 9,,9.83,1987,13250,GBP,"East Llanion Marine Boatyard, UK",https://yachts.apolloduck.com/boat/limbo-9-9-for-sale/845118
+apolloduck,844675,Hallberg Rassy 312 Mkii,,9.42,1990,39500,GBP,"Milford Haven, UK",https://yachts.apolloduck.com/boat/hallberg-rassy-312-mkii-for-sale/844675
+apolloduck,844744,Privilege 37,,11.28,1997,135000,GBP,"Milford Haven, UK",https://yachts.apolloduck.com/boat/privilege-37-for-sale/844744
+apolloduck,844767,Jeanneau Sun Odyssey 32,,9.60,2003,39950,GBP,"Milford Marina, UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-32-for-sale/844767
+apolloduck,844857,Lm 27,,8.46,1980,14999,GBP,Milford Marina UK,https://yachts.apolloduck.com/boat/lm-27-for-sale/844857
+apolloduck,844897,Hillyard 12 Ton,,11.28,1968,19500,GBP,"Milford Marina, UK",https://yachts.apolloduck.com/boat/hillyard-12-ton-for-sale/844897
+apolloduck,844907,Bavaria Yachts 37 Cruiser,,11.30,2016,115000,GBP,"Milford Marina, UK",https://yachts.apolloduck.com/boat/bavaria-yachts-37-cruiser-for-sale/844907
+apolloduck,844920,Hunter Boats Horizon 272273,,8.31,1992,7500,GBP,"Milford Marina, UK",https://yachts.apolloduck.com/boat/hunter-boats-horizon-272273-for-sale/844920
+apolloduck,844998,Beneteau First 29,,8.99,1985,9500,GBP,"Milford Marina, UK",https://yachts.apolloduck.com/boat/beneteau-first-29-for-sale/844998
+apolloduck,845002,Beneteau Oceanis 381,,11.70,1999,47500,GBP,"Milford Haven, UK",https://yachts.apolloduck.com/boat/beneteau-oceanis-381-for-sale/845002
+apolloduck,842642,Westerly Berwick,,9.45,1978,12950,GBP,"Neyland, Pembrokeshire UK",https://yachts.apolloduck.com/boat/westerly-berwick-for-sale/842642
+apolloduck,845737,Tradewind 35,,10.60,1986,36000,GBP,Gosport UK,https://yachts.apolloduck.com/boat/tradewind-35-for-sale/845737
+apolloduck,760694,Bavaria Yachts C38,,11.31,2023,280000,EUR,Cala Dor UK,https://yachts.apolloduck.com/boat/bavaria-yachts-c38-for-sale/760694
+apolloduck,845734,Jeanneau Sun Odyssey 379,,11.34,2013,117995,GBP,Gosport UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-379-for-sale/845734
+apolloduck,845735,Westerly Storm,,10.11,1987,23500,GBP,Gosport UK,https://yachts.apolloduck.com/boat/westerly-storm-for-sale/845735
+apolloduck,845736,Elan Impression 434,,13.40,2006,89995,GBP,Gosport UK,https://yachts.apolloduck.com/boat/elan-impression-434-for-sale/845736
+apolloduck,842664,Solaris 64 Rs,,19.40,2022,2250000,EUR,Palma Spain,https://yachts.apolloduck.com/boat/solaris-64-rs-for-sale/842664
+apolloduck,843373,Westwind 35,,10.67,1982,44000,EUR,Arklow Ireland,https://yachts.apolloduck.com/boat/westwind-35-for-sale/843373
+apolloduck,808800,Moody 29,,9.00,1981,12995,GBP,Rochester UK,https://yachts.apolloduck.com/boat/moody-29-for-sale/808800
+apolloduck,842659,Bavaria Yachts 34 Cruiser,,10.85,,37500,GBP,"Craobh Haven, Argyll and Bute UK",https://yachts.apolloduck.com/boat/bavaria-yachts-34-cruiser-for-sale/842659
+apolloduck,805233,Samphire 26,,7.62,1981,4500,GBP,Lowestoft/Oulton UK,https://yachts.apolloduck.com/boat/samphire-26-for-sale/805233
+apolloduck,845747,Van De Stadt 41,,12.57,1982,50000,EUR,"Preveza, Greece",https://yachts.apolloduck.com/boat/van-de-stadt-41-for-sale/845747
+apolloduck,845748,Beneteau Oceanis 36 Cc,,11.00,1998,59950,GBP,"Chichester, West Sussex UK",https://yachts.apolloduck.com/boat/beneteau-oceanis-36-cc-for-sale/845748
+apolloduck,845749,Kelsall Kss 58,,17.75,2009,360000,EUR,CASTELLDEFELS Spain,https://yachts.apolloduck.com/boat/kelsall-kss-58-for-sale/845749
+apolloduck,845746,Sabre Yachts 27,,8.23,1976,13200,GBP,"Bangor, Down UK",https://yachts.apolloduck.com/boat/sabre-yachts-27-for-sale/845746
+apolloduck,845745,Jeanneau Sun Fast 3300,,9.75,2022,149950,GBP,"Hamble-le-Rice, Hampshire UK",https://yachts.apolloduck.com/boat/jeanneau-sun-fast-3300-for-sale/845745
+apolloduck,813580,Elan Impression 45,,13.85,2017,135000,EUR,Greece,https://yachts.apolloduck.com/boat/elan-impression-45-for-sale/813580
+apolloduck,838943,Jeanneau Sunrise 34,,10.54,1984,19950,EUR,Ireland,https://yachts.apolloduck.com/boat/jeanneau-sunrise-34-for-sale/838943
+apolloduck,836192,Feeling 720,,7.52,1983,4950,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/feeling-720-for-sale/836192
+apolloduck,836189,Summer Twins 25,,7.62,1986,29500,GBP,"Milford Haven, WLS UK",https://yachts.apolloduck.com/boat/summer-twins-25-for-sale/836189
+apolloduck,836188,Westerly Corsair,,10.87,1984,69000,GBP,"Milford Haven, Pembrokeshire UK",https://yachts.apolloduck.com/boat/westerly-corsair-for-sale/836188
+apolloduck,795447,Salona 34,,9.99,2011,80000,EUR,Portugal Portugal,https://yachts.apolloduck.com/boat/salona-34-for-sale/795447
+apolloduck,836180,Grand Soleil 45,,13.52,2008,140000,EUR,Contact De Valk Corfu Greece,https://yachts.apolloduck.com/boat/grand-soleil-45-for-sale/836180
+apolloduck,842654,Jeanneau Jod 35,,10.59,1994,24950,GBP,"Fareham, Hampshire UK",https://yachts.apolloduck.com/boat/jeanneau-jod-35-for-sale/842654
+apolloduck,836182,Wauquiez Centurion 47,,14.32,1984,49000,EUR,Contact De Valk Corfu Greece,https://yachts.apolloduck.com/boat/wauquiez-centurion-47-for-sale/836182
+apolloduck,836181,Hallberg Rassy 35 Rasmus,,10.50,1972,39500,EUR,Contact De Valk Corfu Greece,https://yachts.apolloduck.com/boat/hallberg-rassy-35-rasmus-for-sale/836181
+apolloduck,843480,Colin Archer 35,,10.67,1985,28000,GBP,Chichester Marina UK,https://yachts.apolloduck.com/boat/colin-archer-35-for-sale/843480
+apolloduck,842650,Reinke 12M,,13.40,1988,75000,EUR,Contact De Valk Almeria Spain,https://yachts.apolloduck.com/boat/reinke-12m-for-sale/842650
+apolloduck,842649,Amel 54,,16.50,2009,498000,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/amel-54-for-sale/842649
+apolloduck,842643,Morris 36,,11.05,2005,145000,GBP,"Hamble le Rice, Hampshire UK",https://yachts.apolloduck.com/boat/morris-36-for-sale/842643
+apolloduck,803691,Hunter Boats Horizon 272273,,8.31,1992,9750,GBP,Essex UK,https://yachts.apolloduck.com/boat/hunter-boats-horizon-272273-for-sale/803691
+apolloduck,845744,Beneteau First 211,,6.25,2001,10500,GBP,Burnham Yacht Harbour UK,https://yachts.apolloduck.com/boat/beneteau-first-211-for-sale/845744
+apolloduck,813566,Grand Soleil 50,,15.65,2015,349950,GBP,"Boats.co.uk HQ, Essex Marina UK",https://yachts.apolloduck.com/boat/grand-soleil-50-for-sale/813566
+apolloduck,845725,Jeanneau Sun Odyssey 42 1,,12.50,1991,50000,USD,Varadero Marina Gaviota International,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-42-1-for-sale/845725
+apolloduck,832362,Solaris 64 Rs,,19.40,2023,2000000,EUR,Palma Spain,https://yachts.apolloduck.com/boat/solaris-64-rs-for-sale/832362
+apolloduck,828266,Tayana 48,,14.63,2002,255000,EUR,Contact De Valk Palma Spain,https://yachts.apolloduck.com/boat/tayana-48-for-sale/828266
+apolloduck,805402,Frers 45,,13.72,1990,65000,USD,USA,https://yachts.apolloduck.com/boat/frers-45-for-sale/805402
+apolloduck,839581,Beneteau Oceanis 311,,9.85,1999,32000,GBP,Gosport UK,https://yachts.apolloduck.com/boat/beneteau-oceanis-311-for-sale/839581
+apolloduck,803701,Bavaria Yachts 42 Ocean,,13.50,1998,109000,EUR,Contact De Valk Kiel Turkey,https://yachts.apolloduck.com/boat/bavaria-yachts-42-ocean-for-sale/803701
+apolloduck,788270,Sailing Yachts Cruising Yacht,,12.80,1992,39000,USD,Placida USA,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/788270
+apolloduck,762335,Oysterman 22,,9.45,1988,12500,GBP,"Falmouth, UK UK",https://yachts.apolloduck.com/boat/oysterman-22-for-sale/762335
+apolloduck,839603,Hanse 411,,12.35,2002,77500,GBP,Penarth Marina UK,https://yachts.apolloduck.com/boat/hanse-411-for-sale/839603
+apolloduck,839601,Lagoon 42,,12.79,2025,675000,EUR,Dún Laoghaire Ireland,https://yachts.apolloduck.com/boat/lagoon-42-for-sale/839601
+apolloduck,824336,Janmor 45Cl,,13.72,2003,84950,EUR,Agios Nikolaos Greece,https://yachts.apolloduck.com/boat/janmor-45cl-for-sale/824336
+apolloduck,662193,Farr 1104,,10.97,1976,13995,GBP,UK,https://yachts.apolloduck.com/boat/farr-1104-for-sale/662193
+apolloduck,820253,Maurice Griffiths,,12.19,1978,19995,GBP,UK,https://yachts.apolloduck.com/boat/maurice-griffiths-for-sale/820253
+apolloduck,844611,Nicholson 35,,10.67,1966,75950,GBP,Beaulieu UK,https://yachts.apolloduck.com/boat/nicholson-35-for-sale/844611
+apolloduck,844543,Jeanneau Sun Odyssey 415,,12.35,2027,309171,GBP,"Ex Factory, UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-415-for-sale/844543
+apolloduck,791876,Formosa 51,,15.24,1981,120000,EUR,Fethiye Turkey,https://yachts.apolloduck.com/boat/formosa-51-for-sale/791876
+apolloduck,844639,Moody 346,,10.67,1988,38500,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/moody-346-for-sale/844639
+apolloduck,844613,Dufour 500 Grand Large,,14.75,2015,288000,EUR,Sicily Italy,https://yachts.apolloduck.com/boat/dufour-500-grand-large-for-sale/844613
+apolloduck,844615,Bavaria Yachts 36 Cruiser,,11.40,2002,39950,GBP,Corfu Greece,https://yachts.apolloduck.com/boat/bavaria-yachts-36-cruiser-for-sale/844615
+apolloduck,844619,Sailing Yachts Cruising Yacht,,18.29,1980,395000,EUR,Crosshaven Ireland,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/844619
+apolloduck,844622,Helmsman 38 Pilothouse,,14.94,1984,79500,EUR,Imperia Italy,https://yachts.apolloduck.com/boat/helmsman-38-pilothouse-for-sale/844622
+apolloduck,844624,Beneteau Oceanis 46 1,,14.60,2020,430000,EUR,South of France France,https://yachts.apolloduck.com/boat/beneteau-oceanis-46-1-for-sale/844624
+apolloduck,844626,Catalina 36,,11.70,1988,50820,EUR,Denemarken Denmark,https://yachts.apolloduck.com/boat/catalina-36-for-sale/844626
+apolloduck,844634,Mystic 60,,18.25,1990,275000,GBP,Corfu Greece,https://yachts.apolloduck.com/boat/mystic-60-for-sale/844634
+apolloduck,844635,Helmsman,,16.33,1981,65000,EUR,Bouches du Rhone France,https://yachts.apolloduck.com/boat/helmsman-for-sale/844635
+apolloduck,844637,Jeanneau Sun Odyssey 37 1,,11.20,1996,54950,EUR,Antibes France,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-37-1-for-sale/844637
+apolloduck,844478,Jeanneau 60,,18.29,2023,1178416,GBP,Largs UK,https://yachts.apolloduck.com/boat/jeanneau-60-for-sale/844478
+apolloduck,844444,Hunter Boats Horizon 32,,9.85,1987,19950,GBP,"Chatham Marina, Chatham Kent, UK",https://yachts.apolloduck.com/boat/hunter-boats-horizon-32-for-sale/844444
+apolloduck,844592,Contessa 32,,9.75,1982,37500,GBP,"Chichester, West Sussex UK",https://yachts.apolloduck.com/boat/contessa-32-for-sale/844592
+apolloduck,844481,Jeanneau 55,,16.93,2024,871117,GBP,Largs UK,https://yachts.apolloduck.com/boat/jeanneau-55-for-sale/844481
+apolloduck,844591,Jeanneau Sun Odyssey 350,,10.67,2025,199999,GBP,Chichester Marina UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-350-for-sale/844591
+apolloduck,844443,Vancouver 38 Pilot,,11.79,1996,114950,GBP,"Victory Moorings, Chatham, UK",https://yachts.apolloduck.com/boat/vancouver-38-pilot-for-sale/844443
+apolloduck,844508,Jeanneau Sun Odyssey 410,,12.95,2026,331090,GBP,Jeanneau factory UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-410-for-sale/844508
+apolloduck,844486,Tyler Boat Company 31,,9.40,1981,10950,GBP,Largs Yacht Haven UK,https://yachts.apolloduck.com/boat/tyler-boat-company-31-for-sale/844486
+apolloduck,844437,Hunter Boats Pilot 27,,8.20,1996,16000,GBP,"Swale Marina, Conyer, Kent, UK",https://yachts.apolloduck.com/boat/hunter-boats-pilot-27-for-sale/844437
+apolloduck,844485,Sovereign 32,,9.76,1990,33995,GBP,Fairlie UK,https://yachts.apolloduck.com/boat/sovereign-32-for-sale/844485
+apolloduck,844418,Moody 29,,9.00,1982,22950,GBP,"Gillingham, UK",https://yachts.apolloduck.com/boat/moody-29-for-sale/844418
+apolloduck,844506,Hunter Marine Legend 240,,7.20,1998,8000,GBP,Largs Yacht Haven UK,https://yachts.apolloduck.com/boat/hunter-marine-legend-240-for-sale/844506
+apolloduck,844422,Albin Singoalla,,10.40,1971,8995,GBP,"Chatham, River Medway, UK",https://yachts.apolloduck.com/boat/albin-singoalla-for-sale/844422
+apolloduck,844576,Beneteau Oceanis 30 1,,9.53,2019,94950,GBP,"Chichester Marina, West Sussex UK",https://yachts.apolloduck.com/boat/beneteau-oceanis-30-1-for-sale/844576
+apolloduck,844496,Jeanneau 65,,20.20,2025,1450642,GBP,South of France France,https://yachts.apolloduck.com/boat/jeanneau-65-for-sale/844496
+apolloduck,844671,Perry 41,,12.47,1980,53950,EUR,Saint Laurent du Var France,https://yachts.apolloduck.com/boat/perry-41-for-sale/844671
+apolloduck,844641,Hunter Marine Legend 376,,11.43,1997,57000,EUR,West Cork Ireland,https://yachts.apolloduck.com/boat/hunter-marine-legend-376-for-sale/844641
+apolloduck,844488,Hunter Marine Legend 25,,7.62,2008,8500,GBP,Largs UK,https://yachts.apolloduck.com/boat/hunter-marine-legend-25-for-sale/844488
+apolloduck,844647,Bavaria Yachts 37 Cruiser,,11.20,2006,69950,GBP,Preveza Greece,https://yachts.apolloduck.com/boat/bavaria-yachts-37-cruiser-for-sale/844647
+apolloduck,844648,Jeanneau 55,,16.93,2025,696866,GBP,Les Herbiers France,https://yachts.apolloduck.com/boat/jeanneau-55-for-sale/844648
+apolloduck,844651,Beneteau 57,,17.60,2004,250000,EUR,Antibes France,https://yachts.apolloduck.com/boat/beneteau-57-for-sale/844651
+apolloduck,844653,Jeanneau Sun Odyssey 51,,15.38,2017,346000,EUR,Corfu Greece,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-51-for-sale/844653
+apolloduck,844663,Van De Stadt 34,,10.36,1987,39000,EUR,Wicklow Ireland,https://yachts.apolloduck.com/boat/van-de-stadt-34-for-sale/844663
+apolloduck,844582,Jeanneau Sun Odyssey 35,,10.67,2003,45000,GBP,"Chichester Marina, West Sussex UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-35-for-sale/844582
+apolloduck,844430,Beneteau Oceanis 361,,11.10,2000,44950,GBP,"Gillingham Marina, Gillingham,, UK",https://yachts.apolloduck.com/boat/beneteau-oceanis-361-for-sale/844430
+apolloduck,844434,Jeanneau Arcadia 29,,9.00,1984,14000,GBP,"Chatham Marina, Kent, UK",https://yachts.apolloduck.com/boat/jeanneau-arcadia-29-for-sale/844434
+apolloduck,844495,Jeanneau Sun Odyssey 350,,10.40,2026,234500,GBP,"Largs, Scotland UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-350-for-sale/844495
+apolloduck,844612,Etap 21I,,6.55,2000,12499,GBP,Lymington UK,https://yachts.apolloduck.com/boat/etap-21i-for-sale/844612
+apolloduck,844406,Sailing Yachts Cruising Yacht,,8.84,1980,7500,GBP,"Swale, UK",https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/844406
+apolloduck,844427,Westerly Pageant,,7.01,1979,3995,GBP,"Gillingham Marina, Kent, UK",https://yachts.apolloduck.com/boat/westerly-pageant-for-sale/844427
+apolloduck,844490,Jeanneau,,12.47,1989,29000,GBP,Largs UK,https://yachts.apolloduck.com/boat/jeanneau-for-sale/844490
+apolloduck,844426,Snapdragon,,8.84,1972,950,GBP,"Dover Marina, Kent UK",https://yachts.apolloduck.com/boat/snapdragon-for-sale/844426
+apolloduck,844482,Dehler 38 Cws,,11.80,1988,39995,GBP,Port Bannatyne UK,https://yachts.apolloduck.com/boat/dehler-38-cws-for-sale/844482
+apolloduck,844497,Moody 31,,9.73,1985,17995,GBP,Largs UK,https://yachts.apolloduck.com/boat/moody-31-for-sale/844497
+apolloduck,844409,Sailing Yachts Cruising Yacht,,10.97,1975,12000,GBP,Calais France,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/844409
+apolloduck,844425,Huzar 21,,6.12,2009,8500,GBP,"Gillingham, Kent, UK",https://yachts.apolloduck.com/boat/huzar-21-for-sale/844425
+apolloduck,844524,Jeanneau Sun Odyssey 490,,14.80,2026,329000,GBP,Swansea UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-490-for-sale/844524
+apolloduck,844594,Jeanneau Yacht 54,,16.46,2022,499950,GBP,"Chichester Marina, West Sussex UK",https://yachts.apolloduck.com/boat/jeanneau-yacht-54-for-sale/844594
+apolloduck,844621,Van De Stadt 44,,13.50,1990,85000,EUR,"Preveza, Greece Greece",https://yachts.apolloduck.com/boat/van-de-stadt-44-for-sale/844621
+apolloduck,844416,Omega 28,,8.56,1979,7500,GBP,Dover UK,https://yachts.apolloduck.com/boat/omega-28-for-sale/844416
+apolloduck,844577,Seastream 34,,10.36,1986,39950,GBP,"Portsmouth, Hampshire UK",https://yachts.apolloduck.com/boat/seastream-34-for-sale/844577
+apolloduck,844679,Sparkman And Stephens 55,,16.76,1973,166000,EUR,Ireland,https://yachts.apolloduck.com/boat/sparkman-and-stephens-55-for-sale/844679
+apolloduck,844680,Rpd Stefini 60,,18.29,1981,299000,EUR,Lavagne Italy,https://yachts.apolloduck.com/boat/rpd-stefini-60-for-sale/844680
+apolloduck,844681,Robertson Yachts 35,,10.30,1993,44000,EUR,Howth Ireland,https://yachts.apolloduck.com/boat/robertson-yachts-35-for-sale/844681
+apolloduck,844682,Moody 27,,8.43,1985,12000,EUR,Crosshaven Ireland,https://yachts.apolloduck.com/boat/moody-27-for-sale/844682
+apolloduck,844683,Nautitech 542,,16.30,2012,875000,EUR,Corfu Greece,https://yachts.apolloduck.com/boat/nautitech-542-for-sale/844683
+apolloduck,844424,Beneteau First 30,,8.96,1980,9995,GBP,"Medway Yacht Club, Kent UK",https://yachts.apolloduck.com/boat/beneteau-first-30-for-sale/844424
+apolloduck,844688,Beneteau First 31 7,,9.66,2003,47000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/beneteau-first-31-7-for-sale/844688
+apolloduck,844689,Jeanneau Yacht 60,,18.28,2025,998000,GBP,Swansea UK,https://yachts.apolloduck.com/boat/jeanneau-yacht-60-for-sale/844689
+apolloduck,844692,Ark Yacht,,22.35,2015,1200000,EUR,BODRUM Turkey,https://yachts.apolloduck.com/boat/ark-yacht-for-sale/844692
+apolloduck,844693,Bavaria Yachts 46 Vision,,14.02,2013,220000,EUR,Bodrum Turkey,https://yachts.apolloduck.com/boat/bavaria-yachts-46-vision-for-sale/844693
+apolloduck,844694,Cardinal 26,,7.90,1994,12000,EUR,Dun Laoghaire Ireland,https://yachts.apolloduck.com/boat/cardinal-26-for-sale/844694
+apolloduck,844695,Jeanneau Sun Odyssey 32I,,9.75,2005,45000,EUR,Howth Ireland,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-32i-for-sale/844695
+apolloduck,844700,Lagoon 50,,15.24,2022,1250000,EUR,BODRUM Turkey,https://yachts.apolloduck.com/boat/lagoon-50-for-sale/844700
+apolloduck,844699,Bavaria Yachts 46 Cruiser,,13.60,2022,286000,EUR,Oren near Bodrum Turkey,https://yachts.apolloduck.com/boat/bavaria-yachts-46-cruiser-for-sale/844699
+apolloduck,844701,Ark Yacht Sy 40,,39.93,2021,900000,EUR,Turkey,https://yachts.apolloduck.com/boat/ark-yacht-sy-40-for-sale/844701
+apolloduck,844704,Grand Soleil 43,,13.39,2007,174000,EUR,BODRUM Turkey,https://yachts.apolloduck.com/boat/grand-soleil-43-for-sale/844704
+apolloduck,844673,Grand Soleil 40,,12.29,2000,115000,EUR,La Napoule France,https://yachts.apolloduck.com/boat/grand-soleil-40-for-sale/844673
+apolloduck,844429,Moody 36S,,10.97,1982,32995,GBP,"Dover Marina, Kent, UK",https://yachts.apolloduck.com/boat/moody-36s-for-sale/844429
+apolloduck,844420,Great Dane 37,,11.21,1970,29950,GBP,"Chatham Marina, Kent UK",https://yachts.apolloduck.com/boat/great-dane-37-for-sale/844420
+apolloduck,844539,Jeanneau Sun Odyssey 380,,11.58,2024,229764,GBP,Chichester UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-380-for-sale/844539
+apolloduck,844412,Sailing Yachts Cruising Yacht,,15.24,1982,49999,GBP,"Ramsgate, Kent UK",https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/844412
+apolloduck,844625,Hanse 545,,16.08,2012,320000,EUR,Antibes France,https://yachts.apolloduck.com/boat/hanse-545-for-sale/844625
+apolloduck,844638,Southerly 42Rst,,12.86,2010,249995,GBP,Lymington UK,https://yachts.apolloduck.com/boat/southerly-42rst-for-sale/844638
+apolloduck,844442,Dehler 34,,10.60,1992,31000,GBP,"Dover Marina, Kent, UK",https://yachts.apolloduck.com/boat/dehler-34-for-sale/844442
+apolloduck,844484,Jeanneau Sun Odyssey 380,,11.75,2025,233855,GBP,Jeanneau factory UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-380-for-sale/844484
+apolloduck,844407,Marieholm 33,,9.96,1982,19995,GBP,Gillingham UK,https://yachts.apolloduck.com/boat/marieholm-33-for-sale/844407
+apolloduck,844510,Jeanneau Sun Odyssey 455,,14.78,2026,438914,GBP,Jeanneau Factory UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-455-for-sale/844510
+apolloduck,844414,Monarch,,7.01,1985,12500,GBP,"Ramsgate, Kent, UK",https://yachts.apolloduck.com/boat/monarch-for-sale/844414
+apolloduck,844423,Westerly Centaur,,7.92,1976,1500,GBP,"Swale Marina, Kent, UK",https://yachts.apolloduck.com/boat/westerly-centaur-for-sale/844423
+apolloduck,844598,Westerly Ocean 33,,10.16,1998,39950,GBP,Chichester Marina UK,https://yachts.apolloduck.com/boat/westerly-ocean-33-for-sale/844598
+apolloduck,844633,Beneteau 50,,15.48,2002,135000,EUR,Antibes France,https://yachts.apolloduck.com/boat/beneteau-50-for-sale/844633
+apolloduck,844438,Marcon Tomahawk 25,,7.70,1976,3000,GBP,"Dover Marina, Kent, UK",https://yachts.apolloduck.com/boat/marcon-tomahawk-25-for-sale/844438
+apolloduck,844509,Jeanneau Sun Odyssey 415,,12.95,2026,333853,GBP,Jeanneau factory UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-415-for-sale/844509
+apolloduck,844417,Westerly Tempest,,9.32,1990,19950,GBP,"Dover, Kent UK",https://yachts.apolloduck.com/boat/westerly-tempest-for-sale/844417
+apolloduck,844494,Jeanneau Sun Odyssey 350,,10.40,2025,186565,GBP,"Largs, Scotland UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-350-for-sale/844494
+apolloduck,828251,Dufour 38 Classic,,11.28,2001,57500,EUR,Agios Nikolaos Greece,https://yachts.apolloduck.com/boat/dufour-38-classic-for-sale/828251
+apolloduck,844519,Beneteau Oceanis 321,,9.93,1999,34900,GBP,Largs UK,https://yachts.apolloduck.com/boat/beneteau-oceanis-321-for-sale/844519
+apolloduck,844657,Tradewind 33,,10.06,1979,45000,EUR,West Cork Ireland,https://yachts.apolloduck.com/boat/tradewind-33-for-sale/844657
+apolloduck,844697,Dragonfly 920,,9.45,2001,67000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/dragonfly-920-for-sale/844697
+apolloduck,844696,Hanse 545,,16.46,2010,249000,EUR,"Preveza, Greece Greece",https://yachts.apolloduck.com/boat/hanse-545-for-sale/844696
+apolloduck,844698,Beneteau First 28,,8.60,1982,9950,EUR,Crosshaven Ireland,https://yachts.apolloduck.com/boat/beneteau-first-28-for-sale/844698
+apolloduck,844714,Bali Catamarans Bali 4 6,,14.02,2021,750000,EUR,BODRUM Turkey,https://yachts.apolloduck.com/boat/bali-catamarans-bali-4-6-for-sale/844714
+apolloduck,844715,Jeanneau Sun Odyssey 49,,14.94,2004,130000,EUR,BODRUM Turkey,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-49-for-sale/844715
+apolloduck,844716,Bavaria Yachts 37 Sport,,11.28,2008,160000,EUR,Bodrum Turkey,https://yachts.apolloduck.com/boat/bavaria-yachts-37-sport-for-sale/844716
+apolloduck,844719,Moody 27,,8.43,1983,9950,GBP,Marchwood UK,https://yachts.apolloduck.com/boat/moody-27-for-sale/844719
+apolloduck,844720,Sailing Yachts Gulet,,23.80,2015,1250000,EUR,Turkey Turkey,https://yachts.apolloduck.com/boat/sailing-yachts-gulet-for-sale/844720
+apolloduck,844722,Contest 48Cs,,14.75,2000,210000,EUR,Corfu Greece,https://yachts.apolloduck.com/boat/contest-48cs-for-sale/844722
+apolloduck,844725,Westerly Seahawk,,10.26,1988,35000,GBP,"Troon Yacht Haven, Ayrshire UK",https://yachts.apolloduck.com/boat/westerly-seahawk-for-sale/844725
+apolloduck,844729,Jeanneau Merry Fisher 1295 Flybridge,,12.56,2026,595000,GBP,UK UK,https://yachts.apolloduck.com/boat/jeanneau-merry-fisher-1295-flybridge-for-sale/844729
+apolloduck,844730,Lagoon 450 F,,13.96,2014,469000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/lagoon-450-f-for-sale/844730
+apolloduck,844731,Bavaria Yachts C57,,16.73,2020,399000,EUR,Pisa Italy,https://yachts.apolloduck.com/boat/bavaria-yachts-c57-for-sale/844731
+apolloduck,844732,Sailing Yachts Day Sailer,,6.10,2005,9995,GBP,Swansea Marina UK,https://yachts.apolloduck.com/boat/sailing-yachts-day-sailer-for-sale/844732
+apolloduck,833111,Soubise Plaisance Azuli F40,,11.40,1986,125000,GBP,Plymouth UK,https://yachts.apolloduck.com/boat/soubise-plaisance-azuli-f40-for-sale/833111
+apolloduck,813480,Beneteau Oceanis 41 1,,11.99,2018,175000,EUR,Portugal Portugal,https://yachts.apolloduck.com/boat/beneteau-oceanis-41-1-for-sale/813480
+apolloduck,844737,Oyster Yachts 435,,12.80,1985,45000,GBP,Troon Yacht Haven UK,https://yachts.apolloduck.com/boat/oyster-yachts-435-for-sale/844737
+apolloduck,844738,Jeanneau Sun Odyssey 40 3,,12.20,2005,84995,GBP,Lymington UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-40-3-for-sale/844738
+apolloduck,844752,Jeanneau Espace 1000,,10.14,1981,32500,GBP,Troon Yacht Haven UK,https://yachts.apolloduck.com/boat/jeanneau-espace-1000-for-sale/844752
+apolloduck,844753,Jeanneau Sun Odyssey 49 Ds,,14.98,2005,148000,GBP,Troon Yacht Haven UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-49-ds-for-sale/844753
+apolloduck,844754,Nauticat 33,,10.20,1982,58500,GBP,"Troon Yacht Haven, UK",https://yachts.apolloduck.com/boat/nauticat-33-for-sale/844754
+apolloduck,844755,Bavaria Yachts 34 Cruiser,,,2008,64000,EUR,Nidri Greece,https://yachts.apolloduck.com/boat/bavaria-yachts-34-cruiser-for-sale/844755
+apolloduck,844757,Moody 42 Cc,,12.74,1978,39000,GBP,Troon Yacht Haven UK,https://yachts.apolloduck.com/boat/moody-42-cc-for-sale/844757
+apolloduck,844759,Hanse 531,,16.15,2006,220000,EUR,Crosshaven Ireland,https://yachts.apolloduck.com/boat/hanse-531-for-sale/844759
+apolloduck,844762,Dehler 43Cws,,13.30,1993,72000,GBP,Troon Yacht Haven UK,https://yachts.apolloduck.com/boat/dehler-43cws-for-sale/844762
+apolloduck,835671,Westerly Longbow,,9.45,1972,24950,EUR,Almerimar Marina Spain,https://yachts.apolloduck.com/boat/westerly-longbow-for-sale/835671
+apolloduck,844766,Hanse 531,,16.15,2004,190000,EUR,Dun Laoghaire Ireland,https://yachts.apolloduck.com/boat/hanse-531-for-sale/844766
+apolloduck,844768,Bavaria Yachts 51 Cruiser,,14.99,2014,165750,EUR,"Preveza, Greece Greece",https://yachts.apolloduck.com/boat/bavaria-yachts-51-cruiser-for-sale/844768
+apolloduck,844770,Bavaria Yachts 38 Cruiser,,12.33,2003,74500,EUR,Crosshaven Ireland,https://yachts.apolloduck.com/boat/bavaria-yachts-38-cruiser-for-sale/844770
+apolloduck,844771,Beneteau Oceanis 393,,11.99,2001,74500,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/beneteau-oceanis-393-for-sale/844771
+apolloduck,844772,Wauquiez Amphitrite 43,,,1983,85000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/wauquiez-amphitrite-43-for-sale/844772
+apolloduck,844774,Bavaria Yachts 27 Sport,,8.90,2007,45000,GBP,"Poole, Dorset UK",https://yachts.apolloduck.com/boat/bavaria-yachts-27-sport-for-sale/844774
+apolloduck,844775,Swan 441,,13.52,1979,80000,GBP,"Plymouth, Devon UK",https://yachts.apolloduck.com/boat/swan-441-for-sale/844775
+apolloduck,844777,Frers 44,,13.32,1981,85000,EUR,Howth Ireland,https://yachts.apolloduck.com/boat/frers-44-for-sale/844777
+apolloduck,844781,Hillyard 9 Ton,,9.75,1970,8000,GBP,"Plymouth, Devon UK",https://yachts.apolloduck.com/boat/hillyard-9-ton-for-sale/844781
+apolloduck,844782,Hanse 461,,14.20,2006,114950,GBP,Preveza Greece,https://yachts.apolloduck.com/boat/hanse-461-for-sale/844782
+apolloduck,844784,Westerly Konsort Duo,,8.79,1986,14000,GBP,Swansea UK,https://yachts.apolloduck.com/boat/westerly-konsort-duo-for-sale/844784
+apolloduck,844786,Nicholson 30,,8.84,1972,8500,EUR,Crosshaven Ireland,https://yachts.apolloduck.com/boat/nicholson-30-for-sale/844786
+apolloduck,844795,Hanse 301,,8.99,2001,24950,GBP,Swansea UK,https://yachts.apolloduck.com/boat/hanse-301-for-sale/844795
+apolloduck,844796,Rival 41 Ac,,12.50,1980,69000,GBP,Cardiff UK,https://yachts.apolloduck.com/boat/rival-41-ac-for-sale/844796
+apolloduck,844798,Endurance 44,,,1994,79000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/endurance-44-for-sale/844798
+apolloduck,844799,Beneteau Oceanis 40 Cc,,12.80,2000,105000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/beneteau-oceanis-40-cc-for-sale/844799
+apolloduck,844800,Etap 30I,,9.35,1997,38000,EUR,Dun Laoghaire Ireland,https://yachts.apolloduck.com/boat/etap-30i-for-sale/844800
+apolloduck,844801,Dufour 455 Grand Large,,13.76,2006,125000,EUR,Dun Laoghaire Ireland,https://yachts.apolloduck.com/boat/dufour-455-grand-large-for-sale/844801
+apolloduck,844802,Jeanneau 54,,16.15,2021,500000,EUR,BODRUM Turkey,https://yachts.apolloduck.com/boat/jeanneau-54-for-sale/844802
+apolloduck,844804,Sailing Yachts Gulet,,16.76,1985,370000,EUR,BODRUM Turkey,https://yachts.apolloduck.com/boat/sailing-yachts-gulet-for-sale/844804
+apolloduck,844805,Jeanneau 57,,17.00,2010,375000,EUR,Gocek Turkey,https://yachts.apolloduck.com/boat/jeanneau-57-for-sale/844805
+apolloduck,844807,Fountaine Pajot Astrea 42,,12.80,2023,529000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/fountaine-pajot-astrea-42-for-sale/844807
+apolloduck,844810,Westerly Griffon,,7.92,1980,6995,GBP,Plymouth UK,https://yachts.apolloduck.com/boat/westerly-griffon-for-sale/844810
+apolloduck,844815,Lagoon 46,,14.02,2021,549000,EUR,Lefkada Greece,https://yachts.apolloduck.com/boat/lagoon-46-for-sale/844815
+apolloduck,844816,Sailing Yachts Cruising Yacht,,17.80,1994,160500,EUR,BODRUM Turkey,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/844816
+apolloduck,844817,Nicholson 32,,10.06,1972,11950,EUR,Crosshaven Ireland,https://yachts.apolloduck.com/boat/nicholson-32-for-sale/844817
+apolloduck,844818,Westerly Oceanranger,,11.58,1993,49500,GBP,"Plymouth, Devon UK",https://yachts.apolloduck.com/boat/westerly-oceanranger-for-sale/844818
+apolloduck,844819,Jeanneau Sun Odyssey 440,,12.65,2019,210000,GBP,Preveza Greece,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-440-for-sale/844819
+apolloduck,844820,Beneteau Oceanis 45,,14.02,2012,159000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/beneteau-oceanis-45-for-sale/844820
+apolloduck,844822,Bavaria Yachts 32 Cruiser,,10.30,2004,39500,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/bavaria-yachts-32-cruiser-for-sale/844822
+apolloduck,844823,Bavaria Yachts 42 Cruiser,,12.99,2005,84950,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/bavaria-yachts-42-cruiser-for-sale/844823
+apolloduck,844826,Azuree 46,,14.02,2020,320000,EUR,Bodrum Turkey,https://yachts.apolloduck.com/boat/azuree-46-for-sale/844826
+apolloduck,844832,Jeanneau Sun Odyssey 490,,14.63,2020,200000,EUR,"Preveza, Greece",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-490-for-sale/844832
+apolloduck,844834,Beneteau Oceanis 43,,13.00,2007,105000,EUR,Bodrum Turkey,https://yachts.apolloduck.com/boat/beneteau-oceanis-43-for-sale/844834
+apolloduck,844839,Sailing Yachts Gulet,,31.09,2009,1800000,EUR,Bodrum Turkey,https://yachts.apolloduck.com/boat/sailing-yachts-gulet-for-sale/844839
+apolloduck,844507,Jeanneau Sun Odyssey 380,,11.75,2026,285491,GBP,"Jeanneau factory, UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-380-for-sale/844507
+apolloduck,844841,Jeanneau 57,,17.78,2013,375000,EUR,Corfu Greece,https://yachts.apolloduck.com/boat/jeanneau-57-for-sale/844841
+apolloduck,844842,Bali Catamarans Bali 4 5,,14.05,2016,260000,EUR,"Preveza, Greece",https://yachts.apolloduck.com/boat/bali-catamarans-bali-4-5-for-sale/844842
+apolloduck,844843,Robertson And Caine Leopard 38,,11.58,2010,220000,EUR,Bodrum Turkey,https://yachts.apolloduck.com/boat/robertson-and-caine-leopard-38-for-sale/844843
+apolloduck,844847,Jeanneau Sun Odyssey 32,,9.45,2002,39000,EUR,Dun Laoghaire Ireland,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-32-for-sale/844847
+apolloduck,844848,Beneteau Oceanis 510,,14.97,1993,115000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/beneteau-oceanis-510-for-sale/844848
+apolloduck,844849,Beneteau Oceanis 343,,10.88,2006,52950,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/beneteau-oceanis-343-for-sale/844849
+apolloduck,844853,Bruce Roberts Roberts 40,,13.11,2001,75000,EUR,Dun Laoghaire Ireland,https://yachts.apolloduck.com/boat/bruce-roberts-roberts-40-for-sale/844853
+apolloduck,844854,Jeanneau Sun Odyssey 490,,14.80,2026,329000,GBP,Ex Factory UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-490-for-sale/844854
+apolloduck,844605,Jeanneau Sun Odyssey 380,,11.58,2023,215000,GBP,"Chichester Marina, West Sussex UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-380-for-sale/844605
+apolloduck,844607,Mirage Mirage 28,,8.63,1979,7500,GBP,"Chichester Marina, UK",https://yachts.apolloduck.com/boat/mirage-mirage-28-for-sale/844607
+apolloduck,844674,Hanse 415,,12.40,2014,187500,EUR,Antibes France,https://yachts.apolloduck.com/boat/hanse-415-for-sale/844674
+apolloduck,844723,Beneteau First 40 7,,11.96,1999,66490,EUR,Antibes France,https://yachts.apolloduck.com/boat/beneteau-first-40-7-for-sale/844723
+apolloduck,844739,Beneteau First 47 7,,14.33,1999,119950,EUR,Antibes France,https://yachts.apolloduck.com/boat/beneteau-first-47-7-for-sale/844739
+apolloduck,844747,Beneteau Oceanis 40 Cc,,12.50,2000,72950,EUR,Cannes France,https://yachts.apolloduck.com/boat/beneteau-oceanis-40-cc-for-sale/844747
+apolloduck,844808,Endurance 44,,13.41,1993,74950,EUR,"Saint Laurent du Var, France",https://yachts.apolloduck.com/boat/endurance-44-for-sale/844808
+apolloduck,844837,Beneteau Oceanis 351,,10.36,1994,51500,EUR,Bodrum Aganlar Turkey,https://yachts.apolloduck.com/boat/beneteau-oceanis-351-for-sale/844837
+apolloduck,844855,Jeanneau Sun Odyssey 50 Ds,,15.06,2015,199950,EUR,"Alghero, Sardinia Italy",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-50-ds-for-sale/844855
+apolloduck,844856,Jeanneau 57,,17.78,2010,345000,EUR,"Gouvia marina, Corfu Greece",https://yachts.apolloduck.com/boat/jeanneau-57-for-sale/844856
+apolloduck,844859,Nicholson 31,,9.31,1976,24000,EUR,Dun Laoghaire Ireland,https://yachts.apolloduck.com/boat/nicholson-31-for-sale/844859
+apolloduck,844861,Aganlar Yachts,,26.60,2009,1187000,EUR,Bodrum Turkey,https://yachts.apolloduck.com/boat/aganlar-yachts-for-sale/844861
+apolloduck,844864,Jeanneau Sun Odyssey 41 Ds,,12.34,2017,189000,GBP,Troon Yacht Haven UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-41-ds-for-sale/844864
+apolloduck,844866,Dufour 36 Classic,,10.97,2003,80250,EUR,BODRUM Turkey,https://yachts.apolloduck.com/boat/dufour-36-classic-for-sale/844866
+apolloduck,844867,Hunter Marine Legend 326,,9.73,2003,33000,GBP,"Plymouth, Devon UK",https://yachts.apolloduck.com/boat/hunter-marine-legend-326-for-sale/844867
+apolloduck,844868,Hunter Boats Hb31,,9.30,1985,14000,EUR,Dun Laoghaire Ireland,https://yachts.apolloduck.com/boat/hunter-boats-hb31-for-sale/844868
+apolloduck,844870,Bali Catamarans Bali 4 4,,13.00,2022,510000,EUR,Turkey,https://yachts.apolloduck.com/boat/bali-catamarans-bali-4-4-for-sale/844870
+apolloduck,844871,Bali Catamarans Bali 4 4,,13.09,2024,529000,EUR,Oren near Bodrum Turkey,https://yachts.apolloduck.com/boat/bali-catamarans-bali-4-4-for-sale/844871
+apolloduck,844872,Nicholson 38,,11.53,1973,19500,GBP,Glasson Dock UK,https://yachts.apolloduck.com/boat/nicholson-38-for-sale/844872
+apolloduck,844874,Contention 33,,10.10,1976,10000,GBP,Swansea UK,https://yachts.apolloduck.com/boat/contention-33-for-sale/844874
+apolloduck,844878,Bavaria Yachts C50,,15.43,2018,412000,EUR,Bodrum Turkey,https://yachts.apolloduck.com/boat/bavaria-yachts-c50-for-sale/844878
+apolloduck,844887,Swan 44 Mkii,,13.72,2002,247000,EUR,Lefkada Greece,https://yachts.apolloduck.com/boat/swan-44-mkii-for-sale/844887
+apolloduck,844888,Jeanneau Sun Fast 32,,9.50,1999,25000,GBP,Cowes UK,https://yachts.apolloduck.com/boat/jeanneau-sun-fast-32-for-sale/844888
+apolloduck,844890,Eygthene 24,,7.25,1976,4500,EUR,Dun Laoghaire Ireland,https://yachts.apolloduck.com/boat/eygthene-24-for-sale/844890
+apolloduck,844891,Cornish Crabbers Crabber 22,,8.20,1997,19500,GBP,Troon Yacht Haven UK,https://yachts.apolloduck.com/boat/cornish-crabbers-crabber-22-for-sale/844891
+apolloduck,844899,Beneteau Oceanis 41,,12.43,2015,140000,EUR,Gouvia Marina Greece,https://yachts.apolloduck.com/boat/beneteau-oceanis-41-for-sale/844899
+apolloduck,844901,Beneteau First 31 7,,9.61,2002,32000,EUR,Dun Laoghaire Ireland,https://yachts.apolloduck.com/boat/beneteau-first-31-7-for-sale/844901
+apolloduck,844904,Excess 11,,11.42,2021,275000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/excess-11-for-sale/844904
+apolloduck,844905,Sailing Yachts Cruising Yacht,,15.24,1940,20000,GBP,Swansea UK,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/844905
+apolloduck,844908,Grand Soleil 50,,14.90,2006,229000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/grand-soleil-50-for-sale/844908
+apolloduck,844911,Knysna 500 Se,,15.24,2016,715000,USD,Preveza Greece,https://yachts.apolloduck.com/boat/knysna-500-se-for-sale/844911
+apolloduck,844914,Beneteau Oceanis 46 1,,14.63,2021,299000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/beneteau-oceanis-46-1-for-sale/844914
+apolloduck,844918,Admiralty,,16.15,1944,50000,GBP,"Poole, Dorset UK",https://yachts.apolloduck.com/boat/admiralty-for-sale/844918
+apolloduck,844921,Jeanneau Sun Odyssey 34 2,,10.30,2001,42950,EUR,Crosshaven Ireland,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-34-2-for-sale/844921
+apolloduck,844922,Oyster Yachts 39,,11.89,1978,52500,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/oyster-yachts-39-for-sale/844922
+apolloduck,844925,Bavaria Yachts 40 Cruiser,,12.47,2002,55000,GBP,Corfu Greece,https://yachts.apolloduck.com/boat/bavaria-yachts-40-cruiser-for-sale/844925
+apolloduck,844928,Formosa 51,,15.49,1981,94500,EUR,Lefkada Greece,https://yachts.apolloduck.com/boat/formosa-51-for-sale/844928
+apolloduck,844932,Jeanneau Sun Odyssey 349,,10.34,2015,99000,EUR,Crosshaven Ireland,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-349-for-sale/844932
+apolloduck,844933,Beneteau Oceanis 37,,11.46,2009,74000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/beneteau-oceanis-37-for-sale/844933
+apolloduck,844935,Maxi 1100,,11.17,2002,85500,GBP,Cardiff UK,https://yachts.apolloduck.com/boat/maxi-1100-for-sale/844935
+apolloduck,844942,Beneteau Oceanis 411,,12.34,2000,76000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/beneteau-oceanis-411-for-sale/844942
+apolloduck,844946,Moody 346,,10.52,1991,36950,GBP,Swansea UK,https://yachts.apolloduck.com/boat/moody-346-for-sale/844946
+apolloduck,844948,Sadler 29,,8.66,1982,8499,GBP,Lymington UK,https://yachts.apolloduck.com/boat/sadler-29-for-sale/844948
+apolloduck,844604,Bavaria Yachts 36 Cruiser,,10.97,2004,39950,GBP,Birdham Marina UK,https://yachts.apolloduck.com/boat/bavaria-yachts-36-cruiser-for-sale/844604
+apolloduck,844821,Fountaine Pajot Lavezzi 40,,12.19,2005,205000,EUR,Preveza Greece,https://yachts.apolloduck.com/boat/fountaine-pajot-lavezzi-40-for-sale/844821
+apolloduck,844727,Dufour 365 Grand Large,,10.81,2007,68950,EUR,Saint Laurent du Var France,https://yachts.apolloduck.com/boat/dufour-365-grand-large-for-sale/844727
+apolloduck,828239,Moody 27,,8.23,1984,9995,GBP,North Wales UK,https://yachts.apolloduck.com/boat/moody-27-for-sale/828239
+apolloduck,803629,Alfamarine 51,,14.60,2002,120000,EUR,Greece,https://yachts.apolloduck.com/boat/alfamarine-51-for-sale/803629
+apolloduck,807975,Nicholson 31,,9.14,1976,22500,GBP,BELFAST LOUGH NORTHERN IRELAND UK,https://yachts.apolloduck.com/boat/nicholson-31-for-sale/807975
+apolloduck,844889,Grand Soleil 37,,11.70,2006,124000,EUR,Marmaris Turkey,https://yachts.apolloduck.com/boat/grand-soleil-37-for-sale/844889
+apolloduck,844869,Beneteau Oceanis 41,,12.38,2012,129500,EUR,Antibes France,https://yachts.apolloduck.com/boat/beneteau-oceanis-41-for-sale/844869
+apolloduck,844830,Beneteau Oceanis 31,,9.63,2008,42500,GBP,Dartmouth UK,https://yachts.apolloduck.com/boat/beneteau-oceanis-31-for-sale/844830
+apolloduck,844903,Bali Catamarans Bali 5 4,,16.80,2020,1250000,EUR,Bodrum Turkey,https://yachts.apolloduck.com/boat/bali-catamarans-bali-5-4-for-sale/844903
+apolloduck,749381,Sailing Yachts Gulet,,21.80,1989,,,Greece Greece,https://yachts.apolloduck.com/boat/sailing-yachts-gulet-for-sale/749381
+apolloduck,844900,Island Packet Ip320,,10.13,2000,75000,GBP,Troon Yacht Haven UK,https://yachts.apolloduck.com/boat/island-packet-ip320-for-sale/844900
+apolloduck,844913,Cornish Crabbers Crabber 24,,8.60,2021,57500,GBP,Plymouth UK,https://yachts.apolloduck.com/boat/cornish-crabbers-crabber-24-for-sale/844913
 apolloduck,845716,Prout Event 34,,10.36,1990,89000,EUR,La Ràpita Spain,https://yachts.apolloduck.com/boat/prout-event-34-for-sale/845716
 apolloduck,839591,Biga Yachts 292,,8.95,2012,119000,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/biga-yachts-292-for-sale/839591
 apolloduck,700403,Twister 28,,8.53,1969,13950,GBP,STRANGFORD LOUGH NORTHERN IRELAND UK,https://yachts.apolloduck.com/boat/twister-28-for-sale/700403
 apolloduck,839592,Malo 40,,13.50,2009,295000,EUR,Contact De Valk Sint Annaland Netherlands,https://yachts.apolloduck.com/boat/malo-40-for-sale/839592
-apolloduck,783868,Wauquiez Gladiateur 33,,10.00,1979,22000,EUR,Ireland,https://yachts.apolloduck.com/boat/wauquiez-gladiateur-33-for-sale/783868
+apolloduck,783868,Wauquiez Gladiateur 33,,10.00,1979,19000,EUR,Ireland,https://yachts.apolloduck.com/boat/wauquiez-gladiateur-33-for-sale/783868
 apolloduck,817551,Moody 27,,8.43,1983,9500,GBP,Mylor Creek UK,https://yachts.apolloduck.com/boat/moody-27-for-sale/817551
 apolloduck,836126,Lagoon 450 F,,13.39,2014,345000,EUR,Greece,https://yachts.apolloduck.com/boat/lagoon-450-f-for-sale/836126
 apolloduck,844937,Jeanneau Sun Odyssey 39I,,11.86,2007,89000,EUR,Dun Laoghaire Ireland,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-39i-for-sale/844937
@@ -117,7 +420,6 @@ apolloduck,845698,Morgan Yachts 40,,12.19,1972,22000,USD,Luperon Dominican Repub
 apolloduck,844466,Trident Marine Warrior 40,,12.00,1990,69950,GBP,"Grimsby, UK",https://yachts.apolloduck.com/boat/trident-marine-warrior-40-for-sale/844466
 apolloduck,845700,Pogo 12 50,,12.19,2012,199000,USD,Peakes Boatyard Trinidad And Tobago,https://yachts.apolloduck.com/boat/pogo-12-50-for-sale/845700
 apolloduck,844567,Bavaria Yachts 32 Cruiser,,10.29,2004,29950,GBP,"Bosham, West Sussex UK",https://yachts.apolloduck.com/boat/bavaria-yachts-32-cruiser-for-sale/844567
-apolloduck,845701,Corbin 39,,11.89,1979,52000,USD,Luperon Dominican Republic,https://yachts.apolloduck.com/boat/corbin-39-for-sale/845701
 apolloduck,789559,Robertson And Caine Leopard 58,,17.37,2016,899000,USD,Tortola British Virgin Islands,https://yachts.apolloduck.com/boat/robertson-and-caine-leopard-58-for-sale/789559
 apolloduck,811150,Sailing Yachts Catamaran,,12.19,2022,379000,USD,Tortola British Virgin Islands,https://yachts.apolloduck.com/boat/sailing-yachts-catamaran-for-sale/811150
 apolloduck,770122,Warwick 46,,14.02,1987,135000,USD,Jolly Harbour Antigua And Barbuda,https://yachts.apolloduck.com/boat/warwick-46-for-sale/770122
@@ -141,12 +443,12 @@ apolloduck,844453,Fisher Freeward 25,,7.62,1977,12500,GBP,"Chatham Marina, Chath
 apolloduck,844471,Beneteau Oceanis 55,,16.80,2015,305000,EUR,Barcelona Spain,https://yachts.apolloduck.com/boat/beneteau-oceanis-55-for-sale/844471
 apolloduck,844458,Halmatic 30,,8.99,1984,22500,GBP,"Ramsgate Marina Kent, UK",https://yachts.apolloduck.com/boat/halmatic-30-for-sale/844458
 apolloduck,842580,Hunter Marine Legend 335,,10.16,1989,24950,GBP,Brighton UK,https://yachts.apolloduck.com/boat/hunter-marine-legend-335-for-sale/842580
-apolloduck,747012,Danish Rose 33,,9.95,1997,59500,EUR,Hoogeveen Netherlands,https://yachts.apolloduck.com/boat/danish-rose-33-for-sale/747012
 apolloduck,841224,Southerly 100,,9.75,1989,22950,GBP,Langstone harbour UK,https://yachts.apolloduck.com/boat/southerly-100-for-sale/841224
+apolloduck,747012,Danish Rose 33,,9.95,1997,59500,EUR,Hoogeveen Netherlands,https://yachts.apolloduck.com/boat/danish-rose-33-for-sale/747012
 apolloduck,827253,Moody 35,,10.67,1993,55000,GBP,UK,https://yachts.apolloduck.com/boat/moody-35-for-sale/827253
 apolloduck,832749,Aira 22,,7.00,2023,23000,EUR,Ireland,https://yachts.apolloduck.com/boat/aira-22-for-sale/832749
 apolloduck,821454,Moody 31 Mkii,,9.41,1986,25000,GBP,Wicor Marine UK,https://yachts.apolloduck.com/boat/moody-31-mkii-for-sale/821454
-apolloduck,813407,Archambault A40,,11.98,2008,135000,GBP,"Brightlingsea, Essex UK",https://yachts.apolloduck.com/boat/archambault-a40-for-sale/813407
+apolloduck,813407,Archambault A40,,11.98,2008,137500,GBP,"Brightlingsea, Essex UK",https://yachts.apolloduck.com/boat/archambault-a40-for-sale/813407
 apolloduck,845620,Bavaria Yachts C38,,11.31,2023,280000,EUR,Cala Dor Spain,https://yachts.apolloduck.com/boat/bavaria-yachts-c38-for-sale/845620
 apolloduck,845618,Jeanneau Sun Odyssey 32,,9.45,2005,59000,EUR,Lisboa Portugal,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-32-for-sale/845618
 apolloduck,845621,Sailing Yachts Catamaran,,15.05,2018,599000,EUR,Barcelona Spain,https://yachts.apolloduck.com/boat/sailing-yachts-catamaran-for-sale/845621
@@ -263,15 +565,15 @@ apolloduck,845031,Comfort 30,,9.09,1978,8999,GBP,Ocean Quay UK,https://yachts.ap
 apolloduck,845032,Beneteau First 285,,8.38,1989,19999,GBP,Gosport UK,https://yachts.apolloduck.com/boat/beneteau-first-285-for-sale/845032
 apolloduck,845034,Beneteau First 31 7,,9.61,2005,34995,GBP,Lymington UK,https://yachts.apolloduck.com/boat/beneteau-first-31-7-for-sale/845034
 apolloduck,845036,Westerly Storm,,10.31,1987,23999,GBP,Gosport UK,https://yachts.apolloduck.com/boat/westerly-storm-for-sale/845036
-apolloduck,845037,Dragonfly 800,,8.00,1992,20999,GBP,Keyhaven UK,https://yachts.apolloduck.com/boat/dragonfly-800-for-sale/845037
 apolloduck,845038,Elan 384I,,11.58,2006,54995,GBP,Lymington UK,https://yachts.apolloduck.com/boat/elan-384i-for-sale/845038
+apolloduck,845037,Dragonfly 800,,8.00,1992,20999,GBP,Keyhaven UK,https://yachts.apolloduck.com/boat/dragonfly-800-for-sale/845037
 apolloduck,845026,Bruce Roberts Spray 40,,13.72,2010,99999,GBP,Lymington UK,https://yachts.apolloduck.com/boat/bruce-roberts-spray-40-for-sale/845026
 apolloduck,845531,Sailing Yachts Cruising Yacht,,15.00,1982,59000,GBP,Kent UK,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/845531
 apolloduck,845050,Hustler 32,,9.85,1999,7499,GBP,Gosport UK,https://yachts.apolloduck.com/boat/hustler-32-for-sale/845050
 apolloduck,845042,Lm 27,,8.35,1989,19999,GBP,Lymington UK,https://yachts.apolloduck.com/boat/lm-27-for-sale/845042
 apolloduck,845043,Penpol 27,,8.13,1981,6995,GBP,Lymington UK,https://yachts.apolloduck.com/boat/penpol-27-for-sale/845043
-apolloduck,845045,Viko S 21,,6.50,2023,34999,GBP,Lymington UK,https://yachts.apolloduck.com/boat/viko-s-21-for-sale/845045
 apolloduck,845046,Bavaria Yachts 42 Cruiser,,12.99,2004,94999,GBP,Gosport UK,https://yachts.apolloduck.com/boat/bavaria-yachts-42-cruiser-for-sale/845046
+apolloduck,845045,Viko S 21,,6.50,2023,34999,GBP,Lymington UK,https://yachts.apolloduck.com/boat/viko-s-21-for-sale/845045
 apolloduck,845047,Jeanneau Sun Odyssey 24 2,,7.30,1998,12995,GBP,Christchurch UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-24-2-for-sale/845047
 apolloduck,845048,Malo 34,,10.60,1991,49995,GBP,Oban UK,https://yachts.apolloduck.com/boat/malo-34-for-sale/845048
 apolloduck,845049,Hunter Marine Legend 356,,10.82,2003,59999,GBP,Eastney UK,https://yachts.apolloduck.com/boat/hunter-marine-legend-356-for-sale/845049
@@ -324,7 +626,7 @@ apolloduck,845138,Albin Ballad,,9.12,1973,5500,EUR,Crosshaven Ireland,https://ya
 apolloduck,845139,Dufour 36 Classic,,11.08,2002,75000,EUR,Rossbrin Ireland,https://yachts.apolloduck.com/boat/dufour-36-classic-for-sale/845139
 apolloduck,845140,Moody 33 S,,10.00,1981,27950,EUR,Crosshaven Ireland,https://yachts.apolloduck.com/boat/moody-33-s-for-sale/845140
 apolloduck,845142,Jeanneau Sun Dream 28,,8.99,1988,5995,GBP,"Largs, North Ayrshire UK",https://yachts.apolloduck.com/boat/jeanneau-sun-dream-28-for-sale/845142
-apolloduck,845144,Jeanneau Sun Odyssey 349,,10.30,2016,105000,GBP,Largs Yacht Haven UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-349-for-sale/845144
+apolloduck,845144,Jeanneau Sun Odyssey 349,,10.30,2016,105000,GBP,"Largs Yacht Haven, UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-349-for-sale/845144
 apolloduck,845145,Bavaria Yachts 46 Cruiser,,13.00,2015,206000,EUR,BODRUM Turkey,https://yachts.apolloduck.com/boat/bavaria-yachts-46-cruiser-for-sale/845145
 apolloduck,845146,Jeanneau Sun Odyssey 42 Ds,,12.93,2008,115000,GBP,"Troon Yacht Haven, UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-42-ds-for-sale/845146
 apolloduck,845147,Twister 28,,8.43,1964,27500,GBP,Troon Yacht Haven UK,https://yachts.apolloduck.com/boat/twister-28-for-sale/845147
@@ -346,7 +648,6 @@ apolloduck,801325,Jeanneau Sun Odyssey 440,,13.11,2021,269950,GBP,"Salcombe, Dev
 apolloduck,836012,Moody 35,,10.36,1993,44950,GBP,"Pwllheli, Gwynedd UK",https://yachts.apolloduck.com/boat/moody-35-for-sale/836012
 apolloduck,841921,Beneteau First 211,,6.25,2001,12500,GBP,Chichester UK,https://yachts.apolloduck.com/boat/beneteau-first-211-for-sale/841921
 apolloduck,813262,Beneteau Cyclades 50 5,,14.99,1997,129000,EUR,Contact De Valk Almeria Spain,https://yachts.apolloduck.com/boat/beneteau-cyclades-50-5-for-sale/813262
-apolloduck,812286,J Boats J97,,9.70,2013,72500,GBP,Ramsgate UK,https://yachts.apolloduck.com/boat/j-boats-j97-for-sale/812286
 apolloduck,803239,Jeanneau Sun Odyssey 415,,12.95,2027,,,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-415-for-sale/803239
 apolloduck,825059,Hunter Marine Legend 33,,10.21,2012,49950,GBP,Conwy Marina UK,https://yachts.apolloduck.com/boat/hunter-marine-legend-33-for-sale/825059
 apolloduck,832242,Hunter Boats Pilot 27,,8.45,2002,23900,GBP,"Bangor, Down UK",https://yachts.apolloduck.com/boat/hunter-boats-pilot-27-for-sale/832242
@@ -364,12 +665,10 @@ apolloduck,824178,Westerly W33,,10.11,1978,12500,GBP,"Gosport, ENG UK",https://y
 apolloduck,836006,Thames Marine Mirage 28,,8.60,1978,3750,GBP,Tollesbury Marina UK,https://yachts.apolloduck.com/boat/thames-marine-mirage-28-for-sale/836006
 apolloduck,836000,Jeanneau Sun Odyssey 37,,11.40,2003,85000,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-37-for-sale/836000
 apolloduck,835999,Beneteau First 27,,8.00,1980,10995,GBP,Southampton UK,https://yachts.apolloduck.com/boat/beneteau-first-27-for-sale/835999
-apolloduck,838778,Moody 33 Mki,,10.60,1978,15950,GBP,East Down Yacht Club UK,https://yachts.apolloduck.com/boat/moody-33-mki-for-sale/838778
 apolloduck,845501,Hunter Boats Horizon 272273,,8.15,1994,6950,GBP,Chatham UK,https://yachts.apolloduck.com/boat/hunter-boats-horizon-272273-for-sale/845501
 apolloduck,839397,Lagoon 42,,12.80,2019,345000,EUR,Greece,https://yachts.apolloduck.com/boat/lagoon-42-for-sale/839397
 apolloduck,821965,Gib Sea 282,,8.40,1989,16500,GBP,"Fareham, Hampshire UK",https://yachts.apolloduck.com/boat/gib-sea-282-for-sale/821965
 apolloduck,837152,Westerly Konsort Duo,,8.79,1986,14000,GBP,River Hamble UK,https://yachts.apolloduck.com/boat/westerly-konsort-duo-for-sale/837152
-apolloduck,838785,Jeanneau Rush,,9.10,1980,16000,GBP,Hamble UK,https://yachts.apolloduck.com/boat/jeanneau-rush-for-sale/838785
 apolloduck,791387,Jeanneau Sun Odyssey 29 2,,8.80,1998,26950,GBP,"Milford Haven, Pembrokeshire UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-29-2-for-sale/791387
 apolloduck,842743,Hawk 20,,6.00,1999,7500,GBP,Plymouth UK,https://yachts.apolloduck.com/boat/hawk-20-for-sale/842743
 apolloduck,791386,Delphia 29,,8.60,2005,22000,GBP,"Neyland, Pembrokeshire UK",https://yachts.apolloduck.com/boat/delphia-29-for-sale/791386
@@ -381,7 +680,6 @@ apolloduck,839385,Beneteau Excess,,14.76,2023,780000,EUR,Valencia Spain,https://
 apolloduck,839382,Colvic Victor 35,,10.44,1980,12000,GBP,Ipswich UK,https://yachts.apolloduck.com/boat/colvic-victor-35-for-sale/839382
 apolloduck,841058,Swallow Boats Bay Cruiser 20,,6.17,2015,27950,GBP,Exmouth UK UK,https://yachts.apolloduck.com/boat/swallow-boats-bay-cruiser-20-for-sale/841058
 apolloduck,839379,Moody S31,,9.68,1994,37950,GBP,Dartmouth UK,https://yachts.apolloduck.com/boat/moody-s31-for-sale/839379
-apolloduck,835326,Jeanneau Sun Odyssey 32,,9.60,2003,33950,GBP,North Fambridge UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-32-for-sale/835326
 apolloduck,820149,Bavaria Yachts 37 Cruiser,,,2017,109000,GBP,"Plymouth, Devon UK",https://yachts.apolloduck.com/boat/bavaria-yachts-37-cruiser-for-sale/820149
 apolloduck,839357,Hunter Boats Horizon 26,,8.03,1985,9995,GBP,Conwy Marina UK,https://yachts.apolloduck.com/boat/hunter-boats-horizon-26-for-sale/839357
 apolloduck,839358,Fisher 30,,9.14,1973,24995,GBP,Northumberland UK,https://yachts.apolloduck.com/boat/fisher-30-for-sale/839358
@@ -396,9 +694,7 @@ apolloduck,835943,Bruce Roberts Spray 28,,8.53,1992,9995,GBP,Hayling Island UK,h
 apolloduck,813137,Jeanneau Sunshine 36,,11.10,1984,15000,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/jeanneau-sunshine-36-for-sale/813137
 apolloduck,824146,Bruce Roberts Roberts 434,,13.11,1995,59000,EUR,Licata Italy,https://yachts.apolloduck.com/boat/bruce-roberts-roberts-434-for-sale/824146
 apolloduck,820097,Moody 36 Cc,,10.67,1997,79500,GBP,Birdham Pool UK,https://yachts.apolloduck.com/boat/moody-36-cc-for-sale/820097
-apolloduck,838724,Cornish Crabbers Shrimper 19,,5.80,1991,8250,GBP,Devon UK,https://yachts.apolloduck.com/boat/cornish-crabbers-shrimper-19-for-sale/838724
 apolloduck,820091,Bavaria Yachts 31,,9.76,2008,34950,GBP,Salcombe UK,https://yachts.apolloduck.com/boat/bavaria-yachts-31-for-sale/820091
-apolloduck,838714,Bavaria Yachts 39 Cruiser,,12.14,2006,69950,GBP,Weymouth UK,https://yachts.apolloduck.com/boat/bavaria-yachts-39-cruiser-for-sale/838714
 apolloduck,839349,Malo 40,,12.65,2006,249000,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/malo-40-for-sale/839349
 apolloduck,839350,Hallberg Rassy 36,,10.87,1993,99500,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/hallberg-rassy-36-for-sale/839350
 apolloduck,843194,Norfolk Gypsy,,5.79,1997,21500,GBP,UK,https://yachts.apolloduck.com/boat/norfolk-gypsy-for-sale/843194
@@ -414,43 +710,37 @@ apolloduck,845482,Cornish Crabbers Shrimper 19,,6.00,1996,11000,GBP,UK,https://y
 apolloduck,467081,Winga 78,,7.85,1979,23950,GBP,BELFAST LOUGH NORTHERN IRELAND UK,https://yachts.apolloduck.com/boat/winga-78-for-sale/467081
 apolloduck,831111,Sailing Yachts Cruising Yacht,,11.58,1998,109000,GBP,BELFAST LOUGH NORTHERN IRELAND UK,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/831111
 apolloduck,820078,Sailing Yachts Cruising Yacht,,14.00,2000,87000,EUR,Contact De Valk Kiel Germany,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/820078
-apolloduck,841046,Beneteau Cyclades 50 4,,15.65,2007,125000,EUR,Ostend Belgium,https://yachts.apolloduck.com/boat/beneteau-cyclades-50-4-for-sale/841046
 apolloduck,828014,Jeanneau Sun Odyssey 37,,10.41,2001,52500,GBP,UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-37-for-sale/828014
+apolloduck,841046,Beneteau Cyclades 50 4,,15.65,2007,125000,EUR,Ostend Belgium,https://yachts.apolloduck.com/boat/beneteau-cyclades-50-4-for-sale/841046
 apolloduck,794091,Lm 28,,8.84,1983,19500,GBP,Dochgarroch UK,https://yachts.apolloduck.com/boat/lm-28-for-sale/794091
 apolloduck,842507,Etap 28I,,8.53,1991,19950,GBP,"Portland, Dorset UK",https://yachts.apolloduck.com/boat/etap-28i-for-sale/842507
-apolloduck,843373,Westwind 35,,10.67,1982,44000,EUR,Arklow Ireland,https://yachts.apolloduck.com/boat/westwind-35-for-sale/843373
 apolloduck,842499,Jeanneau Sun Fast 3300,,10.11,2020,145000,GBP,"Hamble-le-Rice, Hampshire UK",https://yachts.apolloduck.com/boat/jeanneau-sun-fast-3300-for-sale/842499
 apolloduck,831357,Lagoon 570,,17.20,2004,420000,EUR,Italy,https://yachts.apolloduck.com/boat/lagoon-570-for-sale/831357
 apolloduck,832190,Bavaria Yachts 38 Cruiser,,11.89,2004,69950,EUR,Licata Italy,https://yachts.apolloduck.com/boat/bavaria-yachts-38-cruiser-for-sale/832190
 apolloduck,843073,Whitbread 30,,9.45,1996,23000,GBP,Strangford Lough UK,https://yachts.apolloduck.com/boat/whitbread-30-for-sale/843073
 apolloduck,831482,Sunreef 60,,10.30,2025,,,Croatia,https://yachts.apolloduck.com/boat/sunreef-60-for-sale/831482
 apolloduck,831870,Fountaine Pajot Bahia 46,,14.00,1998,218000,EUR,Greece,https://yachts.apolloduck.com/boat/fountaine-pajot-bahia-46-for-sale/831870
-apolloduck,631793,Pendennis Devonport 67,,20.42,1996,495000,EUR,Dinteloord Netherlands,https://yachts.apolloduck.com/boat/pendennis-devonport-67-for-sale/631793
+apolloduck,631793,Pendennis Devonport 67,,20.42,1996,350000,EUR,Dinteloord Netherlands,https://yachts.apolloduck.com/boat/pendennis-devonport-67-for-sale/631793
 apolloduck,801628,Fabola Diva 451,,13.72,1996,60000,EUR,Lefkas Greece,https://yachts.apolloduck.com/boat/fabola-diva-451-for-sale/801628
 apolloduck,841592,Parker Boats 235,,7.01,2002,16995,GBP,Carsington water UK,https://yachts.apolloduck.com/boat/parker-boats-235-for-sale/841592
 apolloduck,831574,Sunreef 60,,18.30,2022,,,Croatia,https://yachts.apolloduck.com/boat/sunreef-60-for-sale/831574
-apolloduck,805233,Samphire 26,,7.62,1981,4500,GBP,Lowestoft/Oulton UK,https://yachts.apolloduck.com/boat/samphire-26-for-sale/805233
 apolloduck,813096,Jeanneau Sun Odyssey 39I,,11.86,2007,85000,EUR,Greece,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-39i-for-sale/813096
 apolloduck,842498,Hanse 400,,12.10,2008,109000,EUR,Lanzarote Spain,https://yachts.apolloduck.com/boat/hanse-400-for-sale/842498
 apolloduck,682879,Sailing Yachts Cruising Yacht,,9.14,,,,STRANGFORD LOUGH NORTHERN IRELAND UK,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/682879
-apolloduck,838683,Sailing Yachts Cruising Yacht,,15.00,2008,79000,EUR,Alghero Italy,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/838683
 apolloduck,831354,Sailing Yachts Gulet,,19.30,1989,250000,EUR,Greece,https://yachts.apolloduck.com/boat/sailing-yachts-gulet-for-sale/831354
 apolloduck,845479,Beneteau First 260,,7.50,2002,19750,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/beneteau-first-260-for-sale/845479
 apolloduck,323138,Jeanneau Sun Odyssey 34 2,,,2000,,,UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-34-2-for-sale/323138
 apolloduck,845474,Rival 32,,9.75,1974,14000,EUR,Martinique,https://yachts.apolloduck.com/boat/rival-32-for-sale/845474
 apolloduck,842497,Domani Yachts S30,,9.00,2018,79500,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/domani-yachts-s30-for-sale/842497
 apolloduck,740915,Salterns Boats Memory 19,,5.80,2005,9950,GBP,Salcombe UK,https://yachts.apolloduck.com/boat/salterns-boats-memory-19-for-sale/740915
-apolloduck,833111,Soubise Plaisance Azuli F40,,11.40,1986,125000,GBP,Plymouth UK,https://yachts.apolloduck.com/boat/soubise-plaisance-azuli-f40-for-sale/833111
 apolloduck,832164,Beneteau Oceanis 473,,14.30,2004,89950,GBP,"Dover, Kent UK",https://yachts.apolloduck.com/boat/beneteau-oceanis-473-for-sale/832164
 apolloduck,835928,Jeanneau Sun Odyssey 379,,11.34,2014,125000,GBP,Shotley Marina UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-379-for-sale/835928
 apolloduck,835922,Westerly Griffon,,7.92,1982,7950,GBP,Wareham UK,https://yachts.apolloduck.com/boat/westerly-griffon-for-sale/835922
 apolloduck,813939,Morgan Giles 30,,9.14,1989,12500,GBP,Cardiff Bay Yacht Club UK,https://yachts.apolloduck.com/boat/morgan-giles-30-for-sale/813939
 apolloduck,843473,Southerly 100,,10.00,1985,18000,GBP,Penzance UK,https://yachts.apolloduck.com/boat/southerly-100-for-sale/843473
 apolloduck,824113,Van De Stadt Samoa 47,,14.30,1991,249000,EUR,Contact De Valk Sint Annaland Netherlands,https://yachts.apolloduck.com/boat/van-de-stadt-samoa-47-for-sale/824113
-apolloduck,843341,Tradewind 35,,10.67,1990,34950,GBP,Bute UK,https://yachts.apolloduck.com/boat/tradewind-35-for-sale/843341
 apolloduck,789741,Sunbeam 44,,13.41,1995,79500,GBP,Lefkas Greece,https://yachts.apolloduck.com/boat/sunbeam-44-for-sale/789741
 apolloduck,790909,Wauquiez 43Ps,,13.11,2000,177500,EUR,Lefkas Greece,https://yachts.apolloduck.com/boat/wauquiez-43ps-for-sale/790909
-apolloduck,838728,Memory 19,,5.79,,5000,GBP,Dell Quay Marine UK,https://yachts.apolloduck.com/boat/memory-19-for-sale/838728
 apolloduck,772840,Amel Super Maramu,,15.98,1992,110000,EUR,Contact De Valk Portugal Portugal,https://yachts.apolloduck.com/boat/amel-super-maramu-for-sale/772840
 apolloduck,791170,Hallberg Rassy 45,,14.12,1993,175000,EUR,Contact De Valk Asia Thailand,https://yachts.apolloduck.com/boat/hallberg-rassy-45-for-sale/791170
 apolloduck,791176,Excess 15,,14.76,2023,780000,EUR,Valencia Portugal,https://yachts.apolloduck.com/boat/excess-15-for-sale/791176
@@ -509,8 +799,8 @@ apolloduck,835838,Beneteau Cyclades 39,,11.97,2005,79000,GBP,Conwy Marina UK,htt
 apolloduck,832088,Southerly 115,,11.50,1989,62500,GBP,Plymouth UK,https://yachts.apolloduck.com/boat/southerly-115-for-sale/832088
 apolloduck,819854,Nauticat 44,,13.41,1984,89995,GBP,UK,https://yachts.apolloduck.com/boat/nauticat-44-for-sale/819854
 apolloduck,772613,S Yachts 700,,7.32,2004,7995,GBP,Hayling Island UK,https://yachts.apolloduck.com/boat/s-yachts-700-for-sale/772613
-apolloduck,819817,Jeanneau Sun Odyssey 44I,,13.41,2010,134995,USD,St.Lucia Saint Lucia,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-44i-for-sale/819817
 apolloduck,787755,C & C 43 Landfall,,13.11,1982,83900,USD,Marathon USA,https://yachts.apolloduck.com/boat/c-&-c-43-landfall-for-sale/787755
+apolloduck,819817,Jeanneau Sun Odyssey 44I,,13.41,2010,134995,USD,St.Lucia Saint Lucia,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-44i-for-sale/819817
 apolloduck,824050,Hanse 375,,11.35,2011,99000,EUR,Contact De Valk Sint Annaland Netherlands,https://yachts.apolloduck.com/boat/hanse-375-for-sale/824050
 apolloduck,819845,Vindo 50,,10.65,1972,29000,GBP,Ardrossan UK,https://yachts.apolloduck.com/boat/vindo-50-for-sale/819845
 apolloduck,783208,Royal Huisman 49,,14.85,1973,99000,EUR,Portugal Portugal,https://yachts.apolloduck.com/boat/royal-huisman-49-for-sale/783208
@@ -543,7 +833,6 @@ apolloduck,826250,Wauquiez Centurion 32,,9.75,1972,9000,GBP,Falmouth UK,https://
 apolloduck,819584,Contessa 32,,9.75,2023,150000,GBP,Falmouth UK,https://yachts.apolloduck.com/boat/contessa-32-for-sale/819584
 apolloduck,819609,Oyster Yachts 56,,17.49,2004,428000,GBP,Falmouth UK,https://yachts.apolloduck.com/boat/oyster-yachts-56-for-sale/819609
 apolloduck,819789,Cornish Crabbers Shrimper 19,,6.71,1994,9000,GBP,Hayling Island UK,https://yachts.apolloduck.com/boat/cornish-crabbers-shrimper-19-for-sale/819789
-apolloduck,827962,Barbican 33,,9.75,1996,29950,GBP,North Wales UK,https://yachts.apolloduck.com/boat/barbican-33-for-sale/827962
 apolloduck,819647,Rustler 44,,13.50,2011,360000,GBP,Falmouth UK,https://yachts.apolloduck.com/boat/rustler-44-for-sale/819647
 apolloduck,845431,Westerly Falcon,,10.36,1988,31000,GBP,UK,https://yachts.apolloduck.com/boat/westerly-falcon-for-sale/845431
 apolloduck,835055,Corby 33,,10.00,2007,35000,GBP,UK,https://yachts.apolloduck.com/boat/corby-33-for-sale/835055
@@ -566,7 +855,6 @@ apolloduck,823726,Broadblue 385,,11.58,2010,210000,USD,Malaysia,https://yachts.a
 apolloduck,842340,Beneteau 50,,15.24,1997,130000,GBP,River Itchen UK,https://yachts.apolloduck.com/boat/beneteau-50-for-sale/842340
 apolloduck,842341,Moody 31,,9.37,1987,24000,GBP,Clyde North Ayrshire UK,https://yachts.apolloduck.com/boat/moody-31-for-sale/842341
 apolloduck,824002,Bali Catamarans Catsmart,,12.08,2026,392062,EUR,"Southampton, Hampshire UK",https://yachts.apolloduck.com/boat/bali-catamarans-catsmart-for-sale/824002
-apolloduck,812821,Hallberg Rassy 35 Rasmus,,10.36,1974,25000,GBP,North Wales UK,https://yachts.apolloduck.com/boat/hallberg-rassy-35-rasmus-for-sale/812821
 apolloduck,790852,Bavaria Yachts 40 Cruiser,,12.19,2011,124000,EUR,Porto Cheli Greece,https://yachts.apolloduck.com/boat/bavaria-yachts-40-cruiser-for-sale/790852
 apolloduck,835754,X Yachts X 562,,17.23,2001,250000,EUR,Greece,https://yachts.apolloduck.com/boat/x-yachts-x-562-for-sale/835754
 apolloduck,843190,Jeanneau Sun Odyssey 42 Ds,,13.00,2008,119000,GBP,Padstow uk UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-42-ds-for-sale/843190
@@ -580,7 +868,7 @@ apolloduck,772698,Honnor Marine Cape Cutter 19,,7.20,2004,12500,GBP,UK,https://y
 apolloduck,842359,Leisure 20,,6.09,1983,3500,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/leisure-20-for-sale/842359
 apolloduck,842355,Beneteau Oceanis 361,,11.10,2000,49000,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/beneteau-oceanis-361-for-sale/842355
 apolloduck,845405,Tony Castro Ac 45,,13.41,1989,135000,GBP,Southampton UK,https://yachts.apolloduck.com/boat/tony-castro-ac-45-for-sale/845405
-apolloduck,842354,Jeanneau Sun Odyssey 36I,,10.94,2011,55000,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-36i-for-sale/842354
+apolloduck,842354,Jeanneau Sun Odyssey 36I,,10.94,2011,49000,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-36i-for-sale/842354
 apolloduck,843406,Scanmar 35,,11.20,1983,33000,EUR,Almerimar Spain,https://yachts.apolloduck.com/boat/scanmar-35-for-sale/843406
 apolloduck,827889,Westerly Conway,,10.90,1975,33000,GBP,Isle of Wight UK,https://yachts.apolloduck.com/boat/westerly-conway-for-sale/827889
 apolloduck,827088,Bavaria Yachts 37 Cruiser,,11.30,2015,99950,GBP,"Swanwick Marina, Hampshire UK",https://yachts.apolloduck.com/boat/bavaria-yachts-37-cruiser-for-sale/827088
@@ -768,15 +1056,14 @@ apolloduck,812318,Sailing Yachts Motor Sailer,,13.30,1992,99000,EUR,Contact De V
 apolloduck,840613,Hunter Boats Pilot 27,,8.23,1999,17500,GBP,UK,https://yachts.apolloduck.com/boat/hunter-boats-pilot-27-for-sale/840613
 apolloduck,801840,Rollins,,17.07,2008,299995,USD,St.Lucia Saint Lucia,https://yachts.apolloduck.com/boat/rollins-for-sale/801840
 apolloduck,801870,Maxi 80,,8.25,1992,23500,EUR,Portugal Portugal,https://yachts.apolloduck.com/boat/maxi-80-for-sale/801870
-apolloduck,836162,Solaris Sunbeam 24,,7.32,1989,29950,GBP,Deganwy UK,https://yachts.apolloduck.com/boat/solaris-sunbeam-24-for-sale/836162
 apolloduck,845254,Beneteau First 22,,6.95,1980,6250,EUR,Ireland,https://yachts.apolloduck.com/boat/beneteau-first-22-for-sale/845254
 apolloduck,801851,Sailing Yachts Cruising Yacht,,12.40,1970,9995,GBP,Brightlingsea UK,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/801851
 apolloduck,838974,Hunter Boats Channel 31,,9.80,2001,33000,GBP,Hamble UK,https://yachts.apolloduck.com/boat/hunter-boats-channel-31-for-sale/838974
 apolloduck,801850,Beneteau Cyclades 43 4,,13.26,2008,110000,EUR,Contact De Valk Almeria Spain,https://yachts.apolloduck.com/boat/beneteau-cyclades-43-4-for-sale/801850
 apolloduck,838972,Cal 2 46,,14.00,1974,159500,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/cal-2-46-for-sale/838972
 apolloduck,735211,Jeanneau Sun Fizz 40,,12.19,1983,36070,GBP,Athens Greece,https://yachts.apolloduck.com/boat/jeanneau-sun-fizz-40-for-sale/735211
-apolloduck,842808,Sadler 32,,9.60,1982,25000,GBP,Lochnell Boat Yard UK,https://yachts.apolloduck.com/boat/sadler-32-for-sale/842808
 apolloduck,840608,Cornish Crabbers Crabber 24,,8.60,2018,48500,GBP,Torquay UK,https://yachts.apolloduck.com/boat/cornish-crabbers-crabber-24-for-sale/840608
+apolloduck,842808,Sadler 32,,9.60,1982,25000,GBP,Lochnell Boat Yard UK,https://yachts.apolloduck.com/boat/sadler-32-for-sale/842808
 apolloduck,835510,Jeanneau Sun Odyssey 45 2,,14.15,2002,85000,EUR,Greece,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-45-2-for-sale/835510
 apolloduck,840542,Hunter Boats Pilot 27,,9.00,1999,17500,GBP,UK,https://yachts.apolloduck.com/boat/hunter-boats-pilot-27-for-sale/840542
 apolloduck,835513,Catalina 42 Mkii Three Cabin,,12.50,2004,89995,GBP,Hayling Island UK,https://yachts.apolloduck.com/boat/catalina-42-mkii-three-cabin-for-sale/835513
@@ -865,13 +1152,12 @@ apolloduck,760682,Bavaria Yachts C46,,14.50,,399950,GBP,"Poole, Dorset UK",https
 apolloduck,801092,Beneteau Oceanis 393,,11.98,2004,85000,USD,Panama,https://yachts.apolloduck.com/boat/beneteau-oceanis-393-for-sale/801092
 apolloduck,817421,Humphrey H22,,6.71,2002,7900,GBP,Plymouth UK,https://yachts.apolloduck.com/boat/humphrey-h22-for-sale/817421
 apolloduck,842060,Grand Soleil 40,,12.26,2005,119000,EUR,Contact De Valk Portugal Portugal,https://yachts.apolloduck.com/boat/grand-soleil-40-for-sale/842060
-apolloduck,842059,Sailing Yachts Cruising Yacht,,16.75,2011,475000,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/842059
+apolloduck,842059,Sailing Yachts Cruising Yacht,,16.75,2011,425000,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/842059
 apolloduck,823651,Hanse 312,,9.45,2003,39995,GBP,Poole Cobbs Quay UK,https://yachts.apolloduck.com/boat/hanse-312-for-sale/823651
 apolloduck,812077,Bloemsma 1050 Kotter,,14.68,1980,145000,EUR,Contact De Valk Monnickendam Netherlands,https://yachts.apolloduck.com/boat/bloemsma-1050-kotter-for-sale/812077
 apolloduck,823641,Bavaria Yachts 34 Cruiser,,10.40,1999,50000,EUR,Portugal Portugal,https://yachts.apolloduck.com/boat/bavaria-yachts-34-cruiser-for-sale/823641
 apolloduck,835400,Beneteau Oceanis 523,,16.20,2005,160000,GBP,LEROS Turkey,https://yachts.apolloduck.com/boat/beneteau-oceanis-523-for-sale/835400
 apolloduck,838863,Bowman 40,,12.17,1991,74995,GBP,Brixham UK,https://yachts.apolloduck.com/boat/bowman-40-for-sale/838863
-apolloduck,841099,Newbridge Corribee Mk2,,6.70,1984,3500,GBP,Woodbridge UK,https://yachts.apolloduck.com/boat/newbridge-corribee-mk2-for-sale/841099
 apolloduck,835355,Jeanneau Sun Odyssey 419,,11.99,2017,155000,EUR,Contact De Valk Corfu Greece,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-419-for-sale/835355
 apolloduck,835354,Jeanneau Sun Odyssey 349,,9.98,2017,135000,EUR,Contact De Valk Corfu Greece,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-349-for-sale/835354
 apolloduck,835350,Beneteau Oceanis 38,,11.50,2016,89000,EUR,Cannigione Italy,https://yachts.apolloduck.com/boat/beneteau-oceanis-38-for-sale/835350
@@ -934,7 +1220,7 @@ apolloduck,718683,Koopmans 33,,10.00,1984,49500,EUR,Zwartsluis Netherlands,https
 apolloduck,771102,Oysterman 22,,9.45,1983,5000,GBP,Dartmouth UK,https://yachts.apolloduck.com/boat/oysterman-22-for-sale/771102
 apolloduck,835267,Alden Challenger,,11.58,1962,35000,GBP,"Pwllheli, Gwynedd UK",https://yachts.apolloduck.com/boat/alden-challenger-for-sale/835267
 apolloduck,835261,Dufour 50 Prestige,,14.94,1999,170000,EUR,Algarve Portugal,https://yachts.apolloduck.com/boat/dufour-50-prestige-for-sale/835261
-apolloduck,835260,Beneteau First 211,,6.25,2003,12450,GBP,"Southampton, Hampshire UK",https://yachts.apolloduck.com/boat/beneteau-first-211-for-sale/835260
+apolloduck,835260,Beneteau First 211,,6.25,2003,12450,GBP,"Lower Swanwick, Hampshire UK",https://yachts.apolloduck.com/boat/beneteau-first-211-for-sale/835260
 apolloduck,835266,Jeanneau Sun Odyssey 40 3,,12.20,2004,69995,GBP,Whitehaven UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-40-3-for-sale/835266
 apolloduck,823553,Jeanneau Sun Odyssey 440,,13.39,2023,270000,EUR,Gocek Turkey,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-440-for-sale/823553
 apolloduck,823552,Jeanneau Sun Odyssey 440,,13.39,2023,270000,EUR,Kas Turkey,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-440-for-sale/823552
@@ -955,7 +1241,6 @@ apolloduck,801263,Gecco 39,,11.89,1986,28500,GBP,Hamble UK,https://yachts.apollo
 apolloduck,779996,Shipman 28,,8.86,1974,29000,EUR,Portugal Portugal,https://yachts.apolloduck.com/boat/shipman-28-for-sale/779996
 apolloduck,730788,Sailing Yachts Cruising Yacht,,18.00,2020,299000,EUR,Contact De Valk Corfu Tunisia,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/730788
 apolloduck,831555,Tofinou 7,,7.00,1990,12000,EUR,Malahide Ireland,https://yachts.apolloduck.com/boat/tofinou-7-for-sale/831555
-apolloduck,831072,North Sea Craft Samphire 23,,7.00,1977,5000,GBP,Granton Marina UK,https://yachts.apolloduck.com/boat/north-sea-craft-samphire-23-for-sale/831072
 apolloduck,822117,Farr 50,,15.25,1992,52476,GBP,Ipswich UK,https://yachts.apolloduck.com/boat/farr-50-for-sale/822117
 apolloduck,807895,Bolero 25,,7.62,1975,6000,GBP,COUNTY ANTRIM UK,https://yachts.apolloduck.com/boat/bolero-25-for-sale/807895
 apolloduck,789643,Jeanneau Sun Odyssey 49,,14.94,2004,99950,GBP,Eastbourne UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-49-for-sale/789643
@@ -1017,7 +1302,6 @@ apolloduck,835143,Van De Stadt 48,,14.30,2007,299500,EUR,Contact De Valk A Coru�
 apolloduck,786442,Colvic Liberator 35,,10.67,1984,13950,GBP,"Pwllheli, Gwynedd UK",https://yachts.apolloduck.com/boat/colvic-liberator-35-for-sale/786442
 apolloduck,844402,Bavaria Yachts 51 Cruiser,,15.85,2017,279900,USD,St George Grenada,https://yachts.apolloduck.com/boat/bavaria-yachts-51-cruiser-for-sale/844402
 apolloduck,844394,Beneteau Oceanis 31,,9.66,2018,65000,EUR,Procida Italy,https://yachts.apolloduck.com/boat/beneteau-oceanis-31-for-sale/844394
-apolloduck,811468,Jeanneau Sun Fast 3600,,10.67,2020,142500,GBP,"St Peter Port, Guernsey UK",https://yachts.apolloduck.com/boat/jeanneau-sun-fast-3600-for-sale/811468
 apolloduck,811476,Bavaria Yachts C42,,12.90,2022,260000,EUR,Valencia Spain,https://yachts.apolloduck.com/boat/bavaria-yachts-c42-for-sale/811476
 apolloduck,811467,Jeanneau Sun Odyssey 42I,,12.50,2006,79500,GBP,"Lymington, Hampshire UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-42i-for-sale/811467
 apolloduck,838646,Lagoon 450 F,,13.72,2016,,,Malaysia,https://yachts.apolloduck.com/boat/lagoon-450-f-for-sale/838646
@@ -1071,9 +1355,9 @@ apolloduck,827169,Seawolf 26,,8.20,1982,4999,GBP,Cardigan UK,https://yachts.apol
 apolloduck,820647,Sailing Yachts Day Sailer,,7.30,,4950,GBP,Beccles UK,https://yachts.apolloduck.com/boat/sailing-yachts-day-sailer-for-sale/820647
 apolloduck,831402,Alubat Ovni 47,,14.02,1993,168500,EUR,"Licata, Sicily Italy",https://yachts.apolloduck.com/boat/alubat-ovni-47-for-sale/831402
 apolloduck,823398,Lagoon 500,,15.54,2012,615000,USD,Langkawi Malaysia,https://yachts.apolloduck.com/boat/lagoon-500-for-sale/823398
-apolloduck,787634,Beneteau Oceanis 373,,11.25,2006,65000,EUR,KILRUSH Ireland,https://yachts.apolloduck.com/boat/beneteau-oceanis-373-for-sale/787634
 apolloduck,841590,Halmatic 30,,8.99,1988,19500,EUR,KILRUSH Ireland,https://yachts.apolloduck.com/boat/halmatic-30-for-sale/841590
 apolloduck,843628,Seaquest Yachts Sj 320,,9.52,2008,55000,EUR,KILRUSH Ireland,https://yachts.apolloduck.com/boat/seaquest-yachts-sj-320-for-sale/843628
+apolloduck,787634,Beneteau Oceanis 373,,11.25,2006,65000,EUR,KILRUSH Ireland,https://yachts.apolloduck.com/boat/beneteau-oceanis-373-for-sale/787634
 apolloduck,700590,Sailing Yachts Cruising Yacht,,10.30,1959,5500,GBP,Essex UK,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/700590
 apolloduck,827200,Rm Yachts Rm 1200,,11.98,2010,155000,EUR,Brest France,https://yachts.apolloduck.com/boat/rm-yachts-rm-1200-for-sale/827200
 apolloduck,844328,Endeavour Yachts 40,,12.19,1982,49900,USD,Hampton USA,https://yachts.apolloduck.com/boat/endeavour-yachts-40-for-sale/844328
@@ -1313,7 +1597,6 @@ apolloduck,821908,Dufour 350 Grand Large,,10.28,2015,,,Croatia,https://yachts.ap
 apolloduck,844163,Beneteau First 26,,8.00,1986,13000,GBP,Levington UK,https://yachts.apolloduck.com/boat/beneteau-first-26-for-sale/844163
 apolloduck,826865,Bronsveen,,14.00,1997,160000,EUR,Contact De Valk Sint Annaland Netherlands,https://yachts.apolloduck.com/boat/bronsveen-for-sale/826865
 apolloduck,826864,Trintella 42,,12.90,1981,75000,EUR,Contact De Valk Thuishaven Netherlands,https://yachts.apolloduck.com/boat/trintella-42-for-sale/826864
-apolloduck,781250,Dufour 385 Grand Large,,11.58,2005,72500,EUR,Leros Greece,https://yachts.apolloduck.com/boat/dufour-385-grand-large-for-sale/781250
 apolloduck,799467,Beneteau First 47 7,,14.50,2002,115000,EUR,Albania,https://yachts.apolloduck.com/boat/beneteau-first-47-7-for-sale/799467
 apolloduck,817764,Bruce Roberts Spray 33,,11.48,1982,17500,GBP,"Neyland, Pembrokeshire UK",https://yachts.apolloduck.com/boat/bruce-roberts-spray-33-for-sale/817764
 apolloduck,835283,Solaris Sunstream 40,,12.18,1992,75000,USD,PORT KLANG Malaysia,https://yachts.apolloduck.com/boat/solaris-sunstream-40-for-sale/835283
@@ -1329,7 +1612,7 @@ apolloduck,831107,Hunter Marine Legend 41Ds,,12.29,2010,109950,GBP,"Gosport, Ham
 apolloduck,834725,Sailing Yachts Cruising Yacht,,30.44,1990,795000,EUR,Contact De Valk Asia Thailand,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/834725
 apolloduck,810480,Dufour 45E Performance,,13.60,2009,150000,EUR,Dublin Ireland,https://yachts.apolloduck.com/boat/dufour-45e-performance-for-sale/810480
 apolloduck,810474,Elan 384I,,11.55,2005,79995,GBP,"Milford Haven, Pembrokeshire UK",https://yachts.apolloduck.com/boat/elan-384i-for-sale/810474
-apolloduck,844152,Hurley 22,,6.71,,1100,GBP,UK,https://yachts.apolloduck.com/boat/hurley-22-for-sale/844152
+apolloduck,844152,Hurley 22,,6.71,,1000,GBP,UK,https://yachts.apolloduck.com/boat/hurley-22-for-sale/844152
 apolloduck,788453,Norfolk Gypsy,,5.79,,20000,GBP,Wells Next The Sea UK,https://yachts.apolloduck.com/boat/norfolk-gypsy-for-sale/788453
 apolloduck,759251,Laurent Giles 65,,19.83,1984,250000,EUR,Contact De Valk Almeria Spain,https://yachts.apolloduck.com/boat/laurent-giles-65-for-sale/759251
 apolloduck,774362,Sailing Yachts Classic Yacht,,11.30,1921,5000,GBP,Shoreham by sea UK,https://yachts.apolloduck.com/boat/sailing-yachts-classic-yacht-for-sale/774362
@@ -1394,7 +1677,7 @@ apolloduck,844126,Elizabethan 30,,9.14,1977,100000,EUR,Greece,https://yachts.apo
 apolloduck,834637,Beneteau First 45F5,,13.90,1995,98500,EUR,Contact De Valk Costa Blanca Spain,https://yachts.apolloduck.com/boat/beneteau-first-45f5-for-sale/834637
 apolloduck,834636,Huisman,,13.56,1969,299000,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/huisman-for-sale/834636
 apolloduck,839899,Bavaria Yachts 38 Ocean,,11.58,1998,99750,USD,North Sound Marina Antigua And Barbuda,https://yachts.apolloduck.com/boat/bavaria-yachts-38-ocean-for-sale/839899
-apolloduck,831039,Jeanneau Sun Odyssey 51,,15.35,1992,120000,EUR,Bordeaux France,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-51-for-sale/831039
+apolloduck,831039,Jeanneau Sun Odyssey 51,,15.35,1992,100000,EUR,Bordeaux France,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-51-for-sale/831039
 apolloduck,831032,Golant Gaffer,,5.71,2014,12995,GBP,Northumberland UK,https://yachts.apolloduck.com/boat/golant-gaffer-for-sale/831032
 apolloduck,831034,Beneteau Oceanis 36 Cc,,11.10,1998,55000,GBP,"Bangor, Down UK",https://yachts.apolloduck.com/boat/beneteau-oceanis-36-cc-for-sale/831034
 apolloduck,499390,Falmouth Quay Punt,,11.28,1909,35000,GBP,Maldon Essex UK,https://yachts.apolloduck.com/boat/falmouth-quay-punt-for-sale/499390
@@ -1409,8 +1692,8 @@ apolloduck,801560,Barbary 32,,9.91,1970,18500,GBP,Falmouth UK,https://yachts.apo
 apolloduck,841548,Beneteau Oceanis 320,,9.23,1988,24000,GBP,Newcastle Upon Tyne UK,https://yachts.apolloduck.com/boat/beneteau-oceanis-320-for-sale/841548
 apolloduck,831021,Grand Soleil 50,,14.93,2006,250000,EUR,Gocek Turkey,https://yachts.apolloduck.com/boat/grand-soleil-50-for-sale/831021
 apolloduck,807244,Sweden Yachts Comfort 34,,10.20,1983,29995,GBP,Penarth UK,https://yachts.apolloduck.com/boat/sweden-yachts-comfort-34-for-sale/807244
-apolloduck,818969,Westerly Fulmar,,9.45,1980,15500,GBP,"Deben Boatyard, Melton UK",https://yachts.apolloduck.com/boat/westerly-fulmar-for-sale/818969
 apolloduck,788196,Sailing Yachts Cruising Yacht,,9.38,1966,24000,EUR,Contact De Valk Corfu Greece,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/788196
+apolloduck,818969,Westerly Fulmar,,9.45,1980,15500,GBP,"Deben Boatyard, Melton UK",https://yachts.apolloduck.com/boat/westerly-fulmar-for-sale/818969
 apolloduck,537492,Dudley Dix Hout Bay,,30.10,1990,795000,GBP,Langkawi Malaysia,https://yachts.apolloduck.com/boat/dudley-dix-hout-bay-for-sale/537492
 apolloduck,810138,Beneteau Oceanis 50,,14.75,2006,149000,EUR,Contact De Valk Almeria Spain,https://yachts.apolloduck.com/boat/beneteau-oceanis-50-for-sale/810138
 apolloduck,810137,Sailing Yachts Cruising Yacht,,15.00,2014,449000,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/810137
@@ -1461,7 +1744,6 @@ apolloduck,834557,Jeanneau Sun Odyssey 34 2,,10.29,1997,24950,GBP,"Portsmouth, H
 apolloduck,834546,Bavaria Yachts 51 Cruiser,,15.00,2015,149950,GBP,"Lymington, Hampshire UK",https://yachts.apolloduck.com/boat/bavaria-yachts-51-cruiser-for-sale/834546
 apolloduck,817395,Bali Catamarans Bali 4 6,,14.54,2023,745000,EUR,Athens Greece,https://yachts.apolloduck.com/boat/bali-catamarans-bali-4-6-for-sale/817395
 apolloduck,817352,Lagoon 450 F,,13.96,2015,430000,EUR,Turkey,https://yachts.apolloduck.com/boat/lagoon-450-f-for-sale/817352
-apolloduck,844092,Parker Boats 235,,7.01,2008,15200,GBP,Grimsby UK,https://yachts.apolloduck.com/boat/parker-boats-235-for-sale/844092
 apolloduck,844101,Bruce Roberts Roberts 44,,13.50,1988,109000,EUR,Contact De Valk Thuishaven Netherlands,https://yachts.apolloduck.com/boat/bruce-roberts-roberts-44-for-sale/844101
 apolloduck,822886,Sailing Yachts Cruising Yacht,,12.75,1973,95000,EUR,Contact De Valk Sint Annaland Netherlands,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/822886
 apolloduck,817351,Robertson And Caine Leopard 44,,12.98,2015,384000,EUR,Athens Greece,https://yachts.apolloduck.com/boat/robertson-and-caine-leopard-44-for-sale/817351
@@ -1513,8 +1795,8 @@ apolloduck,830932,Beneteau Oceanis 423,,12.64,2004,99000,EUR,Contact De Valk Cor
 apolloduck,830925,Robertson And Caine Leopard 50,,15.42,2021,549000,EUR,Uturoa French Polynesia,https://yachts.apolloduck.com/boat/robertson-and-caine-leopard-50-for-sale/830925
 apolloduck,830923,Beneteau Oceanis 48,,14.60,2018,145000,EUR,Cannigione Italy,https://yachts.apolloduck.com/boat/beneteau-oceanis-48-for-sale/830923
 apolloduck,838100,Schionning,,11.58,2025,,,Durban South Africa,https://yachts.apolloduck.com/boat/schionning-for-sale/838100
-apolloduck,838092,Knysna 440,,13.41,2007,249000,EUR,Albania Albania,https://yachts.apolloduck.com/boat/knysna-440-for-sale/838092
 apolloduck,842181,Morgan Yachts 321,,10.00,1982,5995,GBP,Pembroke UK,https://yachts.apolloduck.com/boat/morgan-yachts-321-for-sale/842181
+apolloduck,838092,Knysna 440,,13.41,2007,249000,EUR,Albania Albania,https://yachts.apolloduck.com/boat/knysna-440-for-sale/838092
 apolloduck,842179,Lagoon 450 F,,13.96,2012,495000,EUR,Patras Greece,https://yachts.apolloduck.com/boat/lagoon-450-f-for-sale/842179
 apolloduck,830928,Lagoon 46,,14.50,2020,550000,USD,"Shelter Bay Marina, Fort Sherman, Colón Panama",https://yachts.apolloduck.com/boat/lagoon-46-for-sale/830928
 apolloduck,830924,Robertson And Caine Leopard 40,,11.99,2020,269000,EUR,Uturoa French Polynesia,https://yachts.apolloduck.com/boat/robertson-and-caine-leopard-40-for-sale/830924
@@ -1531,8 +1813,8 @@ apolloduck,842170,Scylla 36,,10.00,1985,14950,GBP,Victoria Dock UK,https://yacht
 apolloduck,817390,Endurance 44,,13.40,1978,72000,EUR,Contact De Valk Portugal Portugal,https://yachts.apolloduck.com/boat/endurance-44-for-sale/817390
 apolloduck,822764,Hunter Marine 426 Deck Saloon,,12.80,2003,134995,USD,St.Lucia Saint Lucia,https://yachts.apolloduck.com/boat/hunter-marine-426-deck-saloon-for-sale/822764
 apolloduck,822776,Beneteau Oceanis 351,,10.49,1998,39995,GBP,Gosport UK,https://yachts.apolloduck.com/boat/beneteau-oceanis-351-for-sale/822776
-apolloduck,840369,Trapper 300,,8.00,1980,5250,EUR,Kinsale Ireland,https://yachts.apolloduck.com/boat/trapper-300-for-sale/840369
 apolloduck,842164,Westerly W33,,10.10,1980,22500,GBP,Liverpool Marina UK,https://yachts.apolloduck.com/boat/westerly-w33-for-sale/842164
+apolloduck,840369,Trapper 300,,8.00,1980,5250,EUR,Kinsale Ireland,https://yachts.apolloduck.com/boat/trapper-300-for-sale/840369
 apolloduck,826658,Bavaria Yachts 47 Ocean,,14.68,2001,79950,GBP,"Swanwick Marina, Hampshire UK",https://yachts.apolloduck.com/boat/bavaria-yachts-47-ocean-for-sale/826658
 apolloduck,841489,Beneteau Oceanis 311,,9.85,1999,34950,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/beneteau-oceanis-311-for-sale/841489
 apolloduck,841488,Parker Boats 275,,8.50,1991,17995,GBP,Walton on the Naze UK,https://yachts.apolloduck.com/boat/parker-boats-275-for-sale/841488
@@ -1738,7 +2020,7 @@ apolloduck,821061,Macgregor 26X,,7.92,1997,7995,GBP,UK,https://yachts.apolloduck
 apolloduck,801552,Westerly Gk29,,8.89,1979,6500,EUR,Crosshaven Ireland,https://yachts.apolloduck.com/boat/westerly-gk29-for-sale/801552
 apolloduck,816800,Beneteau First 35S5,,10.80,1990,46000,EUR,Lorient France,https://yachts.apolloduck.com/boat/beneteau-first-35s5-for-sale/816800
 apolloduck,834225,Hallberg Rassy 342,,10.31,2016,179950,GBP,St Mawes UK,https://yachts.apolloduck.com/boat/hallberg-rassy-342-for-sale/834225
-apolloduck,834228,Beneteau First 285,,8.50,1989,16950,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/beneteau-first-285-for-sale/834228
+apolloduck,834228,Beneteau First 285,,8.50,1989,14950,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/beneteau-first-285-for-sale/834228
 apolloduck,834227,Sailing Yachts Classic Yacht,,10.50,1928,48000,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/sailing-yachts-classic-yacht-for-sale/834227
 apolloduck,834229,Cr Yachts 310,,9.45,2002,43950,GBP,Felixstowe Ferry Boatyard UK,https://yachts.apolloduck.com/boat/cr-yachts-310-for-sale/834229
 apolloduck,830623,Bavaria Yachts 36 Cruiser,,11.30,2011,85000,EUR,Porto Cristo Spain,https://yachts.apolloduck.com/boat/bavaria-yachts-36-cruiser-for-sale/830623
@@ -2055,7 +2337,7 @@ apolloduck,770611,Jeanneau Sun Fast 37,,11.28,2002,45000,GBP,UK,https://yachts.a
 apolloduck,833742,Nauticat 33 Mkii,,10.01,1979,49500,GBP,Clyde UK,https://yachts.apolloduck.com/boat/nauticat-33-mkii-for-sale/833742
 apolloduck,786466,Aventura Catamarans 37,,10.67,2024,406061,EUR,ex factory Tunisia,https://yachts.apolloduck.com/boat/aventura-catamarans-37-for-sale/786466
 apolloduck,843677,Hunter Boats Horizon 23232,,7.00,1991,6200,GBP,UK,https://yachts.apolloduck.com/boat/hunter-boats-horizon-23232-for-sale/843677
-apolloduck,786469,Sailing Yachts Motor Sailer,,10.67,1978,45000,GBP,"Bangor, Ards and North Down UK",https://yachts.apolloduck.com/boat/sailing-yachts-motor-sailer-for-sale/786469
+apolloduck,786469,Sailing Yachts Motor Sailer,,10.67,1978,45000,GBP,"Bangor, Down UK",https://yachts.apolloduck.com/boat/sailing-yachts-motor-sailer-for-sale/786469
 apolloduck,786475,Beneteau First 36,,10.97,2024,299000,EUR,Greystones Ireland,https://yachts.apolloduck.com/boat/beneteau-first-36-for-sale/786475
 apolloduck,786480,Beneteau Oceanis 37 1,,11.28,2024,269000,EUR,Greystones Ireland,https://yachts.apolloduck.com/boat/beneteau-oceanis-37-1-for-sale/786480
 apolloduck,786483,Ganley September 32,,9.75,1988,19950,GBP,"Bangor, Down UK",https://yachts.apolloduck.com/boat/ganley-september-32-for-sale/786483
@@ -2086,7 +2368,7 @@ apolloduck,786546,Nauticat 39,,11.89,1998,122500,GBP,"Bangor, Down UK",https://y
 apolloduck,837529,Jeanneau Sun Odyssey 39 Ds,,11.81,2007,99000,EUR,Greece,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-39-ds-for-sale/837529
 apolloduck,731250,Gib Sea 96 Master,,10.16,1987,16950,GBP,Isle of Wight UK,https://yachts.apolloduck.com/boat/gib-sea-96-master-for-sale/731250
 apolloduck,786565,Hunter Boats 27 Ood,,8.53,1990,9995,GBP,"Bangor, Down UK",https://yachts.apolloduck.com/boat/hunter-boats-27-ood-for-sale/786565
-apolloduck,786403,Jupiter 30,,8.84,1980,12950,GBP,Bangor UK,https://yachts.apolloduck.com/boat/jupiter-30-for-sale/786403
+apolloduck,786403,Jupiter 30,,8.84,1980,12950,GBP,"Bangor, Down UK",https://yachts.apolloduck.com/boat/jupiter-30-for-sale/786403
 apolloduck,786503,Beneteau Oceanis 60,,18.29,2024,1325000,EUR,Dublin Ireland,https://yachts.apolloduck.com/boat/beneteau-oceanis-60-for-sale/786503
 apolloduck,796759,Harrison Butler Bogle,,7.64,1935,9500,GBP,"Aldeburgh, IP15 5DE UK",https://yachts.apolloduck.com/boat/harrison-butler-bogle-for-sale/796759
 apolloduck,840968,Contessa 32,,9.75,1978,22500,GBP,"Rosneath, Argyll and Bute UK",https://yachts.apolloduck.com/boat/contessa-32-for-sale/840968
@@ -2204,7 +2486,7 @@ apolloduck,841588,Hunter Marine Legend 306,,8.87,2004,45000,EUR,Ireland,https://
 apolloduck,825858,Sunbeam 34 2,,10.60,2008,94600,EUR,Contact De Valk Thuishaven Curacao,https://yachts.apolloduck.com/boat/sunbeam-34-2-for-sale/825858
 apolloduck,830876,Chung Hwa Magellan 36,,15.24,1979,99999,EUR,Ireland,https://yachts.apolloduck.com/boat/chung-hwa-magellan-36-for-sale/830876
 apolloduck,829904,Beneteau Oceanis 50,,14.94,2006,149500,EUR,Agios Nikolaos Greece,https://yachts.apolloduck.com/boat/beneteau-oceanis-50-for-sale/829904
-apolloduck,843546,Moody 27,,8.23,1982,6995,GBP,Levington UK,https://yachts.apolloduck.com/boat/moody-27-for-sale/843546
+apolloduck,843546,Moody 27,,8.23,1982,6500,GBP,Levington UK,https://yachts.apolloduck.com/boat/moody-27-for-sale/843546
 apolloduck,816477,Moody S336,,10.06,1995,29500,GBP,Agios Nikolaos Greece,https://yachts.apolloduck.com/boat/moody-s336-for-sale/816477
 apolloduck,837416,Laurent Giles 38,,11.85,1977,39000,GBP,"Bangor, Down UK",https://yachts.apolloduck.com/boat/laurent-giles-38-for-sale/837416
 apolloduck,843548,Parker Boats 21,,6.40,1993,7950,GBP,UK,https://yachts.apolloduck.com/boat/parker-boats-21-for-sale/843548
@@ -2213,20 +2495,16 @@ apolloduck,837401,Hanse 508,,15.55,2023,325000,EUR,Athens Greece,https://yachts.
 apolloduck,822070,Lagoon 450,,13.72,2022,785000,USD,St George Grenada,https://yachts.apolloduck.com/boat/lagoon-450-for-sale/822070
 apolloduck,833182,Moody 34,,10.36,,30450,GBP,UK,https://yachts.apolloduck.com/boat/moody-34-for-sale/833182
 apolloduck,843553,Cornish Crabbers Shrimper 19,,6.86,2011,19495,GBP,Chichester UK,https://yachts.apolloduck.com/boat/cornish-crabbers-shrimper-19-for-sale/843553
-apolloduck,739801,Formosa 47,,14.50,1982,80000,EUR,Ireland,https://yachts.apolloduck.com/boat/formosa-47-for-sale/739801
 apolloduck,833566,Bavaria Yachts 30 Cruiser,,9.14,1988,22000,EUR,"REBAK MARINA, LANGKAWI Malaysia",https://yachts.apolloduck.com/boat/bavaria-yachts-30-cruiser-for-sale/833566
 apolloduck,840780,Bavaria Yachts 33I,,10.00,2013,69950,GBP,Plymouth UK,https://yachts.apolloduck.com/boat/bavaria-yachts-33i-for-sale/840780
 apolloduck,842009,Noray 43,,12.80,1981,109000,EUR,La Linea Spain,https://yachts.apolloduck.com/boat/noray-43-for-sale/842009
-apolloduck,841577,Cornish Crabbers Shrimper 19,,5.87,1988,11950,GBP,UK,https://yachts.apolloduck.com/boat/cornish-crabbers-shrimper-19-for-sale/841577
 apolloduck,756779,Jeanneau Sun Odyssey 40 3,,12.20,2005,84950,GBP,Isle of Wight UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-40-3-for-sale/756779
 apolloduck,816449,Vennekens 1500 Id,,14.99,1978,175000,EUR,Contact De Valk Monnickendam Netherlands,https://yachts.apolloduck.com/boat/vennekens-1500-id-for-sale/816449
 apolloduck,843537,Bavaria Yachts 41 Cruiser,,12.35,2014,85000,EUR,Athens Greece,https://yachts.apolloduck.com/boat/bavaria-yachts-41-cruiser-for-sale/843537
 apolloduck,840778,Hunter Marine Legend 306,,8.87,2002,23995,GBP,Port Edgar Marina UK,https://yachts.apolloduck.com/boat/hunter-marine-legend-306-for-sale/840778
-apolloduck,838995,Archambault A31,,9.55,2009,67500,GBP,UK,https://yachts.apolloduck.com/boat/archambault-a31-for-sale/838995
 apolloduck,829858,Seaquest Yachts Prima 38,,11.60,2006,52500,GBP,"Southampton, Hampshire UK",https://yachts.apolloduck.com/boat/seaquest-yachts-prima-38-for-sale/829858
 apolloduck,829763,Sunreef 70,,21.40,2024,6500000,EUR,Croatia,https://yachts.apolloduck.com/boat/sunreef-70-for-sale/829763
-apolloduck,843530,Fountaine Pajot Corneel 28,,8.53,1994,14000,GBP,Newton Ferrers UK,https://yachts.apolloduck.com/boat/fountaine-pajot-corneel-28-for-sale/843530
-apolloduck,829857,Jeanneau Sun Odyssey 50 Ds,,15.07,2015,239950,GBP,"Lower Swanwick, Hampshire UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-50-ds-for-sale/829857
+apolloduck,829857,Jeanneau Sun Odyssey 50 Ds,,15.07,2015,239950,GBP,"Hamble-le-Rice, Hampshire UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-50-ds-for-sale/829857
 apolloduck,642921,Marcon Cutlass 27,,8.23,1979,5995,GBP,"Newhaven, Denton Island UK",https://yachts.apolloduck.com/boat/marcon-cutlass-27-for-sale/642921
 apolloduck,807579,Swarbrick S97,,9.75,1994,7500,GBP,"Hayling Island, Hampshire UK",https://yachts.apolloduck.com/boat/swarbrick-s97-for-sale/807579
 apolloduck,706529,Aloa 27,,7.85,1977,12500,EUR,Portugal Portugal,https://yachts.apolloduck.com/boat/aloa-27-for-sale/706529
@@ -2243,7 +2521,6 @@ apolloduck,840748,Dufour 460 Grand Large,,14.15,2016,115000,EUR,Contact De Valk 
 apolloduck,831745,Jeanneau Sun Odyssey 30,,8.84,1994,19950,GBP,Emsworth marina UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-30-for-sale/831745
 apolloduck,843524,Rustler 36,,10.77,1995,65000,GBP,Portishead Marina UK,https://yachts.apolloduck.com/boat/rustler-36-for-sale/843524
 apolloduck,837374,Colvic Sailer 26,,7.92,1979,3950,GBP,North Wales UK,https://yachts.apolloduck.com/boat/colvic-sailer-26-for-sale/837374
-apolloduck,842153,Jeanneau Sun Odyssey 42 Ds,,12.80,2007,119000,GBP,UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-42-ds-for-sale/842153
 apolloduck,829848,Sailing Yachts Cruising Yacht,,14.02,,48000,GBP,England UK,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/829848
 apolloduck,795904,Amel Super Maramu,,15.86,1998,218000,EUR,Contact De Valk Barcelona Spain,https://yachts.apolloduck.com/boat/amel-super-maramu-for-sale/795904
 apolloduck,766838,Westerly Griffon,,7.92,1980,4995,GBP,UK,https://yachts.apolloduck.com/boat/westerly-griffon-for-sale/766838
@@ -2270,7 +2547,6 @@ apolloduck,806388,Sadler Starlight 35,,10.67,1991,39900,GBP,Lefkas Greece,https:
 apolloduck,816378,Moody 64,,19.35,2004,790000,EUR,Contact De Valk Barcelona Spain,https://yachts.apolloduck.com/boat/moody-64-for-sale/816378
 apolloduck,822031,Jeanneau Sun Fast 42,,12.45,1997,82000,EUR,La Turballe France,https://yachts.apolloduck.com/boat/jeanneau-sun-fast-42-for-sale/822031
 apolloduck,822032,Jeanneau Sun Odyssey 42I,,12.85,2008,115000,EUR,Quiberon France,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-42i-for-sale/822032
-apolloduck,808800,Moody 29,,9.00,1981,12995,GBP,Rochester UK,https://yachts.apolloduck.com/boat/moody-29-for-sale/808800
 apolloduck,807348,Fjord Ms33,,10.10,1973,26000,GBP,Gosport UK,https://yachts.apolloduck.com/boat/fjord-ms33-for-sale/807348
 apolloduck,766707,Bavaria Yachts 49 Cruiser,,14.95,2004,129000,EUR,MARMARIS Turkey,https://yachts.apolloduck.com/boat/bavaria-yachts-49-cruiser-for-sale/766707
 apolloduck,825773,Bavaria Yachts 30 Cruiser,,9.45,2005,45000,EUR,Portugal Portugal,https://yachts.apolloduck.com/boat/bavaria-yachts-30-cruiser-for-sale/825773
@@ -2279,7 +2555,6 @@ apolloduck,837318,Hunter Boats Horizon 30,,9.10,1997,19500,GBP,Walton on the Naz
 apolloduck,795720,Hallberg Rassy 49,,14.96,1990,225000,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/hallberg-rassy-49-for-sale/795720
 apolloduck,825765,X Yachts X 46,,14.01,2006,239500,EUR,Contact De Valk Costa Blanca Spain,https://yachts.apolloduck.com/boat/x-yachts-x-46-for-sale/825765
 apolloduck,825771,Halmatic 30,,8.99,1980,11500,GBP,Essex UK,https://yachts.apolloduck.com/boat/halmatic-30-for-sale/825771
-apolloduck,838943,Jeanneau Sunrise 34,,10.54,1984,19950,EUR,Ireland,https://yachts.apolloduck.com/boat/jeanneau-sunrise-34-for-sale/838943
 apolloduck,829252,Alubat Ovni 395,,12.77,2005,225000,EUR,Greece,https://yachts.apolloduck.com/boat/alubat-ovni-395-for-sale/829252
 apolloduck,829781,Jeanneau Sun Odyssey 490,,14.42,2020,270000,EUR,Greece,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-490-for-sale/829781
 apolloduck,833473,Rival 32,,9.70,1976,13950,GBP,Brighton UK,https://yachts.apolloduck.com/boat/rival-32-for-sale/833473
@@ -2296,7 +2571,6 @@ apolloduck,840695,Hanse 458,,14.40,2020,190000,EUR,Greece,https://yachts.apollod
 apolloduck,795458,Robertson And Caine Leopard 58,,17.56,2017,,,Turkey,https://yachts.apolloduck.com/boat/robertson-and-caine-leopard-58-for-sale/795458
 apolloduck,795544,Jeanneau Sun Odyssey 42I,,12.85,2007,,,Turkey,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-42i-for-sale/795544
 apolloduck,816354,Beneteau Oceanis 393,,11.62,2004,48000,GBP,Kavala Turkey,https://yachts.apolloduck.com/boat/beneteau-oceanis-393-for-sale/816354
-apolloduck,843480,Colin Archer 35,,10.67,1985,28000,GBP,Chichester Marina UK,https://yachts.apolloduck.com/boat/colin-archer-35-for-sale/843480
 apolloduck,755509,Beneteau Oceanis 411,,12.50,2001,69950,GBP,Lefkas Greece,https://yachts.apolloduck.com/boat/beneteau-oceanis-411-for-sale/755509
 apolloduck,829670,Broadblue 38,,11.58,2002,129950,GBP,Lancashire UK,https://yachts.apolloduck.com/boat/broadblue-38-for-sale/829670
 apolloduck,837308,Sadler 32,,9.60,1980,17800,GBP,Deganwy Marina UK,https://yachts.apolloduck.com/boat/sadler-32-for-sale/837308
@@ -2306,7 +2580,6 @@ apolloduck,843468,Westerly Oceanlord,,12.34,1999,157500,EUR,Nieuwebrug Netherlan
 apolloduck,843476,Lagoon 380 S2,,11.55,2005,210000,EUR,Greece,https://yachts.apolloduck.com/boat/lagoon-380-s2-for-sale/843476
 apolloduck,840649,Sabre 27,,8.23,1988,6750,GBP,Essex UK,https://yachts.apolloduck.com/boat/sabre-27-for-sale/840649
 apolloduck,697759,Bloemsma 1050 Kotter,,11.90,1994,167500,EUR,Contact De Valk Loosdrecht Netherlands,https://yachts.apolloduck.com/boat/bloemsma-1050-kotter-for-sale/697759
-apolloduck,835671,Westerly Longbow,,9.45,1972,24950,EUR,Almerimar Marina Spain,https://yachts.apolloduck.com/boat/westerly-longbow-for-sale/835671
 apolloduck,751302,Trapper 500,,8.23,1976,4500,GBP,Newhaven UK,https://yachts.apolloduck.com/boat/trapper-500-for-sale/751302
 apolloduck,756347,Jeanneau Sun Odyssey 410,,12.20,2023,209000,EUR,Croatia,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-410-for-sale/756347
 apolloduck,756346,Beneteau Oceanis 40 1,,12.10,2023,209000,EUR,Croatia,https://yachts.apolloduck.com/boat/beneteau-oceanis-40-1-for-sale/756346
@@ -2327,7 +2600,6 @@ apolloduck,829735,Etap 32S,,9.75,2007,47950,GBP,Ipswich UK,https://yachts.apollo
 apolloduck,756344,Beneteau Oceanis 46 1,,13.65,2023,279000,EUR,Croatia,https://yachts.apolloduck.com/boat/beneteau-oceanis-46-1-for-sale/756344
 apolloduck,756342,Dufour Dufour 470,,13.99,2023,292000,EUR,Croatia,https://yachts.apolloduck.com/boat/dufour-dufour-470-for-sale/756342
 apolloduck,749748,Hoek Classic 73,,23.98,2024,1650000,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/hoek-classic-73-for-sale/749748
-apolloduck,749381,Sailing Yachts Gulet,,21.80,1989,,,Greece Greece,https://yachts.apolloduck.com/boat/sailing-yachts-gulet-for-sale/749381
 apolloduck,642593,Scanyacht 385,,11.40,1983,54750,GBP,UK,https://yachts.apolloduck.com/boat/scanyacht-385-for-sale/642593
 apolloduck,766542,Hanse 458,,14.40,2020,240000,EUR,Greece,https://yachts.apolloduck.com/boat/hanse-458-for-sale/766542
 apolloduck,825598,Elan Impression 434,,13.41,2006,109000,GBP,"Hamble, Southampton UK",https://yachts.apolloduck.com/boat/elan-impression-434-for-sale/825598
@@ -2353,7 +2625,6 @@ apolloduck,829519,Moody 33 Mki,,9.45,1984,20995,GBP,Douglas UK,https://yachts.ap
 apolloduck,806996,Beneteau First 18,,5.49,1980,3995,GBP,Wells Next The Sea UK,https://yachts.apolloduck.com/boat/beneteau-first-18-for-sale/806996
 apolloduck,843435,Hanse 400,,11.99,2009,110000,USD,Thailand,https://yachts.apolloduck.com/boat/hanse-400-for-sale/843435
 apolloduck,807154,Lagoon 450 F,,13.96,2019,420000,EUR,Contact De Valk Multihull Croatia,https://yachts.apolloduck.com/boat/lagoon-450-f-for-sale/807154
-apolloduck,825665,Highlander 28,,8.54,1987,3000,GBP,Clyde UK,https://yachts.apolloduck.com/boat/highlander-28-for-sale/825665
 apolloduck,766347,Moody 41,,12.70,2010,199000,EUR,Contact De Valk Monnickendam Netherlands,https://yachts.apolloduck.com/boat/moody-41-for-sale/766347
 apolloduck,807153,Lagoon 450 F,,13.96,2019,420000,EUR,Contact De Valk Dalmatia Croatia,https://yachts.apolloduck.com/boat/lagoon-450-f-for-sale/807153
 apolloduck,837251,Jeanneau Sun Odyssey 40,,12.19,2001,69995,GBP,Hayling Island UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-40-for-sale/837251
@@ -2483,7 +2754,6 @@ apolloduck,825467,Bavaria Yachts 30 Cruiser,,9.45,2005,31950,GBP,Eastbourne UK,h
 apolloduck,755314,Bali Catamarans Bali 4 2,,12.27,2023,469000,EUR,Croatia,https://yachts.apolloduck.com/boat/bali-catamarans-bali-4-2-for-sale/755314
 apolloduck,755312,Lagoon 42,,12.80,2023,419000,EUR,Croatia,https://yachts.apolloduck.com/boat/lagoon-42-for-sale/755312
 apolloduck,755313,Excess 11,,11.42,2023,269000,EUR,Croatia,https://yachts.apolloduck.com/boat/excess-11-for-sale/755313
-apolloduck,843332,Colvic Countess 33,,10.00,1987,33500,GBP,Ayamonte Spain,https://yachts.apolloduck.com/boat/colvic-countess-33-for-sale/843332
 apolloduck,833241,Hanse 430,,13.30,2009,110000,EUR,Greece,https://yachts.apolloduck.com/boat/hanse-430-for-sale/833241
 apolloduck,793685,Bavaria Yachts 38 Cruiser,,12.30,2004,,,Greece,https://yachts.apolloduck.com/boat/bavaria-yachts-38-cruiser-for-sale/793685
 apolloduck,837031,Jeanneau Sun Charm 39,,11.99,1990,49500,EUR,Contact De Valk Asia Malaysia,https://yachts.apolloduck.com/boat/jeanneau-sun-charm-39-for-sale/837031
@@ -2492,7 +2762,6 @@ apolloduck,833199,Elan 295,,9.48,1996,29950,GBP,Eastbourne UK,https://yachts.apo
 apolloduck,833197,Hallberg Rassy 312,,9.42,1990,29950,GBP,Isle of Wight UK,https://yachts.apolloduck.com/boat/hallberg-rassy-312-for-sale/833197
 apolloduck,755301,Lagoon 46,,13.99,2023,579000,EUR,Croatia,https://yachts.apolloduck.com/boat/lagoon-46-for-sale/755301
 apolloduck,843312,Bavaria Yachts 32 Cruiser,,9.99,2011,59950,GBP,Eastbourne UK,https://yachts.apolloduck.com/boat/bavaria-yachts-32-cruiser-for-sale/843312
-apolloduck,843310,Pegasus 700,,7.11,1996,3550,GBP,Norfolk. UK,https://yachts.apolloduck.com/boat/pegasus-700-for-sale/843310
 apolloduck,843307,Sailing Yachts Cruising Yacht,,10.91,1938,45000,GBP,River Orwell UK,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/843307
 apolloduck,843305,Hunter Boats Delta 25,,7.45,1985,5000,GBP,Ipswich UK,https://yachts.apolloduck.com/boat/hunter-boats-delta-25-for-sale/843305
 apolloduck,840413,Beneteau First 25,,7.50,1983,4950,GBP,"Portland, Dorset UK",https://yachts.apolloduck.com/boat/beneteau-first-25-for-sale/840413
@@ -2522,7 +2791,6 @@ apolloduck,836999,William Boag Honey Bee Class 26,,7.92,1966,7995,GBP,Birdham Po
 apolloduck,815738,Sailing Yachts Cruising Yacht,,7.65,1980,6250,GBP,Essex UK,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/815738
 apolloduck,815737,Sweden Yachts Comfort 34,,10.36,1978,27500,GBP,Isle of Wight UK,https://yachts.apolloduck.com/boat/sweden-yachts-comfort-34-for-sale/815737
 apolloduck,785551,Sailing Yachts Cruising Yacht,,16.99,1990,299000,EUR,Contact De Valk Costa Blanca Spain,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/785551
-apolloduck,812379,Halcyon 27,,8.23,1974,3900,GBP,Titchmarsh Marina UK,https://yachts.apolloduck.com/boat/halcyon-27-for-sale/812379
 apolloduck,829353,Najad 355,,10.90,2011,180000,EUR,Lisboa Portugal,https://yachts.apolloduck.com/boat/najad-355-for-sale/829353
 apolloduck,774440,Westerly Corsair,,10.87,1984,70000,GBP,Plymouth UK,https://yachts.apolloduck.com/boat/westerly-corsair-for-sale/774440
 apolloduck,829347,Emka 34,,10.40,1993,21750,GBP,Portchester UK,https://yachts.apolloduck.com/boat/emka-34-for-sale/829347
@@ -2818,8 +3086,8 @@ apolloduck,815107,Bavaria Yachts 40 Cruiser,,12.47,2008,90000,EUR,MARMARIS Turke
 apolloduck,815106,Laurent Giles Wanderer,,9.00,2025,9950,GBP,Wareham UK,https://yachts.apolloduck.com/boat/laurent-giles-wanderer-for-sale/815106
 apolloduck,748232,Lagoon 450 F,,13.95,2011,430000,EUR,Spain Spain,https://yachts.apolloduck.com/boat/lagoon-450-f-for-sale/748232
 apolloduck,843013,Trapper 500,,8.30,1980,6000,GBP,Weymouth SC UK,https://yachts.apolloduck.com/boat/trapper-500-for-sale/843013
-apolloduck,843010,X Yachts X 40,,12.19,2008,168000,EUR,Contact De Valk Monnickendam Netherlands,https://yachts.apolloduck.com/boat/x-yachts-x-40-for-sale/843010
 apolloduck,843009,Hallberg Rassy 40,,12.40,2004,275000,EUR,Contact De Valk Ibiza Spain,https://yachts.apolloduck.com/boat/hallberg-rassy-40-for-sale/843009
+apolloduck,843010,X Yachts X 40,,12.19,2008,168000,EUR,Contact De Valk Monnickendam Netherlands,https://yachts.apolloduck.com/boat/x-yachts-x-40-for-sale/843010
 apolloduck,832869,Aquamarine Aldabra 600,,18.20,2005,940000,EUR,Contact De Valk Multihull Italy,https://yachts.apolloduck.com/boat/aquamarine-aldabra-600-for-sale/832869
 apolloduck,815096,Contessa 34,,10.26,1984,14950,GBP,"Milford Haven, Pembrokeshire UK",https://yachts.apolloduck.com/boat/contessa-34-for-sale/815096
 apolloduck,815101,Bavaria Yachts 35 Holiday,,10.95,1996,62000,EUR,Portugal Portugal,https://yachts.apolloduck.com/boat/bavaria-yachts-35-holiday-for-sale/815101
@@ -2861,7 +3129,6 @@ apolloduck,773086,Santander 30,,9.00,1972,4995,GBP,Newcastle upon Tyne UK,https:
 apolloduck,832807,Bavaria Yachts 37 Cruiser,,11.28,1995,49900,EUR,Ayamonte Portugal,https://yachts.apolloduck.com/boat/bavaria-yachts-37-cruiser-for-sale/832807
 apolloduck,836618,Jeanneau Sun Odyssey 54 Ds,,16.70,2004,220000,EUR,Vejle Denmark,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-54-ds-for-sale/836618
 apolloduck,714751,Sailing Yachts Classic Yacht,,9.14,1906,26000,GBP,"Maylandsea, nr Maldon UK",https://yachts.apolloduck.com/boat/sailing-yachts-classic-yacht-for-sale/714751
-apolloduck,793222,Sweden Yachts 50,,15.25,1990,239000,EUR,Contact De Valk Antibes France,https://yachts.apolloduck.com/boat/sweden-yachts-50-for-sale/793222
 apolloduck,840053,Jeanneau Sun Odyssey 44I,,13.72,2010,99995,GBP,Hayling Island UK,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-44i-for-sale/840053
 apolloduck,805028,Sailing Yachts Cruising Yacht,,11.75,1975,49900,EUR,Workum Netherlands,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/805028
 apolloduck,842441,Beneteau Oceanis 351,,10.37,1993,42000,EUR,Arzal France,https://yachts.apolloduck.com/boat/beneteau-oceanis-351-for-sale/842441
@@ -2869,9 +3136,8 @@ apolloduck,813244,Dufour 405 Grand Large,,12.19,2011,89950,GBP,Lefkas Greece,htt
 apolloduck,840019,Dehler 39 Sq,,11.99,2007,135000,GBP,Clyde UK,https://yachts.apolloduck.com/boat/dehler-39-sq-for-sale/840019
 apolloduck,714736,Sailing Yachts Day Sailer,,6.40,1957,3500,GBP,Aldeburgh UK,https://yachts.apolloduck.com/boat/sailing-yachts-day-sailer-for-sale/714736
 apolloduck,814860,Lm 24,,7.26,1978,4950,GBP,"Neyland, Pembrokeshire UK",https://yachts.apolloduck.com/boat/lm-24-for-sale/814860
-apolloduck,840042,Robertson Yachts,,10.36,1986,6500,GBP,Poole UK,https://yachts.apolloduck.com/boat/robertson-yachts-for-sale/840042
 apolloduck,840036,Barbican 33,,9.93,1992,31999,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/barbican-33-for-sale/840036
-apolloduck,840039,Nauticat 38,,11.42,1990,67500,GBP,Newcastle Upon Tyne UK,https://yachts.apolloduck.com/boat/nauticat-38-for-sale/840039
+apolloduck,840039,Nauticat 38,,11.42,1990,49995,GBP,Newcastle Upon Tyne UK,https://yachts.apolloduck.com/boat/nauticat-38-for-sale/840039
 apolloduck,832797,Robertson And Caine Leopard 46,,14.02,2026,890800,EUR,Saint-Raphaël France,https://yachts.apolloduck.com/boat/robertson-and-caine-leopard-46-for-sale/832797
 apolloduck,814886,Beneteau Oceanis 36 Cc,,11.00,1999,54950,GBP,"Portsmouth, Hampshire UK",https://yachts.apolloduck.com/boat/beneteau-oceanis-36-cc-for-sale/814886
 apolloduck,842962,Robertson And Caine Leopard 48,,48.00,2016,395000,EUR,Leros Greece,https://yachts.apolloduck.com/boat/robertson-and-caine-leopard-48-for-sale/842962
@@ -2972,7 +3238,6 @@ apolloduck,763802,Sailing Yachts Cruiser Racer,,9.14,1983,,,Canada,https://yacht
 apolloduck,814636,Westerly Konsort,,8.79,1980,8750,GBP,UK,https://yachts.apolloduck.com/boat/westerly-konsort-for-sale/814636
 apolloduck,741234,Lm 27,,8.94,1978,9950,GBP,Newhaven UK,https://yachts.apolloduck.com/boat/lm-27-for-sale/741234
 apolloduck,792663,Twister 28 Mk Ii,,8.60,1980,17950,GBP,South Coast UK UK,https://yachts.apolloduck.com/boat/twister-28-mk-ii-for-sale/792663
-apolloduck,832655,Bavaria Yachts C50,,15.55,2019,245000,EUR,Greece,https://yachts.apolloduck.com/boat/bavaria-yachts-c50-for-sale/832655
 apolloduck,751413,Vermaas,,10.80,1983,25000,GBP,STRANGFORD LOUGH NORTHERN IRELAND UK,https://yachts.apolloduck.com/boat/vermaas-for-sale/751413
 apolloduck,842834,Hunter Marine 326,,9.75,2002,49900,USD,Seattle USA,https://yachts.apolloduck.com/boat/hunter-marine-326-for-sale/842834
 apolloduck,842832,Nicholson 35,,10.67,1985,35950,USD,Hampton USA,https://yachts.apolloduck.com/boat/nicholson-35-for-sale/842832
@@ -3049,7 +3314,7 @@ apolloduck,804282,Contest 43,,13.40,1992,164000,EUR,Contact De Valk Hamburg Gree
 apolloduck,824547,Bruce Roberts Mauritius,,13.60,1976,29000,GBP,Newcastle upon Tyne UK,https://yachts.apolloduck.com/boat/bruce-roberts-mauritius-for-sale/824547
 apolloduck,813832,Lagoon 42,,12.80,2019,410000,EUR,Contact De Valk Dalmatia Croatia,https://yachts.apolloduck.com/boat/lagoon-42-for-sale/813832
 apolloduck,813831,Lagoon 40,,11.74,2024,385000,EUR,Contact De Valk Multihull Croatia,https://yachts.apolloduck.com/boat/lagoon-40-for-sale/813831
-apolloduck,836319,Robertson And Caine Leopard 45,,13.72,2020,595000,EUR,Contact De Valk Multihull Greece,https://yachts.apolloduck.com/boat/robertson-and-caine-leopard-45-for-sale/836319
+apolloduck,836319,Robertson And Caine Leopard 45,,13.72,2020,570000,EUR,Contact De Valk Multihull Greece,https://yachts.apolloduck.com/boat/robertson-and-caine-leopard-45-for-sale/836319
 apolloduck,836315,Robertson And Caine Leopard 50,,15.42,2022,685000,USD,Saint Lucia,https://yachts.apolloduck.com/boat/robertson-and-caine-leopard-50-for-sale/836315
 apolloduck,828452,Jeanneau Yacht 64,,20.20,2016,750000,GBP,"Lower Swanwick, Hampshire UK",https://yachts.apolloduck.com/boat/jeanneau-yacht-64-for-sale/828452
 apolloduck,832532,Dufour 38 Classic,,11.64,1998,58000,EUR,Algarve Portugal,https://yachts.apolloduck.com/boat/dufour-38-classic-for-sale/832532
@@ -3078,7 +3343,6 @@ apolloduck,836284,Norfolk Oyster,,4.88,1992,5950,GBP,"rougham ,Bury St Edmunds U
 apolloduck,828305,Alpa 42,,12.80,1978,69950,EUR,Lefkas / Nidri Greece,https://yachts.apolloduck.com/boat/alpa-42-for-sale/828305
 apolloduck,804075,Beneteau Oceanis 40 1,,12.43,2021,175000,EUR,Contact De Valk Dalmatia Croatia,https://yachts.apolloduck.com/boat/beneteau-oceanis-40-1-for-sale/804075
 apolloduck,774158,Wauquiez 60Ps,,18.10,1992,450000,USD,Port Saint-Louis du Rhone in France Saint Lucia,https://yachts.apolloduck.com/boat/wauquiez-60ps-for-sale/774158
-apolloduck,813726,Sailing Yachts Classic Yacht,,12.12,1937,53500,EUR,Contact De Valk Hindeloopen France,https://yachts.apolloduck.com/boat/sailing-yachts-classic-yacht-for-sale/813726
 apolloduck,828398,Moody 346,,10.36,1988,34995,GBP,UK,https://yachts.apolloduck.com/boat/moody-346-for-sale/828398
 apolloduck,832463,Jeanneau 54,,16.16,2019,290000,EUR,Greece,https://yachts.apolloduck.com/boat/jeanneau-54-for-sale/832463
 apolloduck,838945,Baltic 38,,11.58,1982,69950,EUR,Lefkas Greece,https://yachts.apolloduck.com/boat/baltic-38-for-sale/838945
@@ -3137,62 +3401,7 @@ apolloduck,839704,De Kloet Midget 26,,8.05,1985,28000,GBP,Suffolk Yacht Harbour 
 apolloduck,839705,Beneteau First 36S7,,10.90,1996,24995,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/beneteau-first-36s7-for-sale/839705
 apolloduck,714087,Koopmans 38,,11.58,1976,47500,GBP,UK,https://yachts.apolloduck.com/boat/koopmans-38-for-sale/714087
 apolloduck,704742,Hallberg Rassy 29,,8.90,1982,17500,USD,St.Lucia Saint Lucia,https://yachts.apolloduck.com/boat/hallberg-rassy-29-for-sale/704742
-apolloduck,784024,Laurent Giles,,16.40,2006,99000,GBP,River Hamble UK,https://yachts.apolloduck.com/boat/laurent-giles-for-sale/784024
-apolloduck,813655,Dufour 36 Classic,,10.97,2003,41995,GBP,Hayling Island UK,https://yachts.apolloduck.com/boat/dufour-36-classic-for-sale/813655
-apolloduck,813642,Jeanneau Sunshine 36,,10.97,1985,22500,GBP,UK,https://yachts.apolloduck.com/boat/jeanneau-sunshine-36-for-sale/813642
-apolloduck,813611,Tayana 37,,13.00,1978,49500,GBP,Gibraltar Gibraltar,https://yachts.apolloduck.com/boat/tayana-37-for-sale/813611
-apolloduck,813637,Jeanneau Sun Odyssey 40 Ds,,11.75,1998,78500,EUR,Turkey,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-40-ds-for-sale/813637
-apolloduck,796371,Saffier 26 Se,,7.92,2018,59950,GBP,"Lower Swanwick, Hampshire UK",https://yachts.apolloduck.com/boat/saffier-26-se-for-sale/796371
-apolloduck,820619,Moody 30,,9.14,1978,16995,GBP,Brixham UK,https://yachts.apolloduck.com/boat/moody-30-for-sale/820619
-apolloduck,820617,Sweden Yachts 42,,12.80,2005,225000,GBP,Plymouth UK,https://yachts.apolloduck.com/boat/sweden-yachts-42-for-sale/820617
-apolloduck,839696,Bavaria Yachts 51 Cruiser,,15.60,2015,258000,EUR,Imperia Italy,https://yachts.apolloduck.com/boat/bavaria-yachts-51-cruiser-for-sale/839696
-apolloduck,839697,Najad 380,,11.55,2006,195000,EUR,Contact De Valk Portugal Portugal,https://yachts.apolloduck.com/boat/najad-380-for-sale/839697
-apolloduck,470293,Sadler Frigate 27,,8.00,1980,3750,GBP,PLYMOUTH UK,https://yachts.apolloduck.com/boat/sadler-frigate-27-for-sale/470293
-apolloduck,813623,Bavaria Yachts 36 Cruiser,,10.90,2012,85000,EUR,Portugal Portugal,https://yachts.apolloduck.com/boat/bavaria-yachts-36-cruiser-for-sale/813623
-apolloduck,792072,Noordsvaarder Super 900,,9.65,1982,9500,GBP,Conwy Marina UK,https://yachts.apolloduck.com/boat/noordsvaarder-super-900-for-sale/792072
-apolloduck,820605,Jeanneau Sun Odyssey 45 Ds,,13.75,2011,135000,GBP,"Hamble-le-Rice, Hampshire UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-45-ds-for-sale/820605
-apolloduck,820594,Dufour 325 Grand Large,,9.75,2005,79000,EUR,Rebak Marina Langkawi Malaysia,https://yachts.apolloduck.com/boat/dufour-325-grand-large-for-sale/820594
-apolloduck,803824,Rydgeway Marine Pegasus 800,,7.90,1980,5750,GBP,Heybridge UK,https://yachts.apolloduck.com/boat/rydgeway-marine-pegasus-800-for-sale/803824
-apolloduck,820583,Jeanneau Sun 2000,,6.60,2001,7950,GBP,Walton on the Naze UK,https://yachts.apolloduck.com/boat/jeanneau-sun-2000-for-sale/820583
-apolloduck,820586,Jeanneau Sun Odyssey 415,,12.95,2026,419000,EUR,Dún Laoghaire Ireland,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-415-for-sale/820586
-apolloduck,792065,Jeanneau Sun Odyssey 42 Ds,,12.93,2007,115000,GBP,"Pembroke Dock, Pembrokeshire UK",https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-42-ds-for-sale/792065
-apolloduck,719674,Mirage Mirage 28,,8.64,1980,6500,GBP,Gosport UK,https://yachts.apolloduck.com/boat/mirage-mirage-28-for-sale/719674
 apolloduck,836205,Van De Stadt Falco,,12.20,1989,59000,GBP,Ardrossan UK,https://yachts.apolloduck.com/boat/van-de-stadt-falco-for-sale/836205
-apolloduck,824189,Sydney 36,,10.97,1998,64995,GBP,Peel UK,https://yachts.apolloduck.com/boat/sydney-36-for-sale/824189
-apolloduck,842642,Westerly Berwick,,9.45,1978,12950,GBP,"Neyland, Pembrokeshire UK",https://yachts.apolloduck.com/boat/westerly-berwick-for-sale/842642
-apolloduck,760694,Bavaria Yachts C38,,11.31,2023,280000,EUR,Cala Dor UK,https://yachts.apolloduck.com/boat/bavaria-yachts-c38-for-sale/760694
-apolloduck,842664,Solaris 64 Rs,,19.40,2022,2250000,EUR,Palma Spain,https://yachts.apolloduck.com/boat/solaris-64-rs-for-sale/842664
-apolloduck,842659,Bavaria Yachts 34 Cruiser,,10.85,,37500,GBP,"Craobh Haven, Argyll and Bute UK",https://yachts.apolloduck.com/boat/bavaria-yachts-34-cruiser-for-sale/842659
-apolloduck,813580,Elan Impression 45,,13.85,2017,135000,EUR,Greece,https://yachts.apolloduck.com/boat/elan-impression-45-for-sale/813580
-apolloduck,836192,Feeling 720,,7.52,1983,4950,GBP,Suffolk Yacht Harbour UK,https://yachts.apolloduck.com/boat/feeling-720-for-sale/836192
-apolloduck,836189,Summer Twins 25,,7.62,1986,29500,GBP,"Milford Haven, WLS UK",https://yachts.apolloduck.com/boat/summer-twins-25-for-sale/836189
-apolloduck,836188,Westerly Corsair,,10.87,1984,69000,GBP,"Milford Haven, Pembrokeshire UK",https://yachts.apolloduck.com/boat/westerly-corsair-for-sale/836188
-apolloduck,795447,Salona 34,,9.99,2011,80000,EUR,Portugal Portugal,https://yachts.apolloduck.com/boat/salona-34-for-sale/795447
-apolloduck,836180,Grand Soleil 45,,13.52,2008,140000,EUR,Contact De Valk Corfu Greece,https://yachts.apolloduck.com/boat/grand-soleil-45-for-sale/836180
-apolloduck,842654,Jeanneau Jod 35,,10.59,1994,24950,GBP,"Fareham, Hampshire UK",https://yachts.apolloduck.com/boat/jeanneau-jod-35-for-sale/842654
-apolloduck,836182,Wauquiez Centurion 47,,14.32,1984,49000,EUR,Contact De Valk Corfu Greece,https://yachts.apolloduck.com/boat/wauquiez-centurion-47-for-sale/836182
-apolloduck,836181,Hallberg Rassy 35 Rasmus,,10.50,1972,39500,EUR,Contact De Valk Corfu Greece,https://yachts.apolloduck.com/boat/hallberg-rassy-35-rasmus-for-sale/836181
-apolloduck,842650,Reinke 12M,,13.40,1988,75000,EUR,Contact De Valk Almeria Spain,https://yachts.apolloduck.com/boat/reinke-12m-for-sale/842650
-apolloduck,842649,Amel 54,,16.50,2009,498000,EUR,Contact De Valk Hindeloopen Netherlands,https://yachts.apolloduck.com/boat/amel-54-for-sale/842649
-apolloduck,842643,Morris 36,,11.05,2005,145000,GBP,"Hamble le Rice, Hampshire UK",https://yachts.apolloduck.com/boat/morris-36-for-sale/842643
-apolloduck,803691,Hunter Boats Horizon 272273,,8.31,1992,9750,GBP,Essex UK,https://yachts.apolloduck.com/boat/hunter-boats-horizon-272273-for-sale/803691
-apolloduck,813566,Grand Soleil 50,,15.65,2015,349950,GBP,"Boats.co.uk HQ, Essex Marina UK",https://yachts.apolloduck.com/boat/grand-soleil-50-for-sale/813566
-apolloduck,832362,Solaris 64 Rs,,19.40,2023,2000000,EUR,Palma Spain,https://yachts.apolloduck.com/boat/solaris-64-rs-for-sale/832362
-apolloduck,828266,Tayana 48,,14.63,2002,255000,EUR,Contact De Valk Palma Spain,https://yachts.apolloduck.com/boat/tayana-48-for-sale/828266
-apolloduck,839581,Beneteau Oceanis 311,,9.85,1999,32000,GBP,Gosport UK,https://yachts.apolloduck.com/boat/beneteau-oceanis-311-for-sale/839581
-apolloduck,803701,Bavaria Yachts 42 Ocean,,13.50,1998,109000,EUR,Contact De Valk Kiel Turkey,https://yachts.apolloduck.com/boat/bavaria-yachts-42-ocean-for-sale/803701
-apolloduck,762335,Oysterman 22,,9.45,1988,12500,GBP,"Falmouth, UK UK",https://yachts.apolloduck.com/boat/oysterman-22-for-sale/762335
-apolloduck,839603,Hanse 411,,12.35,2002,77500,GBP,Penarth Marina UK,https://yachts.apolloduck.com/boat/hanse-411-for-sale/839603
-apolloduck,839601,Lagoon 42,,12.79,2025,675000,EUR,Dún Laoghaire Ireland,https://yachts.apolloduck.com/boat/lagoon-42-for-sale/839601
-apolloduck,824336,Janmor 45Cl,,13.72,2003,84950,EUR,Agios Nikolaos Greece,https://yachts.apolloduck.com/boat/janmor-45cl-for-sale/824336
-apolloduck,662193,Farr 1104,,10.97,1976,13995,GBP,UK,https://yachts.apolloduck.com/boat/farr-1104-for-sale/662193
-apolloduck,820253,Maurice Griffiths,,12.19,1978,19995,GBP,UK,https://yachts.apolloduck.com/boat/maurice-griffiths-for-sale/820253
-apolloduck,791876,Formosa 51,,15.24,1981,120000,EUR,Fethiye Turkey,https://yachts.apolloduck.com/boat/formosa-51-for-sale/791876
-apolloduck,828251,Dufour 38 Classic,,11.28,2001,57500,EUR,Agios Nikolaos Greece,https://yachts.apolloduck.com/boat/dufour-38-classic-for-sale/828251
-apolloduck,813480,Beneteau Oceanis 41 1,,11.99,2018,175000,EUR,Portugal Portugal,https://yachts.apolloduck.com/boat/beneteau-oceanis-41-1-for-sale/813480
-apolloduck,828239,Moody 27,,8.23,1984,9995,GBP,North Wales UK,https://yachts.apolloduck.com/boat/moody-27-for-sale/828239
-apolloduck,803629,Alfamarine 51,,14.60,2002,120000,EUR,Greece,https://yachts.apolloduck.com/boat/alfamarine-51-for-sale/803629
-apolloduck,807975,Nicholson 31,,9.14,1976,22500,GBP,BELFAST LOUGH NORTHERN IRELAND UK,https://yachts.apolloduck.com/boat/nicholson-31-for-sale/807975
 apolloduck,800853,Ericson 38,,11.58,1981,19900,USD,Green Cove Springs USA,https://yachts.apolloduck.com/boat/ericson-38-for-sale/800853
 apolloduck,812089,Hunter Boats Pilot 27,,8.10,1995,15000,GBP,Portishead UK,https://yachts.apolloduck.com/boat/hunter-boats-pilot-27-for-sale/812089
 apolloduck,823835,Ronautica Ro 400,,12.04,2005,54950,GBP,Penarth Marina UK,https://yachts.apolloduck.com/boat/ronautica-ro-400-for-sale/823835
@@ -3230,7 +3439,6 @@ apolloduck,735475,Sailing Yachts Catamaran,,9.14,1980,57500,USD,Cohasset USA,htt
 apolloduck,839014,Freedom 35,,10.67,1997,50000,USD,Rockland USA,https://yachts.apolloduck.com/boat/freedom-35-for-sale/839014
 apolloduck,811974,Hunter Marine 35 5,,10.67,1988,28500,USD,Au Gres USA,https://yachts.apolloduck.com/boat/hunter-marine-35-5-for-sale/811974
 apolloduck,673386,O'Day 30,,8.84,1982,12800,USD,Au Gres USA,https://yachts.apolloduck.com/boat/o'day-30-for-sale/673386
-apolloduck,826989,Hallberg Rassy 29,,8.90,1990,32500,GBP,Blyth UK,https://yachts.apolloduck.com/boat/hallberg-rassy-29-for-sale/826989
 apolloduck,838360,Pearson 32,,9.75,1980,13950,USD,Warwick USA,https://yachts.apolloduck.com/boat/pearson-32-for-sale/838360
 apolloduck,822399,Hallberg Rassy 35 Rasmus,,10.67,1972,28900,USD,Poulsbo USA,https://yachts.apolloduck.com/boat/hallberg-rassy-35-rasmus-for-sale/822399
 apolloduck,822387,Jeanneau Sun Odyssey 54 Ds,,16.46,2004,170000,USD,Sherwood Shores USA,https://yachts.apolloduck.com/boat/jeanneau-sun-odyssey-54-ds-for-sale/822387
@@ -3259,8 +3467,6 @@ apolloduck,582170,Sailing Yachts Cruising Yacht,,17.37,1962,240000,USD,Port Ludl
 apolloduck,667688,Sailing Yachts Cruising Yacht,,8.23,1980,11500,USD,Frenchville USA,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/667688
 apolloduck,757521,Beneteau Oceanis 54,,16.46,2012,200000,USD,Pensacola USA,https://yachts.apolloduck.com/boat/beneteau-oceanis-54-for-sale/757521
 apolloduck,832045,Catalina 350,,10.67,2003,84900,USD,Islamorada USA,https://yachts.apolloduck.com/boat/catalina-350-for-sale/832045
-apolloduck,805402,Frers 45,,13.72,1990,65000,USD,USA,https://yachts.apolloduck.com/boat/frers-45-for-sale/805402
-apolloduck,788270,Sailing Yachts Cruising Yacht,,12.80,1992,39000,USD,Placida USA,https://yachts.apolloduck.com/boat/sailing-yachts-cruising-yacht-for-sale/788270
 apolloduck,828454,Dufour 325 Grand Large,,10.08,2010,49995,GBP,Conwy Marina UK,https://yachts.apolloduck.com/boat/dufour-325-grand-large-for-sale/828454
 apolloduck,822022,Sailing Yachts Classic Yacht,,6.10,1930,7500,GBP,Conwy Marina UK,https://yachts.apolloduck.com/boat/sailing-yachts-classic-yacht-for-sale/822022
 apolloduck,814842,Sailing Yachts Racing Yacht,,8.10,1998,9250,GBP,Mersesa Island UK,https://yachts.apolloduck.com/boat/sailing-yachts-racing-yacht-for-sale/814842

@@ -1,6 +1,7 @@
 source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2477349203,Zeilboot,,11,,39875,EUR,"Breskens, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2477349203-zeilboot
 2dehands,m2478054636,"Zeilboot Vindö 40 uit 1973, 9 m, mahonie en teak",Klassieker,,1973,14000,EUR,"Nieuwpoort+Deel Westende, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2478054636-zeilboot-vindo-40-uit-1973-9-m-mahonie-en-teak
+2dehands,m2438851371,Zeiljacht Spirit 36,,,,45000,EUR,"Ranst, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2438851371-zeiljacht-spirit-36
 2dehands,m2477292809,Oceanis 370,,11,,37000,EUR,"Dunkerque, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2477292809-oceanis-370
 2dehands,m2478221508,Zeilboot Jouet24,,,,3000,EUR,"Ronse, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2478221508-zeilboot-jouet24
 2dehands,m2478096299,lemster zeekruiser,,,,,EUR,"Antwerpen, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2478096299-lemster-zeekruiser
@@ -32,7 +33,6 @@ source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2471195748,"Jeanneau Sun Fast 35,  2 cabin, 2004",,10,2004,65000,EUR,"Knokke, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2471195748-jeanneau-sun-fast-35-2-cabin-2004
 2dehands,m2472078522,Zeilboot - Catalina 320 - Comfortable straffe zeiler,,10,,49000,EUR,"Wijnegem, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2472078522-zeilboot-catalina-320-comfortable-straffe-zeiler
 2dehands,m2471889907,Reiszeilboot Caribbean 40 Van de stadt,Tourjacht of cruiser,,,85000,EUR,"horta, açores, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2471889907-reiszeilboot-caribbean-40-van-de-stadt
-2dehands,m2471741994,Stalen zeilboot 9m.Inboard 20pk diesel.,,9,,6500,EUR,"Oostende Zandvoorde +Oostende, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2471741994-stalen-zeilboot-9m-inboard-20pk-diesel
 2dehands,m2470047887,Comar Comet 7m,,,,1000,EUR,"Bilzen, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2470047887-comar-comet-7m
 2dehands,m2470860492,"Zeilboot, spotprijs",,,,1000,EUR,"Bonheiden, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2470860492-zeilboot-spotprijs
 2dehands,m2470228708,DAIMIO,Traditionele zeilboot,,,350,EUR,"arnemuiden, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2470228708-daimio
@@ -49,7 +49,7 @@ source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2465869346,Rigiflex par jeanneau,,,,1500,EUR,"Kruibeke, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2465869346-rigiflex-par-jeanneau
 2dehands,m2465814019,LM 24 Motorsailer,,,,,EUR,"Brasschaat, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2465814019-lm-24-motorsailer
 2dehands,m2464070532,Azur,Overige typen,6,,,EUR,"Riemst, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2464070532-azur
-2dehands,m2464974541,scheren kruiser  kajuit zeiler 1932 polyester    goede staat,,11,1932,2100,EUR,"Middelburg Nederland, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2464974541-scheren-kruiser-kajuit-zeiler-1932-polyester-goede-staat
+2dehands,m2464974541,scheren kruiser  kajuit zeiler 1932 polyester    goede staat,,11,1932,1950,EUR,"Middelburg Nederland, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2464974541-scheren-kruiser-kajuit-zeiler-1932-polyester-goede-staat
 2dehands,m2463495206,Voilier ETAP 30,,9,,24000,EUR,"Molenbeek-Saint-Jean, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2463495206-voilier-etap-30
 2dehands,m2463372326,Eygthene 24 met veel werk aan - ligplaats nieuwpoort,,,,1000,EUR,"Westende, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2463372326-eygthene-24-met-veel-werk-aan-ligplaats-nieuwpoort
 2dehands,m2464492769,VOILIERS L'aventure des grands voiliers des Clippers,,,,10,EUR,"Schoten, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2464492769-voiliers-l-aventure-des-grands-voiliers-des-clippers
@@ -78,7 +78,6 @@ source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2456239998,Gezocht:polyester zeilboot vanaf 11m; tot 40.000euro,,,,1,EUR,"Zaanstad, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2456239998-gezocht-polyester-zeilboot-vanaf-11m-tot-40-000euro
 2dehands,m2455650583,Beneteau Oceanis 370   te Blankenberge,,,,39000,EUR,"Blankenberge, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2455650583-beneteau-oceanis-370-te-blankenberge
 2dehands,m2455636168,Voilier Balaton 30 pieds sur Brugge  – Diesel – Coque rénové,,,,8500,EUR,"Bruxelles, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2455636168-voilier-balaton-30-pieds-sur-brugge-diesel-coque-renove
-2dehands,m2438851371,Zeiljacht Spirit 36,,,,45000,EUR,"Ranst, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2438851371-zeiljacht-spirit-36
 2dehands,m2436422543,Voilier Feeling 226 – moteur récent et voiles neuves – prêt,,,,2400,EUR,"Mons, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2436422543-voilier-feeling-226-moteur-recent-et-voiles-neuves-pret
 2dehands,m2453555355,Boot & jacht polieren op locatie – Gelcoat en glans,,,,,EUR,"Herk-De-Stad, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2453555355-boot-jacht-polieren-op-locatie-gelcoat-en-glans
 2dehands,m2452582687,Happy sailer 18,,,,2250,EUR,"Brussel, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2452582687-happy-sailer-18
@@ -116,7 +115,6 @@ source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2437370494,Zeiljacht / Kajuitzeilboot Beneteau First 27 (1979),,,1979,12900,EUR,"Letterhoutem, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2437370494-zeiljacht-kajuitzeilboot-beneteau-first-27-1979
 2dehands,m2437286964,Jeanneau Sun Way 21,,,,1200,EUR,"Hoegaarden + Deel Van Kumtich + Deel Van Tienen, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2437286964-jeanneau-sun-way-21
 2dehands,m2437101225,Scepters voor Etap 28i zeilboot,Traditionele zeilboot,,,50,EUR,"Maldegem, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2437101225-scepters-voor-etap-28i-zeilboot
-2dehands,m2436489634,Van de Stadt Vita zeilboot,,9,,11000,EUR,"Middelburg, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2436489634-van-de-stadt-vita-zeilboot
 2dehands,m2435211070,Verkoop Beneteau First 25 (1980) Quillard — Renovatieproject,Kleine kruiser,,1980,3000,EUR,"Fleurus, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2435211070-verkoop-beneteau-first-25-1980-quillard-renovatieproject
 2dehands,m2434993833,Zeilboot,,10,,7500,EUR,"Luxembourg, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2434993833-zeilboot
 2dehands,m2435661021,Motorsailer Kirie Fifty 27,,,,13500,EUR,"Waregem, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2435661021-motorsailer-kirie-fifty-27
@@ -160,6 +158,7 @@ source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2197420988,Magnum Triss 600 Zeilboot,,,,1000,EUR,"Liedekerke +Deel Borchtlombeek, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2197420988-magnum-triss-600-zeilboot
 2dehands,m1832965958,Breton Plotter,,,,10,EUR,"Oostende Zandvoorde +Oostende, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m1832965958-breton-plotter
 2dehands,m2476905857,dériveur,,,,,EUR,"Vise + Partie De Bombaye,Hac- Court, Hermalle-Ss-Argenteau, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2476905857-deriveur
+2dehands,m2478470471,Remorque voor zeilboot.,,,,,EUR,"Sint-Niklaas, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2478470471-remorque-voor-zeilboot
 2dehands,m2477656580,motorbootje met 5pk motor en trailer,,,,500,EUR,"Dilsen, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2477656580-motorbootje-met-5pk-motor-en-trailer
 2dehands,m2476917020,"Houten zeil- en roeibootje 2m40 + zeil, riemen, strandwagen",,,,375,EUR,"Beringen, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2476917020-houten-zeil-en-roeibootje-2m40-zeil-riemen-strandwagen
 2dehands,m2476665418,Zeilboot 470 Roga,,,1973,450,EUR,"Hamme, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2476665418-zeilboot-470-roga
@@ -168,13 +167,11 @@ source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2436329831,te koop Topper Topaz met baan trailer en strandkar,,,,1700,EUR,"Oudenburg, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2436329831-te-koop-topper-topaz-met-baan-trailer-en-strandkar
 2dehands,m2475562181,CONTENDER (yole)  CPM remorque,,48,,,EUR,"Juprelle + Partie De Alleur, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2475562181-contender-yole-cpm-remorque
 2dehands,m2474821444,Houten boot – ook geschikt als bibliotheekkast,,,,,EUR,"Ellezelles, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2474821444-houten-boot-ook-geschikt-als-bibliotheekkast
-2dehands,m2473508108,Zeilboot Bavaria 30,,,,45000,EUR,"Nieuwpoort+Deel Westende, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2473508108-zeilboot-bavaria-30
 2dehands,m2473908840,Faccenda 420 zeilboot kleinzeilerij,,,,2750,EUR,"Antwerpen, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2473908840-faccenda-420-zeilboot-kleinzeilerij
 2dehands,m2473789779,Beneteau wizz,,,,750,EUR,"De Klinge, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2473789779-beneteau-wizz
 2dehands,m2472243037,Zeilboot/visreis,,,,1500,EUR,"Fleron, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2472243037-zeilboot-visreis
 2dehands,m2471986175,dériveur VAURIEN,,,,,EUR,"Virton, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2471986175-deriveur-vaurien
 2dehands,m2471897405,Te koop gevraagd vrij recente snipe,,,,4000,EUR,"Aalsmeer, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2471897405-te-koop-gevraagd-vrij-recente-snipe
-2dehands,m2472369478,Remorque voor zeilboot,,,,299,EUR,"Sint-Niklaas, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2472369478-remorque-voor-zeilboot
 2dehands,m2471156970,Optimist zeilbootje met nieuwe trailer,,,,650,EUR,"Deurle, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2471156970-optimist-zeilbootje-met-nieuwe-trailer
 2dehands,m2470647416,zeilboot,,,,3500,EUR,"Ranst, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2470647416-zeilboot
 2dehands,m2469389230,Klassieke houten 16m² BM zeilboot – Lotus,,,,2250,EUR,"Kinrooi, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2469389230-klassieke-houten-16m2-bm-zeilboot-lotus

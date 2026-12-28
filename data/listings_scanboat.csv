@@ -1,4 +1,6 @@
 source,id,title,category,loa,year,price,currency,location,url
+scanboat,17560361,Etap 37s,Sailingboat,,2004,96000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-etap-37s-17560361
+scanboat,17560353,X-402 X-Yachts,Sailingboat,,1985,52410,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-x-402-x-yachts-17560353
 scanboat,17560335,Spækhugger Racing,Sailingboat,,1976,20000,EUR,Spain,https://www.scanboat.com/en/boat-market/boats/sailingboat-spaekhugger-racing-17560335
 scanboat,17560325,Norlin 34,Sailingboat,,1974,35000,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-norlin-34-17560325
 scanboat,17533849,X-Yachts X 562,Sailingboat,,2001,266060,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-x-yachts-x-562-17533849
@@ -8,6 +10,7 @@ scanboat,17560230,Oneoff Nissen / Scharmer P3,Sailingboat,,1999,42300,EUR,German
 scanboat,17550515,Hoek Truly Classic 65,Sailingboat,,2001,1095000,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-hoek-truly-classic-65-17550515
 scanboat,17559926,Dufour 375 Grand Large,Sailingboat,,2013,133700,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-dufour-375-grand-large-17559926
 scanboat,17559848,Najad 570 CC,Sailingboat,,2016,1740160,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-najad-570-cc-17559848
+scanboat,17559792,Elan 31/33,Sailingboat,,1986,28500,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-elan-3133-17559792
 scanboat,17559630,Maxi Mixer,Sailingboat,,1986,24190,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-maxi-mixer-17559630
 scanboat,17559325,Elan E5,Sailingboat,,2015,169000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-elan-e5-17559325
 scanboat,17559285,Najad 340,Sailingboat,,1991,110000,EUR,Italy,https://www.scanboat.com/en/boat-market/boats/sailingboat-najad-340-17559285
@@ -24,7 +27,6 @@ scanboat,17548438,Jeanneau Sun Odyssey Ds 43,Sailingboat,,2004,131020,EUR,Denmar
 scanboat,17548416,Dehler 36 Cws,Sailingboat,,1989,68500,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-dehler-36-cws-17548416
 scanboat,17548409,Contessa 34 Ood,Sailingboat,,1979,27500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-contessa-34-ood-17548409
 scanboat,17547355,J/111,Sailingboat,,2015,159000,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-j111-17547355
-scanboat,17547345,Dragon Petticrow,Sailingboat,,2003,19600,EUR,France,https://www.scanboat.com/en/boat-market/boats/sailingboat-dragon-petticrow-17547345
 scanboat,17546030,Lm 30,Sailingboat,,1979,36950,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-lm-30-17546030
 scanboat,17545345,Hallberg-Rassy 42E,Sailingboat,,1987,209000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-42e-17545345
 scanboat,17545275,Benetau Oceanis 381 Clipper,Sailingboat,,1998,49990,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-benetau-oceanis-381-clipper-17545275
@@ -36,6 +38,8 @@ scanboat,17501845,Hanse 385,Sailingboat,,2015,159000,EUR,Estonia,https://www.sca
 scanboat,17485905,Bandholm 27,Sailingboat,,1986,12500,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-bandholm-27-17485905
 scanboat,17500249,Thermo Yacht,Sailingboat,,1994,20160,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-thermo-yacht-17500249
 scanboat,17549339,Yamaha F115 Dobbeltmontage – F115 og Kontraroteren,Boat type not specified,,2025,28680,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/boat-type-not-specified-yamaha-f115-dobbeltmontage-f115-og-kontraroterende-lf115-17549339
+scanboat,17560359,Dragonfly 920 Touring,Multi hull boat,,2001,65000,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-dragonfly-920-touring-17560359
+scanboat,17560356,Hausboot Havelglu,Live a board / Riverboat,,2024,59000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/live-a-board--riverboat-hausboot-havelglu-17560356
 scanboat,17560343,Spækhugger,Sailingboat,,1974,5380,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-spaekhugger-17560343
 scanboat,17560342,Dufour,Sailingboat,,2024,275000,EUR,Belgium,https://www.scanboat.com/en/boat-market/boats/sailingboat-dufour-17560342
 scanboat,17560340,Jeanneau Sun Odyssey 49,Sailingboat,,2005,149000,EUR,France,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-49-17560340
@@ -50,33 +54,118 @@ scanboat,17560322,Colina L29,Sailingboat,,1985,19900,EUR,Germany,https://www.sca
 scanboat,17560300,Klipper,Sailingboat,,1899,350000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-klipper-17560300
 scanboat,17560299,Paviljoentjalk,Sailingboat,,1903,594000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-paviljoentjalk-17560299
 scanboat,17560297,Klipperaak,Sailingboat,,1903,425000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-klipperaak-17560297
+scanboat,17545931,Leopard 45,Sailingboat,,2020,570000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-leopard-45-17545931
+scanboat,17432029,Dehler 34,Sailingboat,,2022,175000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-dehler-34-17432029
+scanboat,17532969,Moen 331,Sailingboat,,1986,25000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-moen-331-17532969
+scanboat,17543995,Jeanneau Sun Odyssey 379,Sailingboat,,2014,139900,EUR,Ireland,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-379-17543995
+scanboat,17502015,Hanse 315,Sailingboat,,2024,137000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-315-17502015
+scanboat,17550047,Vismara V50 Sport,Sailingboat,,2009,325000,EUR,Italy,https://www.scanboat.com/en/boat-market/boats/sailingboat-vismara-v50-sport-17550047
+scanboat,17542045,Dubbel & Jesse Nordsee 55,Sailingboat,,1989,375000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-dubbel---jesse-nordsee-55-17542045
+scanboat,17542278,Hanse 540e,Sailingboat,,2009,225000,EUR,Italy,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-540e-17542278
+scanboat,17542046,Bavaria 30 Cruiser,Sailingboat,,2006,46000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-30-cruiser-17542046
+scanboat,17556059,Bavaria 32,Sailingboat,,2004,45000,EUR,Belgium,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-32-17556059
+scanboat,17548154,X-Yachts X95,Sailingboat,,1986,16110,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-x-yachts-x95-17548154
+scanboat,17548153,Jeanneau Sun Odyssey 43,Sailingboat,,2003,99000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-43-17548153
+scanboat,17548144,Hanse 350,Sailingboat,,2008,77500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-350-17548144
+scanboat,17548142,Friendship 33,Sailingboat,,1990,29500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-friendship-33-17548142
+scanboat,17531683,Bekebrede Zeilschoener 15.88,Live a board / Riverboat,,1998,249000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/live-a-board--riverboat-bekebrede-zeilschoener-1588-17531683
+scanboat,17539722,Hallberg Rassy 352,Sailingboat,,1979,64000,EUR,Portugal,https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-352-17539722
+scanboat,17532143,Xc 45 - X-Yachts,Sailingboat,,2010,439210,EUR,Australia,https://www.scanboat.com/en/boat-market/boats/sailingboat-xc-45---x-yachts-17532143
+scanboat,17511841,Dehler 39,Sailingboat,,2001,135000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-dehler-39-17511841
+scanboat,17541943,Sigma 41,Sailingboat,,1984,38000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-sigma-41-17541943
 scanboat,17560294,"Lemsteraak Harlaar 9,09",Sailingboat,,1978,57500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-lemsteraak-harlaar-909-17560294
+scanboat,17548130,Wauquiez Amphitrite 43,Sailingboat,,1981,58480,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-wauquiez-amphitrite-43-17548130
 scanboat,17560291,Ocean Racer,Sailingboat,,1959,8500,EUR,Belgium,https://www.scanboat.com/en/boat-market/boats/sailingboat-ocean-racer-17560291
-scanboat,17560288,Jeanneau Sun Odyssey 37,Sailingboat,,2001,76540,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-37-17560288
 scanboat,17560290,Boreal 47,Sailingboat,,2018,558140,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-boreal-47-17560290
-scanboat,17560282,Alubat Ovni 435,Sailingboat,,2001,199500,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-alubat-ovni-435-17560282
+scanboat,17560288,Jeanneau Sun Odyssey 37,Sailingboat,,2001,76540,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-37-17560288
+scanboat,17548129,Tayana 55,Sailingboat,,1991,257570,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-tayana-55-17548129
 scanboat,17560283,Ted Brewer Mao Ta,Sailingboat,,1984,72900,EUR,Malaisia,https://www.scanboat.com/en/boat-market/boats/sailingboat-ted-brewer-mao-ta-17560283
-scanboat,17560279,Xp 44 - X-Yachts,Sailingboat,,2013,465340,EUR,United Kingdom,https://www.scanboat.com/en/boat-market/boats/sailingboat-xp-44---x-yachts-17560279
+scanboat,17560282,Alubat Ovni 435,Sailingboat,,2001,199500,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-alubat-ovni-435-17560282
 scanboat,17560280,Xp 44 - X-Yachts,Sailingboat,,2013,465340,EUR,United Kingdom,https://www.scanboat.com/en/boat-market/boats/sailingboat-xp-44---x-yachts-17560280
+scanboat,17560279,Xp 44 - X-Yachts,Sailingboat,,2013,465340,EUR,United Kingdom,https://www.scanboat.com/en/boat-market/boats/sailingboat-xp-44---x-yachts-17560279
+scanboat,17548127,Saare 41 AC,Sailingboat,,2022,585000,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-saare-41-ac-17548127
+scanboat,17542057,Sunwind 29,Sailingboat,,1983,14500,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-sunwind-29-17542057
+scanboat,17548125,Nautor's Swan 55,Sailingboat,,1971,295450,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-nautors-swan-55-17548125
+scanboat,17548120,Norderwerft Wohnschiff,Live a board / Riverboat,,1927,125000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/live-a-board--riverboat-norderwerft-wohnschiff-17548120
+scanboat,17548118,Werft Plaue Schmöcki,Live a board / Riverboat,,1995,29990,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/live-a-board--riverboat-werft-plaue-schmoecki-17548118
+scanboat,17548117,Jeanneau Sun Odyssey 50 DS,Sailingboat,,2015,269000,EUR,France,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-50-ds-17548117
+scanboat,17556000,Bali 4.0 Catana,Multi hull boat,,2018,280000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-bali-40-catana-17556000
+scanboat,17555998,Hanse 505,Sailingboat,,2014,179000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-505-17555998
+scanboat,17555988,Excess Xcs 12,Multi hull boat,,2023,400000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-excess-xcs-12-17555988
 scanboat,17560272,Bavaria 44,Sailingboat,,2004,85000,EUR,France,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-44-17560272
+scanboat,17533122,Houseboat,Live a board / Riverboat,,2009,536360,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/live-a-board--riverboat-houseboat-17533122
+scanboat,17548277,Beneteau Oceanis 473 Clipper,Sailingboat,,2002,99900,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-beneteau-oceanis-473-clipper-17548277
+scanboat,17535922,Hanse 415,Sailingboat,,2016,172500,EUR,Malaisia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-415-17535922
+scanboat,17550141,Sweden Yachts C41,Sailingboat,,1984,89000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-sweden-yachts-c41-17550141
+scanboat,17555969,Bavaria 51 Holiday,Sailingboat,,2010,130000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-51-holiday-17555969
+scanboat,17550081,LM 28,Motorsailer,,1983,13170,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/motorsailer-lm-28-17550081
+scanboat,17550142,Amel 50,Sailingboat,,2019,920000,EUR,France,https://www.scanboat.com/en/boat-market/boats/sailingboat-amel-50-17550142
+scanboat,17544131,Xp 44 - X-Yachts,Sailingboat,,2016,356900,EUR,USA,https://www.scanboat.com/en/boat-market/boats/sailingboat-xp-44---x-yachts-17544131
+scanboat,17555963,Jeanneau Sun Odyssey 39 DS,Sailingboat,,2006,108000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-39-ds-17555963
+scanboat,17550144,Bavaria 37 Cruiser,Sailingboat,,2024,230000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-37-cruiser-17550144
+scanboat,17555960,Lagoon 39,Multi hull boat,,2013,215000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-lagoon-39-17555960
+scanboat,17537724,Nauticat 38,Motorsailer,,1994,85000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/motorsailer-nauticat-38-17537724
+scanboat,17532124,Sun Odyssey 410,Sailingboat,,2023,331000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-sun-odyssey-410-17532124
+scanboat,17550147,Motorsailer 23M,Motorsailer,,1994,430000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/motorsailer-motorsailer-23m-17550147
+scanboat,17550148,Etap 30I,Sailingboat,,2000,39500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-etap-30i-17550148
+scanboat,17533008,Saffier SE 24 Lite,Sailingboat,,2023,139000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-saffier-se-24-lite-17533008
+scanboat,17545918,Bavaria 370 Caribic,Sailingboat,,1991,49900,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-370-caribic-17545918
+scanboat,17550150,Dehler 42,Sailingboat,,2016,227770,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-dehler-42-17550150
+scanboat,17550152,Hallberg-Rassy 44,Sailingboat,,2018,765750,EUR,United Kingdom,https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-44-17550152
+scanboat,17521588,Elan Impression 434,Sailingboat,,2006,129000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-elan-impression-434-17521588
 scanboat,17560270,Gecco 47 Oneoff,Sailingboat,,2003,69000,EUR,Portugal,https://www.scanboat.com/en/boat-market/boats/sailingboat-gecco-47-oneoff-17560270
+scanboat,17550084,Solaris 57 CC,Sailingboat,,1991,250000,EUR,Italy,https://www.scanboat.com/en/boat-market/boats/sailingboat-solaris-57-cc-17550084
+scanboat,17530290,Fountaine Pajot Samana 59,Multi hull boat,,2023,2500000,EUR,Portugal,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-fountaine-pajot-samana-59-17530290
+scanboat,17550156,Skip Johnson 43,Sailingboat,,1987,51600,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-skip-johnson-43-17550156
+scanboat,17542119,Colin Archer 45,Sailingboat,,1976,89000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-colin-archer-45-17542119
+scanboat,17555931,Jeanneau Sun Odyssey 349,Sailingboat,,2023,114000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-349-17555931
+scanboat,17550158,Bavaria 47 Cruiser,Sailingboat,,2000,73010,EUR,Virgin Islands,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-47-cruiser-17550158
+scanboat,17555930,Jeanneau Sun Odyssey 380,Sailingboat,,2024,177000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-380-17555930
+scanboat,17555929,Jeanneau Sun Odyssey 440,Sailingboat,,2023,226000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-440-17555929
+scanboat,17555928,Jeanneau Sun Odyssey 490,Sailingboat,,2023,274000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-490-17555928
+scanboat,17559587,Granada 340 Regina,Sailingboat,,1988,36270,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-granada-340-regina-17559587
+scanboat,17548273,Beneteau Oceanis 40.1,Sailingboat,,2022,235000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-beneteau-oceanis-401-17548273
+scanboat,17559588,Hanse Yachts 410,Sailingboat,,2025,259900,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-yachts-410-17559588
+scanboat,17559589,Hanse Yachts 460,Sailingboat,,2024,356800,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-yachts-460-17559589
+scanboat,17555926,Bavaria 41 Cruiser,Sailingboat,,2016,95000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-41-cruiser-17555926
+scanboat,17550162,N'Fun 30,Sailingboat,,2023,129500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-nfun-30-17550162
+scanboat,17555925,Bavaria 45 Cruiser,Sailingboat,,2012,139000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-45-cruiser-17555925
+scanboat,17559596,Sigma 38,Sailingboat,,1989,39500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-sigma-38-17559596
+scanboat,17534382,Zeillogger 27 M,Sailingboat,,1910,995000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-zeillogger-27-m-17534382
+scanboat,17483978,Bali 4.2,Sailingboat,,2022,419000,EUR,Spain,https://www.scanboat.com/en/boat-market/boats/sailingboat-bali-42-17483978
+scanboat,17519780,X-Yachts Xp 44,Sailingboat,,2012,389000,EUR,Finland,https://www.scanboat.com/en/boat-market/boats/sailingboat-x-yachts-xp-44-17519780
 scanboat,17548093,Luffe 40.04,Sailingboat,,2008,225000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-luffe-4004-17548093
 scanboat,17509508,Italia 9.98,Sailingboat,,2027,266500,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-italia-998-17509508
+scanboat,17550164,Najad 330,Sailingboat,,1994,89500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-najad-330-17550164
 scanboat,17532157,C&C Landfall 43 CC,Sailingboat,,1982,42990,EUR,Virgin Islands,https://www.scanboat.com/en/boat-market/boats/sailingboat-c-c-landfall-43-cc-17532157
+scanboat,17555921,Dehler 46,Sailingboat,,2018,345000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-dehler-46-17555921
 scanboat,17550040,Medusa 25,Motorsailer,,1974,4700,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/motorsailer-medusa-25-17550040
+scanboat,17542204,Schionning Optimus 45,Sailingboat,,2019,780000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-schionning-optimus-45-17542204
 scanboat,17550114,Jeanneau Sun 2000,Sailingboat,,2007,9900,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-2000-17550114
 scanboat,17548041,Najad 373,Sailingboat,,2001,169900,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-najad-373-17548041
+scanboat,17542122,Salona 40,Sailingboat,,2004,99440,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-salona-40-17542122
+scanboat,17501915,Bavaria Cruiser 34,Sailingboat,,2022,124000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-cruiser-34-17501915
 scanboat,17543982,Dufour Grand Large 405,Sailingboat,,2011,127000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-dufour-grand-large-405-17543982
+scanboat,17533121,Schooner,Sailingboat,,1986,159090,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-schooner-17533121
 scanboat,17550118,Hanse 315,Sailingboat,,2016,89000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-315-17550118
 scanboat,17544027,First Class One Off 40,Sailingboat,,1980,32920,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-first-class-one-off-40-17544027
 scanboat,17545787,Bavaria 30 Cruiser Topudstyret og Klar. Nedsat,Sailingboat,,2007,46360,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-30-cruiser-topudstyret-og-klar-nedsat-17545787
 scanboat,17550119,Lemsteraak Visserman 1120 - Blom,Sailingboat,,2005,129000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-lemsteraak-visserman-1120---blom-17550119
+scanboat,17542205,Schionning Optimus 45,Sailingboat,,2019,780000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-schionning-optimus-45-17542205
 scanboat,17548037,Diesel Duck 44 Trawler Motorsailer,Motorsailer,,2003,240000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/motorsailer-diesel-duck-44-trawler-motorsailer-17548037
 scanboat,17550120,Bavaria 37 Cruiser,Sailingboat,,2018,187450,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-37-cruiser-17550120
+scanboat,17555904,Cmb 32,Sailingboat,,2006,2850000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-cmb-32-17555904
+scanboat,17548269,J-Boats J92,Sailingboat,,2001,29995,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-j-boats-j92-17548269
 scanboat,17545788,"Nauticat 33, Velholdt og Opdateret.",Sailingboat,,1991,103330,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-nauticat-33-velholdt-og-opdateret-17545788
 scanboat,17548200,Cal 2 - 46,Sailingboat,,1974,159500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-cal-2---46-17548200
+scanboat,17523708,Bruce Roberts 50 (Henry Morgan),Sailingboat,,1989,98900,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-bruce-roberts-50-(henry-morgan)-17523708
 scanboat,17531680,Beneteau 57,Sailingboat,,2010,50000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-beneteau-57-17531680
+scanboat,17542348,Victoire 1044,Sailingboat,,1993,45000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-victoire-1044-17542348
 scanboat,17452465,Hanse 458,Sailingboat,,2022,348660,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-458-17452465
+scanboat,17532292,Hanse Yachts 460,Sailingboat,,2023,334800,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-yachts-460-17532292
+scanboat,17544162,Najad 400,Sailingboat,,2002,299000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-najad-400-17544162
+scanboat,17555894,Lagoon 46,Multi hull boat,,2023,690000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-lagoon-46-17555894
+scanboat,17548264,Baba 35,Sailingboat,,1979,59340,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-baba-35-17548264
 scanboat,17533015,Wauquiez Centurion 49,Sailingboat,,1991,99000,EUR,Spain,https://www.scanboat.com/en/boat-market/boats/sailingboat-wauquiez-centurion-49-17533015
 scanboat,17560267,Baltic Rose 1300,Sailingboat,,1998,299000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-baltic-rose-1300-17560267
 scanboat,17560257,Lagoon 400 S2,Multi hull boat,,2014,225000,EUR,Spain,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-lagoon-400-s2-17560257
@@ -86,12 +175,16 @@ scanboat,17509512,Italia 12.98,Sailingboat,,2027,498000,EUR,Germany,https://www.
 scanboat,17539554,X4³ Mkii - X-Yachts,Sailingboat,,2024,748080,EUR,United Kingdom,https://www.scanboat.com/en/boat-market/boats/sailingboat-x4-3-mkii---x-yachts-17539554
 scanboat,17548198,Bavaria 34,Sailingboat,,2001,47000,EUR,France,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-34-17548198
 scanboat,17535921,Sweden Yachts 50,Sailingboat,,1990,197200,EUR,United Kingdom,https://www.scanboat.com/en/boat-market/boats/sailingboat-sweden-yachts-50-17535921
+scanboat,17550088,Auke Van Der Zee,Sailingboat,,,95000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-auke-van-der-zee-17550088
 scanboat,17543931,Jeanneau Sun Odyssey 490,Sailingboat,,2022,291540,EUR,Portugal,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-490-17543931
+scanboat,17548163,Najad 391,Sailingboat,,1999,186750,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-najad-391-17548163
 scanboat,17548035,Finngulf 41,Sailingboat,,2003,172500,EUR,Belgium,https://www.scanboat.com/en/boat-market/boats/sailingboat-finngulf-41-17548035
 scanboat,17531677,Comfortina 39,Sailingboat,,2009,240000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-comfortina-39-17531677
 scanboat,17539785,Jeanneau 32 Sun Odyssey,Sailingboat,,2002,40300,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-32-sun-odyssey-17539785
 scanboat,17548034,Bavaria 37 Cruiser,Sailingboat,,2001,59500,EUR,Finland,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-37-cruiser-17548034
+scanboat,17532896,Bavaria 50 Cruiser,Sailingboat,,2005,97000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-50-cruiser-17532896
 scanboat,17539553,Xp 44 - X-Yachts,Sailingboat,,2012,488900,EUR,United Kingdom,https://www.scanboat.com/en/boat-market/boats/sailingboat-xp-44---x-yachts-17539553
+scanboat,17550106,Hanse 350,Sailingboat,,2008,67730,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-350-17550106
 scanboat,17542097,Jeanneau Sun Odyssey 40,Sailingboat,,2002,81820,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-40-17542097
 scanboat,17545815,Grand Soleil 45,Sailingboat,,2008,140000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-grand-soleil-45-17545815
 scanboat,17559544,Wauquiez Pilot Saloon 48,Sailingboat,,2017,485000,EUR,Spain,https://www.scanboat.com/en/boat-market/boats/sailingboat-wauquiez-pilot-saloon-48-17559544
@@ -404,7 +497,6 @@ scanboat,17559519,X4³ Mki - X-Yachts,Sailingboat,,2017,495000,EUR,Denmark,https
 scanboat,17559520,X4? Mki - X-Yachts,Sailingboat,,2022,750000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-x4ae-mki---x-yachts-17559520
 scanboat,17559521,Dufour 430,Sailingboat,,2020,295000,EUR,Italy,https://www.scanboat.com/en/boat-market/boats/sailingboat-dufour-430-17559521
 scanboat,17543552,Hanse 345,Sailingboat,,2015,131020,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-345-17543552
-scanboat,17539447,Bavaria 46 Cruiser,Sailingboat,,2006,80000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-46-cruiser-17539447
 scanboat,17559524,Hallberg-Rassy 44,Sailingboat,,2017,677400,EUR,United Kingdom,https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-44-17559524
 scanboat,17559525,Schooner Nina,Sailingboat,,1996,595000,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-schooner-nina-17559525
 scanboat,17531450,Moody 64,Sailingboat,,2004,790000,EUR,Spain,https://www.scanboat.com/en/boat-market/boats/sailingboat-moody-64-17531450
@@ -788,13 +880,13 @@ scanboat,17560195,Bavaria 36,Sailingboat,,2002,50000,EUR,Greece,https://www.scan
 scanboat,17560194,Bianca 111,Sailingboat,,1985,66920,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-bianca-111-17560194
 scanboat,17560193,Bavaria C45,Sailingboat,,2019,329220,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-c45-17560193
 scanboat,17521877,Bekebrede One Off,Sailingboat,,2008,449000,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-bekebrede-one-off-17521877
-scanboat,17560190,X-Yachts X4.0,Sailingboat,,2021,465000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-x-yachts-x40-17560190
 scanboat,17560191,X-Yachts X4.3,Sailingboat,,2020,460000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-x-yachts-x43-17560191
+scanboat,17560190,X-Yachts X4.0,Sailingboat,,2021,465000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-x-yachts-x40-17560190
 scanboat,17560185,Unna Classic,Sailingboat,,1995,1000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-unna-classic-17560185
-scanboat,17560184,Lagoon 400,Multi hull boat,,2011,239940,EUR,United Kingdom,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-lagoon-400-17560184
+scanboat,17560184,Lagoon 400,Multi hull boat,,2011,239940,EUR,Virgin Islands,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-lagoon-400-17560184
 scanboat,17560182,"HT Houseboats sp.zo.o., Polen Hausboot Oase 340",Live a board / Riverboat,,2024,120000,EUR,Poland,https://www.scanboat.com/en/boat-market/boats/live-a-board--riverboat-ht-houseboats-spzoo-polen-hausboot-oase-340-17560182
-scanboat,17560179,X4° - X-Yachts,Sailingboat,,2021,465000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-x4%C2%B0---x-yachts-17560179
 scanboat,17560180,X4³ Mki - X-Yachts,Sailingboat,,2020,460000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-x4-3-mki---x-yachts-17560180
+scanboat,17560179,X4° - X-Yachts,Sailingboat,,2021,465000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-x4%C2%B0---x-yachts-17560179
 scanboat,17535410,Dufour Yachts Dufour 530,Sailingboat,,2021,480000,EUR,Italy,https://www.scanboat.com/en/boat-market/boats/sailingboat-dufour-yachts-dufour-530-17535410
 scanboat,17541324,Hallberg Rassy 310,Sailingboat,,2010,145000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-310-17541324
 scanboat,17547852,Hanse Yachts 455,Sailingboat,,2017,155000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-yachts-455-17547852
@@ -870,7 +962,6 @@ scanboat,17545209,Vilm 117,Sailingboat,,2010,215000,EUR,Germany,https://www.scan
 scanboat,17549429,"Klipperaak 30.43, 26 Nachtgasten",Live a board / Riverboat,,1908,149500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/live-a-board--riverboat-klipperaak-3043-26-nachtgasten-17549429
 scanboat,17547720,Boheme 106,Sailingboat,,1984,9270,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-boheme-106-17547720
 scanboat,17529518,Bavaria 34.2,Sailingboat,,2002,59500,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-342-17529518
-scanboat,17541793,Trintella 1A,Sailingboat,,1968,7900,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-trintella-1a-17541793
 scanboat,17537147,Jongert Trewes 59,Sailingboat,,1973,212212,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-jongert-trewes-59-17537147
 scanboat,17543565,Formosa 47 Ketch,Sailingboat,,1984,100000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-formosa-47-ketch-17543565
 scanboat,17549280,Moody 41 DS,Sailingboat,,2022,619000,EUR,Italy,https://www.scanboat.com/en/boat-market/boats/sailingboat-moody-41-ds-17549280
@@ -951,10 +1042,10 @@ scanboat,17560172,Luffe 40,Sailingboat,,1999,79950,EUR,Denmark,https://www.scanb
 scanboat,17560171,Møn 830,Sailingboat,,1986,14100,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-moen-830-17560171
 scanboat,17560170,Bavaria 30 Cruiser,Sailingboat,,2007,49580,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-30-cruiser-17560170
 scanboat,17545893,Aegean Builders Caique 12 Trehantiri,Motorsailer,,2015,198000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/motorsailer-aegean-builders-caique-12-trehantiri-17545893
-scanboat,17560164,Jeanneau Sun Odyssey 54 DS,Sailingboat,,2008,240800,EUR,USA,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-54-ds-17560164
+scanboat,17560164,Jeanneau Sun Odyssey 54 DS,Sailingboat,,2008,240800,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-54-ds-17560164
 scanboat,17560161,Morgan 383,Sailingboat,,1982,20640,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-morgan-383-17560161
-scanboat,17560162,Bavaria 46 Cruiser,Sailingboat,,2004,128140,EUR,Virgin Islands,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-46-cruiser-17560162
 scanboat,17560163,Leopard 42,Sailingboat,,2022,464400,EUR,Virgin Islands,https://www.scanboat.com/en/boat-market/boats/sailingboat-leopard-42-17560163
+scanboat,17560162,Bavaria 46 Cruiser,Sailingboat,,2004,128140,EUR,Virgin Islands,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-46-cruiser-17560162
 scanboat,17490858,Hoek Design TC 56 Little Dragon,Sailingboat,,1998,643680,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-hoek-design-tc-56-little-dragon-17490858
 scanboat,17528856,Johnsen Spitzgatter Holz,Sailingboat,,1967,28950,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-johnsen-spitzgatter-holz-17528856
 scanboat,17543371,Nordship Yachts Nordship 430 DS,Sailingboat,,2012,345000,EUR,Italy,https://www.scanboat.com/en/boat-market/boats/sailingboat-nordship-yachts-nordship-430-ds-17543371
@@ -1355,7 +1446,6 @@ scanboat,17559258,Jeanneau Sun Odyssey 419,Sailingboat,,2020,139000,EUR,No count
 scanboat,17559260,"Matthiesen & Paulsen 7,5 KR Seefahrtskreuzer",Sailingboat,,1963,29500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-matthiesen---paulsen-75-kr-seefahrtskreuzer-17559260
 scanboat,17539018,Sparkman & Stephens Sailmaster 45 Yawl,Sailingboat,,1967,119500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-sparkman---stephens-sailmaster-45-yawl-17539018
 scanboat,17528266,Jeanneau Sun Odyssey 33i,Sailingboat,,2014,60000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-33i-17528266
-scanboat,17545053,Wally 88,Sailingboat,,2001,2450000,EUR,Spain,https://www.scanboat.com/en/boat-market/boats/sailingboat-wally-88-17545053
 scanboat,17440795,Zeeschouw 1000,Sailingboat,,1998,39500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-zeeschouw-1000-17440795
 scanboat,17541561,Lagoon 60,Multi hull boat,,2025,2950000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-lagoon-60-17541561
 scanboat,17540998,Avance 40,Sailingboat,,1986,102900,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-avance-40-17540998
@@ -1969,7 +2059,7 @@ scanboat,17550532,Jeanneau Sun Odyssey 410,Sailingboat,,2023,230000,EUR,Portugal
 scanboat,17544419,Albin 82 MS Motorsejle,Motorsailer,,1976,9270,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/motorsailer-albin-82-ms-motorsejle-17544419
 scanboat,17550531,Dufour 56 Exclusive,Sailingboat,,2018,490000,EUR,Italy,https://www.scanboat.com/en/boat-market/boats/sailingboat-dufour-56-exclusive-17550531
 scanboat,17550530,Joshua 40,Sailingboat,,1973,107500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-joshua-40-17550530
-scanboat,17550529,Hanse 371,Sailingboat,,2004,25000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-371-17550529
+scanboat,17550529,Hanse 371,Sailingboat,,2004,31000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-371-17550529
 scanboat,17550525,Dufour 41 GL,Sailingboat,,2025,349000,EUR,France,https://www.scanboat.com/en/boat-market/boats/sailingboat-dufour-41-gl-17550525
 scanboat,17546876,Zeilschoener 24.95 Met Ubc,Live a board / Riverboat,,1931,324500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/live-a-board--riverboat-zeilschoener-2495-met-ubc-17546876
 scanboat,17536580,Martin Bekebrede 1300 AK,Live a board / Riverboat,,2001,142500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/live-a-board--riverboat-martin-bekebrede-1300-ak-17536580
@@ -2583,7 +2673,6 @@ scanboat,17505423,Luffe Luffe 48,Sailingboat,,2003,260000,EUR,Denmark,https://ww
 scanboat,17525350,Dufour 48 Catamaran,Sailingboat,,2019,550000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-dufour-48-catamaran-17525350
 scanboat,17540148,Salona 380,Sailingboat,,2016,239500,EUR,Finland,https://www.scanboat.com/en/boat-market/boats/sailingboat-salona-380-17540148
 scanboat,17544591,Compromis 777,Sailingboat,,1993,17500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-compromis-777-17544591
-scanboat,17559792,Elan 31/33,Sailingboat,,1986,28500,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-elan-3133-17559792
 scanboat,17516102,Hanse Yachts 508,Sailingboat,,2020,244400,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-yachts-508-17516102
 scanboat,17526302,Hallberg-Rassy 400,Sailingboat,,2022,763180,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-400-17526302
 scanboat,17484831,Klipper Zeegaande Zeilklipper 32 M,Sailingboat,,1914,195000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-klipper-zeegaande-zeilklipper-32-m-17484831
@@ -3406,7 +3495,7 @@ scanboat,17532132,Ocean Explorer 60,Sailingboat,,2019,2322000,EUR,USA,https://ww
 scanboat,17548228,Jeanneau Sun Odyssey 39i,Sailingboat,,2009,77000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-39i-17548228
 scanboat,17522146,Nauticat 441,Sailingboat,,2011,349000,EUR,Spain,https://www.scanboat.com/en/boat-market/boats/sailingboat-nauticat-441-17522146
 scanboat,17542315,Beneteau Oceanis Clipper 423,Sailingboat,,2004,99000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-beneteau-oceanis-clipper-423-17542315
-scanboat,17534488,Caliber 47 Lrc,Sailingboat,,1997,119970,EUR,USA,https://www.scanboat.com/en/boat-market/boats/sailingboat-caliber-47-lrc-17534488
+scanboat,17534488,Caliber 47 Lrc,Sailingboat,,1997,119970,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-caliber-47-lrc-17534488
 scanboat,17503675,Nauta Farr Custom 65,Sailingboat,,1998,300000,EUR,Italy,https://www.scanboat.com/en/boat-market/boats/sailingboat-nauta-farr-custom-65-17503675
 scanboat,17505967,Dufour 56 Exclusive,Sailingboat,,2020,750000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-dufour-56-exclusive-17505967
 scanboat,17533297,Reliance 44,Sailingboat,,1982,12900,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-reliance-44-17533297
@@ -3554,98 +3643,9 @@ scanboat,17556392,Hanse 460,Sailingboat,,2024,398000,EUR,Germany,https://www.sca
 scanboat,17548257,Cornish Crabbers Cornish Shrimper 19,Sailingboat,,2005,19900,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-cornish-crabbers-cornish-shrimper-19-17548257
 scanboat,17550105,Hallberg-Rassy 31,Sailingboat,,2002,82410,EUR,United Kingdom,https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-31-17550105
 scanboat,17542208,Norddeich Fahrensmann 36 Decksalon,Sailingboat,,1985,34000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-norddeich-fahrensmann-36-decksalon-17542208
-scanboat,17545931,Leopard 45,Sailingboat,,2020,570000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-leopard-45-17545931
 scanboat,17550104,Hallberg Rassy Rasmus 35,Sailingboat,,1976,47500,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-rasmus-35-17550104
 scanboat,17548162,Beneteau Cyclades 50 - 3 Cabins,Sailingboat,,2007,150000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-beneteau-cyclades-50---3-cabins-17548162
 scanboat,17539556,X4³ Mki - X-Yachts,Sailingboat,,2019,529550,EUR,United Kingdom,https://www.scanboat.com/en/boat-market/boats/sailingboat-x4-3-mki---x-yachts-17539556
-scanboat,17550106,Hanse 350,Sailingboat,,2008,67730,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-350-17550106
-scanboat,17532896,Bavaria 50 Cruiser,Sailingboat,,2005,97000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-50-cruiser-17532896
-scanboat,17548163,Najad 391,Sailingboat,,1999,186750,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-najad-391-17548163
-scanboat,17550088,Auke Van Der Zee,Sailingboat,,,95000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-auke-van-der-zee-17550088
-scanboat,17548264,Baba 35,Sailingboat,,1979,59340,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-baba-35-17548264
-scanboat,17555894,Lagoon 46,Multi hull boat,,2023,690000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-lagoon-46-17555894
-scanboat,17544162,Najad 400,Sailingboat,,2002,299000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-najad-400-17544162
-scanboat,17532292,Hanse Yachts 460,Sailingboat,,2023,334800,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-yachts-460-17532292
-scanboat,17542348,Victoire 1044,Sailingboat,,1993,45000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-victoire-1044-17542348
-scanboat,17523708,Bruce Roberts 50 (Henry Morgan),Sailingboat,,1989,98900,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-bruce-roberts-50-(henry-morgan)-17523708
-scanboat,17548269,J-Boats J92,Sailingboat,,2001,29995,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-j-boats-j92-17548269
-scanboat,17555904,Cmb 32,Sailingboat,,2006,2850000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-cmb-32-17555904
-scanboat,17542205,Schionning Optimus 45,Sailingboat,,2019,780000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-schionning-optimus-45-17542205
-scanboat,17533121,Schooner,Sailingboat,,1986,159090,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-schooner-17533121
-scanboat,17501915,Bavaria Cruiser 34,Sailingboat,,2022,124000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-cruiser-34-17501915
-scanboat,17542122,Salona 40,Sailingboat,,2004,99440,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-salona-40-17542122
-scanboat,17542204,Schionning Optimus 45,Sailingboat,,2019,780000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-schionning-optimus-45-17542204
-scanboat,17555921,Dehler 46,Sailingboat,,2018,345000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-dehler-46-17555921
-scanboat,17550164,Najad 330,Sailingboat,,1994,89500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-najad-330-17550164
-scanboat,17483978,Bali 4.2,Sailingboat,,2022,419000,EUR,Spain,https://www.scanboat.com/en/boat-market/boats/sailingboat-bali-42-17483978
-scanboat,17559596,Sigma 38,Sailingboat,,1989,39500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-sigma-38-17559596
-scanboat,17555925,Bavaria 45 Cruiser,Sailingboat,,2012,139000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-45-cruiser-17555925
-scanboat,17550162,N'Fun 30,Sailingboat,,2023,129500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-nfun-30-17550162
-scanboat,17555926,Bavaria 41 Cruiser,Sailingboat,,2016,95000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-41-cruiser-17555926
-scanboat,17559588,Hanse Yachts 410,Sailingboat,,2025,259900,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-yachts-410-17559588
-scanboat,17559589,Hanse Yachts 460,Sailingboat,,2024,356800,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-yachts-460-17559589
-scanboat,17548273,Beneteau Oceanis 40.1,Sailingboat,,2022,235000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-beneteau-oceanis-401-17548273
-scanboat,17559587,Granada 340 Regina,Sailingboat,,1988,36270,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-granada-340-regina-17559587
-scanboat,17555928,Jeanneau Sun Odyssey 490,Sailingboat,,2023,274000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-490-17555928
-scanboat,17555929,Jeanneau Sun Odyssey 440,Sailingboat,,2023,226000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-440-17555929
-scanboat,17555930,Jeanneau Sun Odyssey 380,Sailingboat,,2024,177000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-380-17555930
-scanboat,17550158,Bavaria 47 Cruiser,Sailingboat,,2000,73010,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-47-cruiser-17550158
-scanboat,17555931,Jeanneau Sun Odyssey 349,Sailingboat,,2023,114000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-349-17555931
-scanboat,17542119,Colin Archer 45,Sailingboat,,1976,89000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-colin-archer-45-17542119
-scanboat,17550156,Skip Johnson 43,Sailingboat,,1987,51600,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-skip-johnson-43-17550156
-scanboat,17530290,Fountaine Pajot Samana 59,Multi hull boat,,2023,2500000,EUR,Portugal,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-fountaine-pajot-samana-59-17530290
-scanboat,17550084,Solaris 57 CC,Sailingboat,,1991,250000,EUR,Italy,https://www.scanboat.com/en/boat-market/boats/sailingboat-solaris-57-cc-17550084
-scanboat,17521588,Elan Impression 434,Sailingboat,,2006,129000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-elan-impression-434-17521588
-scanboat,17550152,Hallberg-Rassy 44,Sailingboat,,2018,765750,EUR,United Kingdom,https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-44-17550152
-scanboat,17550150,Dehler 42,Sailingboat,,2016,227770,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-dehler-42-17550150
-scanboat,17545918,Bavaria 370 Caribic,Sailingboat,,1991,49900,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-370-caribic-17545918
-scanboat,17533008,Saffier SE 24 Lite,Sailingboat,,2023,139000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-saffier-se-24-lite-17533008
-scanboat,17550148,Etap 30I,Sailingboat,,2000,39500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-etap-30i-17550148
-scanboat,17550147,Motorsailer 23M,Motorsailer,,1994,430000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/motorsailer-motorsailer-23m-17550147
-scanboat,17532124,Sun Odyssey 410,Sailingboat,,2023,331000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-sun-odyssey-410-17532124
-scanboat,17537724,Nauticat 38,Motorsailer,,1994,85000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/motorsailer-nauticat-38-17537724
-scanboat,17555960,Lagoon 39,Multi hull boat,,2013,215000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-lagoon-39-17555960
-scanboat,17550144,Bavaria 37 Cruiser,Sailingboat,,2024,230000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-37-cruiser-17550144
-scanboat,17555963,Jeanneau Sun Odyssey 39 DS,Sailingboat,,2006,108000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-39-ds-17555963
-scanboat,17544131,Xp 44 - X-Yachts,Sailingboat,,2016,356900,EUR,USA,https://www.scanboat.com/en/boat-market/boats/sailingboat-xp-44---x-yachts-17544131
-scanboat,17550142,Amel 50,Sailingboat,,2019,920000,EUR,France,https://www.scanboat.com/en/boat-market/boats/sailingboat-amel-50-17550142
-scanboat,17550081,LM 28,Motorsailer,,1983,13170,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/motorsailer-lm-28-17550081
-scanboat,17555969,Bavaria 51 Holiday,Sailingboat,,2010,130000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-51-holiday-17555969
-scanboat,17550141,Sweden Yachts C41,Sailingboat,,1984,89000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-sweden-yachts-c41-17550141
-scanboat,17535922,Hanse 415,Sailingboat,,2016,172500,EUR,Malaisia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-415-17535922
-scanboat,17548277,Beneteau Oceanis 473 Clipper,Sailingboat,,2002,99900,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-beneteau-oceanis-473-clipper-17548277
-scanboat,17533122,Houseboat,Live a board / Riverboat,,2009,536360,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/live-a-board--riverboat-houseboat-17533122
-scanboat,17555988,Excess Xcs 12,Multi hull boat,,2023,400000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-excess-xcs-12-17555988
-scanboat,17555998,Hanse 505,Sailingboat,,2014,179000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-505-17555998
-scanboat,17556000,Bali 4.0 Catana,Multi hull boat,,2018,280000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/multi-hull-boat-bali-40-catana-17556000
-scanboat,17548117,Jeanneau Sun Odyssey 50 DS,Sailingboat,,2015,269000,EUR,France,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-50-ds-17548117
-scanboat,17548118,Werft Plaue Schmöcki,Live a board / Riverboat,,1995,29990,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/live-a-board--riverboat-werft-plaue-schmoecki-17548118
-scanboat,17548120,Norderwerft Wohnschiff,Live a board / Riverboat,,1927,125000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/live-a-board--riverboat-norderwerft-wohnschiff-17548120
-scanboat,17548125,Nautor's Swan 55,Sailingboat,,1971,295450,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-nautors-swan-55-17548125
-scanboat,17542057,Sunwind 29,Sailingboat,,1983,14500,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-sunwind-29-17542057
-scanboat,17548127,Saare 41 AC,Sailingboat,,2022,585000,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-saare-41-ac-17548127
-scanboat,17548129,Tayana 55,Sailingboat,,1991,257570,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-tayana-55-17548129
-scanboat,17548130,Wauquiez Amphitrite 43,Sailingboat,,1981,58480,EUR,No country info,https://www.scanboat.com/en/boat-market/boats/sailingboat-wauquiez-amphitrite-43-17548130
-scanboat,17541943,Sigma 41,Sailingboat,,1984,38000,EUR,Greece,https://www.scanboat.com/en/boat-market/boats/sailingboat-sigma-41-17541943
-scanboat,17511841,Dehler 39,Sailingboat,,2001,135000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/sailingboat-dehler-39-17511841
-scanboat,17532143,Xc 45 - X-Yachts,Sailingboat,,2010,439210,EUR,Australia,https://www.scanboat.com/en/boat-market/boats/sailingboat-xc-45---x-yachts-17532143
-scanboat,17539722,Hallberg Rassy 352,Sailingboat,,1979,64000,EUR,Portugal,https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-352-17539722
-scanboat,17531683,Bekebrede Zeilschoener 15.88,Live a board / Riverboat,,1998,249000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/live-a-board--riverboat-bekebrede-zeilschoener-1588-17531683
-scanboat,17548142,Friendship 33,Sailingboat,,1990,29500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-friendship-33-17548142
-scanboat,17548144,Hanse 350,Sailingboat,,2008,77500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-350-17548144
-scanboat,17548153,Jeanneau Sun Odyssey 43,Sailingboat,,2003,99000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-43-17548153
-scanboat,17548154,X-Yachts X95,Sailingboat,,1986,16110,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-x-yachts-x95-17548154
-scanboat,17556059,Bavaria 32,Sailingboat,,2004,45000,EUR,Belgium,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-32-17556059
-scanboat,17542046,Bavaria 30 Cruiser,Sailingboat,,2006,46000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-30-cruiser-17542046
-scanboat,17542278,Hanse 540e,Sailingboat,,2009,225000,EUR,Italy,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-540e-17542278
-scanboat,17542045,Dubbel & Jesse Nordsee 55,Sailingboat,,1989,375000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-dubbel---jesse-nordsee-55-17542045
-scanboat,17550047,Vismara V50 Sport,Sailingboat,,2009,325000,EUR,Italy,https://www.scanboat.com/en/boat-market/boats/sailingboat-vismara-v50-sport-17550047
-scanboat,17502015,Hanse 315,Sailingboat,,2024,137000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-hanse-315-17502015
-scanboat,17543995,Jeanneau Sun Odyssey 379,Sailingboat,,2014,139900,EUR,Ireland,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-379-17543995
-scanboat,17532969,Moen 331,Sailingboat,,1986,25000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-moen-331-17532969
-scanboat,17432029,Dehler 34,Sailingboat,,2022,175000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-dehler-34-17432029
-scanboat,17519780,X-Yachts Xp 44,Sailingboat,,2012,389000,EUR,Finland,https://www.scanboat.com/en/boat-market/boats/sailingboat-x-yachts-xp-44-17519780
-scanboat,17534382,Zeillogger 27 M,Sailingboat,,1910,995000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-zeillogger-27-m-17534382
 scanboat,17559316,Granada 910,Sailingboat,,1984,5380,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-granada-910-17559316
 scanboat,17559280,Jeanneau Sun Odyssey 40,Sailingboat,,2003,89360,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-sun-odyssey-40-17559280
 scanboat,17559265,Trintella 1 A,Sailingboat,,1966,8950,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-trintella-1-a-17559265
@@ -3657,7 +3657,6 @@ scanboat,17559095,Maxi 95,Sailingboat,,1977,5990,EUR,Germany,https://www.scanboa
 scanboat,17558172,Suncoast 42,Motorsailer,,1975,139000,EUR,Spain,https://www.scanboat.com/en/boat-market/boats/motorsailer-suncoast-42-17558172
 scanboat,17558128,Blue Dane 32,Sailingboat,,1977,6580,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-blue-dane-32-17558128
 scanboat,17558127,Granada 27,Sailingboat,,1980,6720,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-granada-27-17558127
-scanboat,17558126,Luffe 40,Sailingboat,,1993,123620,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-luffe-40-17558126
 scanboat,17558125,Marsvin 22,Sailingboat,,1979,26500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-marsvin-22-17558125
 scanboat,17558124,Dufour 310 Grand Large,Sailingboat,,2014,97500,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/sailingboat-dufour-310-grand-large-17558124
 scanboat,17558120,Larsen 232,Sailingboat,,1998,12000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-larsen-232-17558120
@@ -3747,7 +3746,6 @@ scanboat,17490369,Moody 64,Sailingboat,,2004,467620,EUR,Denmark,https://www.scan
 scanboat,17548346,Nauticat 36 Ketch,Motorsailer,,1983,60330,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/motorsailer-nauticat-36-ketch-17548346
 scanboat,17490367,Nauticat 52,Sailingboat,,1982,92450,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-nauticat-52-17490367
 scanboat,17548234,Blue Dane 32,Sailingboat,,1980,17330,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-blue-dane-32-17548234
-scanboat,17548167,Hallberg-Rassy 35 Rasmus,Sailingboat,,1973,44340,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-hallberg-rassy-35-rasmus-17548167
 scanboat,17548082,Bavaria 30 Cruiser,Sailingboat,,2005,50390,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-bavaria-30-cruiser-17548082
 scanboat,17548081,Schelinkryssare,Sailingboat,,1980,10080,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-schelinkryssare-17548081
 scanboat,17548080,CR Yachts 390,Sailingboat,,1998,107370,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-cr-yachts-390-17548080
@@ -3769,8 +3767,8 @@ scanboat,17547503,Wasa 30,Sailingboat,,1979,8640,EUR,Sweden,https://www.scanboat
 scanboat,17547502,LM27,Motorsailer,,1975,13420,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/motorsailer-lm27-17547502
 scanboat,17547457,Luffe 40,Sailingboat,,1995,131020,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-luffe-40-17547457
 scanboat,17547346,Dehler 34 Nova Top,Sailingboat,,1989,32120,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-dehler-34-nova-top-17547346
+scanboat,17547345,Dragon Petticrow,Sailingboat,,2003,19600,EUR,France,https://www.scanboat.com/en/boat-market/boats/sailingboat-dragon-petticrow-17547345
 scanboat,17547268,Bruce Roberts 34,Sailingboat,,1989,21370,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-bruce-roberts-34-17547268
-scanboat,17547171,Maxi 95,Sailingboat,,1979,16800,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-maxi-95-17547171
 scanboat,17547160,Berckemeyer 31 Classic,Sailingboat,,2022,180000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-berckemeyer-31-classic-17547160
 scanboat,17547159,X79,Sailingboat,,1980,13370,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-x79-17547159
 scanboat,17547056,Dehler 34,Sailingboat,,1987,28890,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-dehler-34-17547056
@@ -3791,7 +3789,6 @@ scanboat,17546376,Faurby 999,Sailingboat,,1983,50000,EUR,Germany,https://www.sca
 scanboat,17546374,Colvic Craft Ufo34,Sailingboat,,1980,23520,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-colvic-craft-ufo34-17546374
 scanboat,17546371,International 806,Sailingboat,,1987,9410,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-international-806-17546371
 scanboat,17546348,Luffe 37 - Den 151,Sailingboat,,1990,38970,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-luffe-37---den-151-17546348
-scanboat,17546344,Rubin 35,Motorsailer,,1978,45000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/motorsailer-rubin-35-17546344
 scanboat,17546343,Vilm 1,Motorsailer,,1972,45000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/motorsailer-vilm-1-17546343
 scanboat,17546318,Jeanneau Espace 1000,Sailingboat,,1983,26200,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-jeanneau-espace-1000-17546318
 scanboat,17546315,Grand Soleil 37 B&C,Sailingboat,,2007,122000,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-grand-soleil-37-b-c-17546315
@@ -3985,7 +3982,6 @@ scanboat,17536413,One Tonner,Sailingboat,,1974,24190,EUR,Denmark,https://www.sca
 scanboat,17536349,Finngulf 36,Sailingboat,,1991,56000,EUR,Finland,https://www.scanboat.com/en/boat-market/boats/sailingboat-finngulf-36-17536349
 scanboat,17536287,Albin Ballad,Sailingboat,,1977,3020,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-albin-ballad-17536287
 scanboat,17536162,Solus Alta,Sailingboat,,1982,3760,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-solus-alta-17536162
-scanboat,17536130,Dehler 29,Sailingboat,,2020,96000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-dehler-29-17536130
 scanboat,17535975,Juwel 28,Sailingboat,,2001,13200,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-juwel-28-17535975
 scanboat,17535893,Sagitta 30,Sailingboat,,1967,4030,EUR,Sweden,https://www.scanboat.com/en/boat-market/boats/sailingboat-sagitta-30-17535893
 scanboat,17535890,Mani 66,Sailingboat,,1980,7300,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-mani-66-17535890
@@ -4328,10 +4324,16 @@ scanboat,17400540,Catamarã Oceanic 30,Sailingboat,,1990,79000,EUR,Portugal,http
 scanboat,17319835,Beneteau Idylle 15.5,Sailingboat,,1986,79280,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-beneteau-idylle-155-17319835
 scanboat,17305758,S U C H E Faurby 363,Sailingboat,,1998,125000,EUR,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-s-u-c-h-e-faurby-363-17305758
 scanboat,17560306,Bali Catamarans 4.3,Boat type not specified,,2017,239800,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/boat-type-not-specified-bali-catamarans-43-17560306
+scanboat,17542087,US Trailer - 20 Fods,Boattrailer,,2025,1200,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/boattrailer-us-trailer---20-fods-17542087
+scanboat,17548148,Kalf 2000KG 6.86m x 2.10m,Boattrailer,,2019,3790,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/boattrailer-kalf-2000kg-686m-x-210m-17548148
 scanboat,17560276,Cremo 490 SC,Boat type not specified,,2024,17330,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/boat-type-not-specified-cremo-490-sc-17560276
+scanboat,17550151,Drabant 330 - Solgt/Sold,Sailingboat,,1989,43670,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-drabant-330---solgtsold-17550151
+scanboat,17486540,Traditional Klipper,Boat type not specified,,1897,235000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/boat-type-not-specified-traditional-klipper-17486540
+scanboat,17559590,Bali Catamarans 4.6,Boat type not specified,,2026,792800,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/boat-type-not-specified-bali-catamarans-46-17559590
 scanboat,17486561,Clipper Schooner,Boat type not specified,,1930,550000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/boat-type-not-specified-clipper-schooner-17486561
 scanboat,17480569,Variant 2018P3 Edition,Boattrailer,,2025,4130,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/boattrailer-variant-2018p3-edition-17480569
 scanboat,17539561,Bali Catamarans 5.4,Boat type not specified,,2021,1155000,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/boat-type-not-specified-bali-catamarans-54-17539561
+scanboat,17483434,HZ Trailer 4.7 ( Vast ),Boattrailer,,2023,1795,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/boattrailer-hz-trailer-47-(-vast-)-17483434
 scanboat,17486556,Tugboat Motorship,Boat type not specified,,1912,55000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/boat-type-not-specified-tugboat-motorship-17486556
 scanboat,17543974,Bali Catamarans 4.2,Boat type not specified,,2023,479800,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/boat-type-not-specified-bali-catamarans-42-17543974
 scanboat,17438419,Nautor's Swan 44 - Solgt / Sold / Verkauft,Sailingboat,,1974,,,Germany,https://www.scanboat.com/en/boat-market/boats/sailingboat-nautors-swan-44---solgt--sold--verkauft-17438419
@@ -4743,11 +4745,5 @@ scanboat,17556381,350 kg Brenderup Jollevogn,Boattrailer,,2025,400,EUR,Denmark,h
 scanboat,17556382,1100 kg Brenderup 8120B Bådtrailer - Uden Papirer,Boattrailer,,2025,600,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/boattrailer-1100-kg-brenderup-8120b-baadtrailer---uden-papirer-17556382
 scanboat,17556383,1000 kg Brenderup 8116B,Boattrailer,,2025,930,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/boattrailer-1000-kg-brenderup-8116b-17556383
 scanboat,17556384,1000 kg Brenderup 161000B Premium,Boattrailer,,2025,2020,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/boattrailer-1000-kg-brenderup-161000b-premium-17556384
-scanboat,17483434,HZ Trailer 4.7 ( Vast ),Boattrailer,,2023,1795,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/boattrailer-hz-trailer-47-(-vast-)-17483434
-scanboat,17559590,Bali Catamarans 4.6,Boat type not specified,,2026,792800,EUR,Croatia,https://www.scanboat.com/en/boat-market/boats/boat-type-not-specified-bali-catamarans-46-17559590
-scanboat,17486540,Traditional Klipper,Boat type not specified,,1897,235000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/boat-type-not-specified-traditional-klipper-17486540
-scanboat,17550151,Drabant 330 - Solgt/Sold,Sailingboat,,1989,43670,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/sailingboat-drabant-330---solgtsold-17550151
-scanboat,17548148,Kalf 2000KG 6.86m x 2.10m,Boattrailer,,2019,3790,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/boattrailer-kalf-2000kg-686m-x-210m-17548148
-scanboat,17542087,US Trailer - 20 Fods,Boattrailer,,2025,1200,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/boattrailer-us-trailer---20-fods-17542087
 scanboat,17492728,Bennington L22 Quad Bench Saltwater,Boat type not specified,,2022,69000,EUR,The Netherlands,https://www.scanboat.com/en/boat-market/boats/boat-type-not-specified-bennington-l22-quad-bench-saltwater-17492728
 scanboat,17536430,Brenderup 1205Sub Limited Edition m/Ekstra Sider -,Boattrailer,,2025,1950,EUR,Denmark,https://www.scanboat.com/en/boat-market/boats/boattrailer-brenderup-1205sub-limited-edition-mekstra-sider---solgt-ae-17536430

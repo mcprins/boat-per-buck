@@ -1,5 +1,6 @@
 source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2481615288,2004 Etap 37s,,,2004,96000,EUR,"Leros, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2481615288-2004-etap-37s
+2dehands,m2482931822,Westerly Renown Ketch 31',,10,,9850,EUR,"Vlissingen, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2482931822-westerly-renown-ketch-31
 2dehands,m2482820434,voilier suédois 10 mètres,,10,,18000,EUR,"Nieuwpoort+Deel Westende, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2482820434-voilier-suedois-10-metres
 2dehands,m2482715680,Dtalen zeilboot 8.40m.Inboard 20pk.,,,1970,1500,EUR,"Oostende Zandvoorde +Oostende, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2482715680-dtalen-zeilboot-8-40m-inboard-20pk
 2dehands,m2482080876,ras plotter,,,,,EUR,"Deurne, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2482080876-ras-plotter
@@ -42,7 +43,6 @@ source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2470047887,Comar Comet 7m,,,,1000,EUR,"Bilzen, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2470047887-comar-comet-7m
 2dehands,m2470860492,"Zeilboot, spotprijs",,,,1000,EUR,"Bonheiden, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2470860492-zeilboot-spotprijs
 2dehands,m2470228708,DAIMIO,Traditionele zeilboot,,,350,EUR,"arnemuiden, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2470228708-daimio
-2dehands,m2430813490,kallik 33 te ruil voor motorboot zelfde grootte,,10,,,EUR,"Ledegem, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2430813490-kallik-33-te-ruil-voor-motorboot-zelfde-grootte
 2dehands,m2468942806,Recherche voilier cabine entre 6 et 7 mètres,,,,,EUR,"Baudour, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2468942806-recherche-voilier-cabine-entre-6-et-7-metres
 2dehands,m2467351496,Voilier Djinn7 confort 2014 + remorque,,,2014,29500,EUR,"Peruwelz, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2467351496-voilier-djinn7-confort-2014-remorque
 2dehands,m2467774078,"Jeanneau Fantasia 27 (1983) – Yanmar 1GM diesel, zeilklaar",,,1983,9995,EUR,"Oudenaarde+Deel Ooike, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2467774078-jeanneau-fantasia-27-1983-yanmar-1gm-diesel-zeilklaar
@@ -108,7 +108,6 @@ source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2445457855,zeilboot randmeer,,,,1450,EUR,"Vise + Partie De Bombaye,Hac- Court, Hermalle-Ss-Argenteau, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2445457855-zeilboot-randmeer
 2dehands,m2292929965,Jouet 24,,,1978,5000,EUR,"Lille, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2292929965-jouet-24
 2dehands,m2442553245,Sturgeo 28 ft,,,,7000,EUR,"Lokeren+Deel Overmere En Zele, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2442553245-sturgeo-28-ft
-2dehands,m2441266637,Etap 28i met ligplaats in Bretagne,,,,21500,EUR,"Nandrin, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2441266637-etap-28i-met-ligplaats-in-bretagne
 2dehands,m2440949176,Jaguar 27 zeiljacht,Tourjacht of cruiser,,,7000,EUR,"Zulte, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2440949176-jaguar-27-zeiljacht
 2dehands,m2441972063,Zeilboot,Tourjacht of cruiser,,1976,8950,EUR,"venray, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2441972063-zeilboot
 2dehands,m2441961731,Zeilboot Dufour 12000 ct,,,,49900,EUR,"Brussel, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2441961731-zeilboot-dufour-12000-ct
@@ -123,13 +122,12 @@ source,id,title,category,loa,year,price,currency,location,url
 2dehands,m2434808058,Prachtige jouet foxtrot 17  ook wel flying fox genoemd,Klassieker,,,1775,EUR,"Schoten, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2434808058-prachtige-jouet-foxtrot-17-ook-wel-flying-fox-genoemd
 2dehands,m2422120483,Dehler optima 92,,,1976,11000,EUR,"Ronse, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2422120483-dehler-optima-92
 2dehands,m2432514178,Zeilboot Finngulf 36,,11,,40000,EUR,"Wommelgem, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2432514178-zeilboot-finngulf-36
-2dehands,m2432097417,"Inox boeg zwemtrap voor jachten € 150,=",,,,,EUR,"Blankenberge, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2432097417-inox-boeg-zwemtrap-voor-jachten-150
+2dehands,m2432097417,"Inox boeg zwemtrap voor jachten € 150,= B-8370",,,,,EUR,"Blankenberge, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2432097417-inox-boeg-zwemtrap-voor-jachten-150-b-8370
 2dehands,m2429787707,Kelt 620 zeilboot + Mecanorem-trailer,,,,2300,EUR,"Angleur + Partie De Ougree + Partie De Tilff Et De Embourg, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2429787707-kelt-620-zeilboot-mecanorem-trailer
 2dehands,m2424897964,zeilboot,,8,,,EUR,"Oosteeklo, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2424897964-zeilboot
 2dehands,m2422590662,2 Kaders van iconische zeiljachten: Tuiga & Pen Duick,Overige typen,,,,EUR,"Meerbeek, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2422590662-2-kaders-van-iconische-zeiljachten-tuiga-pen-duick
 2dehands,m2421523966,Jeanneau Flirt zeilboot,,6,,,EUR,"Antoing, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2421523966-jeanneau-flirt-zeilboot
 2dehands,m2422370233,Complete friendship 28,,9,1977,4500,EUR,"Hamont, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2422370233-complete-friendship-28
-2dehands,m2421136375,Ocean 725e kajuitzeilboot,,,1998,9000,EUR,"Lanaken, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2421136375-ocean-725e-kajuitzeilboot
 2dehands,m2390363683,"Zeilboot te koop : Edel 6,6 - ""JOY""",,,,2450,EUR,"Zoersel & Deel Brecht, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2390363683-zeilboot-te-koop-edel-6-6-joy
 2dehands,m2415441675,TE KOOP Kievit 820 -1974- mooi project,,,1974,,EUR,"Ronse, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2415441675-te-koop-kievit-820-1974-mooi-project
 2dehands,m2411452428,THOMAS COLVIN LIVING ZEILBOOT 18 METER,,,,60000,EUR,"Grivegnee, ",https://www.2dehands.be/v/watersport-en-boten/kajuitzeilboten-en-zeiljachten/m2411452428-thomas-colvin-living-zeilboot-18-meter
@@ -264,7 +262,6 @@ bestaande uit :",,,,,EUR,"Merksplas + Deel Rijkevorsel, ",https://www.2dehands.b
 2dehands,m2380109537,Zeilboot,,,,,EUR,"Ruien + Deel Van Avelgem En Waarmaarde, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2380109537-zeilboot
 2dehands,m2372548493,zeilboot Splash,,,,,EUR,"Geraardsbergen, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2372548493-zeilboot-splash
 2dehands,m2343638753,Watersport camera / videocamera,,,,35,EUR,"Erembodegem, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2343638753-watersport-camera-videocamera
-2dehands,m2327155609,Laser ILCA 7 klasse legale aluminium boven- en ondermast,,,,285,EUR,"Zulte, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2327155609-laser-ilca-7-klasse-legale-aluminium-boven-en-ondermast
 2dehands,m2327454425,zeilboot decoratie,,,,20,EUR,"Weerde, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2327454425-zeilboot-decoratie
 2dehands,m2322476440,Zeilboot,,,,1000,EUR,"Liedekerke +Deel Borchtlombeek, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2322476440-zeilboot
 2dehands,m2318065263,Moth Europe als NIEUW met aanhangwagen en hard shell cover,,,,2600,EUR,"Tielt, ",https://www.2dehands.be/v/watersport-en-boten/open-zeilboten/m2318065263-moth-europe-als-nieuw-met-aanhangwagen-en-hard-shell-cover
